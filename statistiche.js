@@ -1,6 +1,10 @@
 /* Statistiche anonime con GoatCounter: visite alle pagine e download dei file. Nessun cookie. */
 (function () {
-  var CODICE = "maestrotesta"; // nome dell'account: https://CODICE.goatcounter.com
+  // Pagine riservate alla scuola: contate a parte, in https://maestrotesta-scuola.goatcounter.com
+  var PAGINE_SCUOLA = ["scuola.html", "gestionale_pdp.html", "allegato_firme_pdp.html",
+                       "motivazione_non_stesura_pdp.html", "biblioteca.html"];
+  var nomePagina = location.pathname.split("/").pop();
+  var CODICE = PAGINE_SCUOLA.indexOf(nomePagina) >= 0 ? "maestrotesta-scuola" : "maestrotesta";
   var h = location.hostname;
   if (h !== "maestrotesta.com" && h !== "www.maestrotesta.com") return; // non conta le prove in locale
   window.goatcounter = window.goatcounter || {};
@@ -17,7 +21,17 @@
     if (!a) return;
     var href = a.getAttribute("href") || "";
     var file = href.split("#")[0].split("?")[0];
-    if (!a.hasAttribute("download") && !/\.(pdf|docx?|xlsx?|pptx?|odt|zip)$/i.test(file)) return;
+    var generato = /^(blob|data):/i.test(href);
+    if (!generato && !a.hasAttribute("download") && !/\.(pdf|docx?|xlsx?|pptx?|odt|zip)$/i.test(file)) return;
+    // file generati dagli strumenti (blob:/data:): si registra solo la pagina, mai il nome del file,
+    // che puo' contenere dati di alunni
+    if (/^(blob|data):/i.test(href)) {
+      var pagina = location.pathname.replace(/^\//, "") || "home";
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: "esportazione/" + pagina, title: "Esportazione da " + (document.title || pagina), event: true });
+      }
+      return;
+    }
     var nome = decodeURIComponent(file.split("/").pop() || file);
     // titolo della scheda: aria-label, altrimenti il titolo dentro la scheda, altrimenti il testo del link
     var titolo = pulisci(a.getAttribute("aria-label"));
