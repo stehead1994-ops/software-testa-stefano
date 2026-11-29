@@ -446,6 +446,20 @@
   .pill.verde { background: #e1f5ee; color: var(--verde2); border-color: #5dcaa5; }
   .pill.oro   { background: #fef9ec; color: #7a5c00; border-color: #e8cc7a; }
 
+  /* ── CONTATTI ── */
+  .chi-sono-contatti {
+    margin-top: 1.2rem; padding: .9rem 1.1rem;
+    background: #f4f7fd; border: 1px solid #dce8ff; border-radius: 12px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem;
+    font-size: 14px; color: var(--sub);
+  }
+  .chi-sono-contatti a {
+    font-weight: 700; color: var(--blu2); text-decoration: none;
+    border-bottom: 2px solid var(--oro);
+  }
+  .chi-sono-contatti a:hover { color: var(--blu); }
+  footer a.footer-mail { color: inherit; font-weight: 600; }
+
   /* ── FIRMA NEL FOOTER ── */
 
 
@@ -766,6 +780,7 @@
       "@id": "https://maestrotesta.com/#stefano-testa",
       "name": "Stefano Testa",
       "alternateName": "Maestro Stefano Testa",
+      "email": "mailto:stefano@maestrotesta.com",
       "url": "https://maestrotesta.com/",
       "jobTitle": "Docente di sostegno e Funzione Strumentale Inclusione",
       "description": "Insegnante di sostegno, formatore su inclusione, CAA e intelligenza artificiale, docente a contratto all'Università Cattolica del Sacro Cuore.",
@@ -1272,6 +1287,10 @@
         <span class="pill">Robotica educativa</span>
         <span class="pill">CAA &amp; Autismo</span>
       </div>
+      <div class="chi-sono-contatti">
+        <span>Per collaborazioni, formazione e contatti:</span>
+        <a href="mailto:stefano@maestrotesta.com">stefano@maestrotesta.com</a>
+      </div>
     </div>
   </div>
   </div>
@@ -1281,7 +1300,8 @@
 
 <footer>
   <strong>L'Archivio del Maestro Stefano Testa</strong><br>
-  &copy; <span id="anno"></span> Stefano Testa &mdash; Tutti i diritti riservati
+  &copy; <span id="anno"></span> Stefano Testa &mdash; Tutti i diritti riservati<br>
+  <a class="footer-mail" href="mailto:stefano@maestrotesta.com">stefano@maestrotesta.com</a>
 </footer>
 
 <script>
