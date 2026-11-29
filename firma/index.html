@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Firma email — Stefano Testa</title>
+<style>
+  body { margin: 0; background: #f4f6f9; font-family: Arial, Helvetica, sans-serif; color: #1a2340; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 22px; color: #00205c; margin: 0 0 6px; }
+  p.lead { margin: 0 0 22px; color: #4a5670; font-size: 15px; line-height: 1.5; }
+  .box { background: #fff; border: 1px solid #dfe5ee; border-radius: 12px; padding: 28px; }
+  button { margin-top: 16px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: #003087; color: #fff; font-size: 15px; font-weight: bold; cursor: pointer; }
+  #esito { margin-left: 10px; color: #12795a; font-weight: bold; font-size: 14px; }
+  ol { color: #4a5670; font-size: 14px; line-height: 1.7; padding-left: 20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Firma email per stefano@maestrotesta.com</h1>
+  <p class="lead">Premi il pulsante, poi incolla la firma nelle impostazioni di Gmail o di Mail.</p>
+
+  <div class="box">
+    <div id="firma">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#1a2340;">
+  <tr>
+    <td valign="top" style="padding:0 16px 0 0;">
+      <a href="https://maestrotesta.com" style="text-decoration:none;"><img src="https://maestrotesta.com/firma/logo-firma.png" width="64" height="64" alt="L'Archivio del Maestro Stefano Testa" style="display:block;width:64px;height:64px;border:0;"></a>
+    </td>
+    <td valign="top" style="padding:0 0 0 16px;border-left:3px solid #C8A84B;">
+      <div style="font-family:Georgia,'Times New Roman',serif;font-size:18px;font-weight:bold;color:#00205c;line-height:1.2;">Dott. Stefano Testa</div>
+      <div style="font-size:13px;color:#3d4a66;line-height:1.5;padding-top:4px;">Docente di sostegno · Formatore su inclusione, CAA e intelligenza artificiale</div>
+      <div style="font-size:13px;color:#3d4a66;line-height:1.5;">Docente a contratto, Università Cattolica del Sacro Cuore</div>
+      <div style="font-size:13px;line-height:1.6;padding-top:8px;">
+        <a href="mailto:stefano@maestrotesta.com" style="color:#003087;text-decoration:none;font-weight:bold;">stefano@maestrotesta.com</a>
+        <span style="color:#9aa5bb;">&nbsp;|&nbsp;</span>
+        <a href="https://maestrotesta.com" style="color:#003087;text-decoration:none;font-weight:bold;">maestrotesta.com</a>
+      </div>
+      <div style="font-size:12px;line-height:1.6;padding-top:2px;">
+        <a href="https://www.instagram.com/archiviodelmaestrostefano/" style="color:#7a5f14;text-decoration:none;">Instagram</a>
+        <span style="color:#9aa5bb;">&nbsp;·&nbsp;</span>
+        <a href="https://www.linkedin.com/in/stefano-testa-archivio/" style="color:#7a5f14;text-decoration:none;">LinkedIn</a>
+        <span style="color:#9aa5bb;">&nbsp;·&nbsp;</span>
+        <a href="https://open.spotify.com/show/033CPVVcbHzwvGnKi9r3Ch" style="color:#7a5f14;text-decoration:none;">Podcast</a>
+        <span style="color:#9aa5bb;">&nbsp;·&nbsp;</span>
+        <a href="https://maestrotesta.com/materiali/" style="color:#7a5f14;text-decoration:none;">Materiali gratuiti</a>
+      </div>
+    </td>
+  </tr>
+</table>
+    </div>
+    <button type="button" onclick="copia()">Copia la firma</button><span id="esito" aria-live="polite"></span>
+  </div>
+
+  <h1 style="margin-top:32px;font-size:18px;">Gmail</h1>
+  <ol>
+    <li>Impostazioni (ingranaggio) → Visualizza tutte le impostazioni → scheda <b>Generali</b> → <b>Firma</b> → <b>Crea nuova</b>, nome "maestrotesta".</li>
+    <li>Incolla nel riquadro (Cmd+V).</li>
+    <li>Sotto, in "Impostazioni predefinite firma", scegli l'indirizzo <b>stefano@maestrotesta.com</b> e imposta la firma "maestrotesta" sia per i nuovi messaggi sia per le risposte.</li>
+    <li>In fondo alla pagina premi <b>Salva modifiche</b>.</li>
+  </ol>
+  <h1 style="margin-top:24px;font-size:18px;">Mail sul Mac</h1>
+  <ol>
+    <li>Mail → Impostazioni → <b>Firme</b> → seleziona l'account <b>Google</b> → <b>+</b>, nome "maestrotesta".</li>
+    <li>Togli la spunta a "Usa sempre il font predefinito dei messaggi", poi incolla nel riquadro a destra.</li>
+    <li>In "Scegli firma" seleziona "maestrotesta".</li>
+  </ol>
+</div>
+<script>
+function copia(){
+  var el=document.getElementById('firma');
+  var r=document.createRange(); r.selectNodeContents(el);
+  var s=window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  var ok=false; try{ ok=document.execCommand('copy'); }catch(e){}
+  s.removeAllRanges();
+  document.getElementById('esito').textContent = ok ? 'Firma copiata' : 'Seleziona la firma e premi Cmd+C';
+}
+</script>
+</body>
+</html>
