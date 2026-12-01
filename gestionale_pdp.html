@@ -611,6 +611,9 @@ body { font-family: 'DM Sans', sans-serif; background: var(--grigio-bg); color: 
     padding: 12px 16px; margin-top: 14px;
   }
   .info-box-titolo { font-weight: 700; color: var(--blu); font-size: 0.85rem; margin-bottom: 8px; }
+  /* Promemoria fisso: gli obiettivi restano quelli della classe (non è un campo, non si salva e non va nel PDF) */
+  .promemoria-obiettivi { background: #eef6fc; border: 1.5px solid var(--azzurro); border-radius: 8px; padding: 8px 12px; margin: 6px 0 10px; font-size: 0.82rem; line-height: 1.45; color: #1a2b3c; }
+  .promemoria-obiettivi strong { color: var(--blu); }
   .info-box-tempistiche .guida-lista li { font-size: 0.82rem; }
 
   .avviso-consiglio {
@@ -949,6 +952,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--grigio-bg); color: 
     .guida-btn { display: none; }
     .guida-panel { display: none !important; }
     .info-box-tempistiche { display: none !important; }
+    .promemoria-obiettivi { display: none !important; }
     .avviso-consiglio { display: none !important; }
 
     .abilita-item { page-break-inside: avoid; }
@@ -2794,7 +2798,7 @@ function _adeliaCarica() {
       ok(_adeliaIdx);
     };
     if (window.ADELIA_BASE) return fine();
-    const sc = document.createElement('script'); sc.src = 'adelia_base.js?v=26';
+    const sc = document.createElement('script'); sc.src = 'adelia_base.js?v=27';
     sc.onload = fine; sc.onerror = () => { _adeliaCaricamento = null; ko(new Error('base non raggiungibile')); };
     document.head.appendChild(sc);
   });
@@ -4863,6 +4867,7 @@ const _PDP_FORM_HTML = `<div class="grado-bar">
     </div>
     <div class="sezione-body" id="body-s4-scuole">
       <p style="font-size:0.82rem;color:var(--testo-soft);margin-bottom:14px">Seleziona i <strong>punti di debolezza</strong> e descrivi gli obiettivi per ciascuna abilità.</p>
+      <div class="promemoria-obiettivi" role="note"><strong>Promemoria:</strong> gli obiettivi di apprendimento restano quelli della classe. In "Obiettivi da raggiungere" scrivi su che cosa si lavora in quell'abilità perché l'alunno ci arrivi, non obiettivi ridotti o diversi.</div>
 
       <div class="abilita-lista">
 
@@ -5482,6 +5487,7 @@ function blocCriteriValutativi(uid) {
   return `
   <div class="materia-campo-full">
     <label>Criteri valutativi <span class="label-hint">— seleziona uno o più criteri applicati</span></label>
+    <div class="promemoria-obiettivi" role="note"><strong>Promemoria:</strong> gli obiettivi di apprendimento restano quelli della classe. I criteri cambiano il modo di valutare, non ciò che l'alunno deve raggiungere.</div>
     <div class="criteri-grid">
       ${CRITERI_VALUTATIVI.map((c, i) => `
         <label class="criterio-check">
