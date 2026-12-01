@@ -628,5 +628,14 @@ window.CAA_SCHEDE = [
     "file": "gioco-della-scuola-caa.pdf",
     "anteprima": "gioco-della-scuola.jpg",
     "pagine": 3
+  },
+  {
+    "disciplina": "geografia",
+    "argomento": "Lo spazio e i luoghi",
+    "titolo": "I luoghi del paese e i loro oggetti",
+    "descrizione": "Otto schede in simboli sui luoghi del paese (scuola, farmacia, supermercato, posta, ospedale, panetteria, parco, biblioteca): leggo gli oggetti, collego, cerchio, trovo l'intruso, ritaglio e incollo, dove vado se…, vero o falso.",
+    "file": "geografia-luoghi-e-oggetti-caa.pdf",
+    "anteprima": "geografia-luoghi-e-oggetti.jpg",
+    "pagine": 8
   }
 ];
