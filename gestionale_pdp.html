@@ -2798,7 +2798,7 @@ function _adeliaCarica() {
       ok(_adeliaIdx);
     };
     if (window.ADELIA_BASE) return fine();
-    const sc = document.createElement('script'); sc.src = 'adelia_base.js?v=29';
+    const sc = document.createElement('script'); sc.src = 'adelia_base.js?v=30';
     sc.onload = fine; sc.onerror = () => { _adeliaCaricamento = null; ko(new Error('base non raggiungibile')); };
     document.head.appendChild(sc);
   });
@@ -4866,7 +4866,7 @@ const _PDP_FORM_HTML = `<div class="grado-bar">
       <div class="sezione-toggle" id="tog-s4-scuole">▼</div>
     </div>
     <div class="sezione-body" id="body-s4-scuole">
-      <p style="font-size:0.82rem;color:var(--testo-soft);margin-bottom:14px">Seleziona i <strong>punti di debolezza</strong> e descrivi gli obiettivi per ciascuna abilità.</p>
+      <div class="promemoria-obiettivi" role="note"><strong>Come si spunta:</strong> segna solo le <strong>difficoltà</strong>. Una voce spuntata vuol dire che lì l'alunno fatica, non che è bravo: se in quella cosa va bene, lasciala vuota. I punti di forza si scrivono nella sezione 3 (riga «Risorse»). Per ciascuna abilità descrivi poi gli obiettivi.</div>
       <div class="promemoria-obiettivi" role="note"><strong>Promemoria:</strong> gli obiettivi di apprendimento restano quelli della classe. In "Obiettivi da raggiungere" scrivi su che cosa si lavora in quell'abilità perché l'alunno ci arrivi, non obiettivi ridotti o diversi.</div>
 
       <div class="abilita-lista">
