@@ -637,5 +637,23 @@ window.CAA_SCHEDE = [
     "file": "geografia-luoghi-e-oggetti-caa.pdf",
     "anteprima": "geografia-luoghi-e-oggetti.jpg",
     "pagine": 8
+  },
+  {
+    "disciplina": "italiano",
+    "argomento": "Le sillabe",
+    "titolo": "Parole bisillabe e articoli",
+    "descrizione": "Dieci schede con i simboli Adelia su parole di due sillabe e articoli IL e LA: leggo e disegno, guardo e scrivo, IL o LA?, maschile o femminile da ritagliare, unisco le sillabe, la sillaba che manca, metto in ordine e collego.",
+    "file": "parole-bisillabe-e-articoli-caa.pdf",
+    "anteprima": "parole-bisillabe-e-articoli.jpg",
+    "pagine": 10
+  },
+  {
+    "disciplina": "matematica",
+    "argomento": "I numeri fino a 15",
+    "titolo": "Numeri fino a 15: conto, collego, ordino",
+    "descrizione": "Quindici schede con i simboli Adelia sui numeri fino a 15: conto e scrivo, conto e collego, cerchio il numero, coloro e disegno tanti quanti, la linea dei numeri, prima e dopo, dove ce ne sono di più, il più grande e il più piccolo, metto in ordine.",
+    "file": "numeri-fino-a-15-conto-collego-ordino-caa.pdf",
+    "anteprima": "numeri-fino-a-15-conto-collego-ordino.jpg",
+    "pagine": 15
   }
 ];
