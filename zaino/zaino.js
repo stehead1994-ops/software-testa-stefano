@@ -1,8 +1,8 @@
-/* La cassetta degli attrezzi: per aggiungere uno strumento copia una riga dentro "voci".
+/* Lo zaino smart: per aggiungere uno strumento copia una riga dentro "voci".
    tipo: "sito" | "app" | "software" | "materiale" · costo: "gratis" | "freemium" | "a pagamento" */
-window.CASSETTA = {
+window.ZAINO = {
   aggiornata: "dicembre 2026",
-  cassetti: [
+  tasche: [
     { id:"ia", nome:"Assistenti IA", ico:"🤖", colore:"#003087",
       intro:"Assistenti e strumenti di IA generativa per preparare lezioni, materiali e verifiche. Prima di usarli con gli alunni controlla l'età minima e il regolamento IA della tua scuola.",
       voci:[
