@@ -1064,6 +1064,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--grigio-bg); color: 
       <button class="tab-btn" onclick="showTab('logs')" id="tab-logs-btn" style="display:none">📋 Log accessi</button>
       <button class="tab-btn" onclick="showTab('utenti')" id="tab-utenti-btn">👥 Utenti</button>
       <button class="tab-btn" onclick="showTab('tempi')" id="tab-tempi-btn" style="display:none" title="Tempi di lavoro sui PDP (solo Super Admin)">⏱️ Tempi</button>
+      <button class="tab-btn" onclick="showTab('accessi')" id="tab-accessi-btn" style="display:none" title="Chi ha aperto i documenti delle cartelle Drive L.104 - H, DSA e BES">🔍 Accessi diagnosi</button>
       <button class="tab-btn" onclick="scaricaBackup()" id="tab-backup-btn" style="display:none" title="Scarica una copia completa di tutti i PDP">💾 Scarica backup</button>
     </div>
     <div id="tab-pdp">
@@ -1148,6 +1149,20 @@ body { font-family: 'DM Sans', sans-serif; background: var(--grigio-bg); color: 
         <span id="tempi-info" style="font-size:0.8rem;color:var(--testo-soft)"></span>
       </div>
       <div id="tempi-contenuto"></div>
+    </div>
+    <div id="tab-accessi" style="display:none">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px">
+        <label style="font-size:0.85rem">Periodo
+          <select id="acc-periodo" onchange="renderAccessiDrive()" style="padding:6px 8px;border-radius:6px;border:1px solid var(--grigio-bordo);font:inherit">
+            <option value="7">ultimi 7 giorni</option><option value="30" selected>ultimi 30 giorni</option><option value="90">ultimi 90 giorni</option><option value="180">ultimi 6 mesi</option>
+          </select></label>
+        <label style="font-size:0.85rem">Cartella
+          <select id="acc-cartella" onchange="disegnaAccessiDrive()" style="padding:6px 8px;border-radius:6px;border:1px solid var(--grigio-bordo);font:inherit"><option value="">tutte</option></select></label>
+        <input id="acc-cerca" type="search" placeholder="Cerca persona o documento" oninput="disegnaAccessiDrive()" aria-label="Cerca persona o documento" style="padding:6px 10px;border-radius:6px;border:1px solid var(--grigio-bordo);font:inherit;min-width:220px">
+        <button class="btn-secondary" onclick="renderAccessiDrive(true)">🔄 Aggiorna</button>
+      </div>
+      <p id="acc-info" style="font-size:0.8rem;color:var(--testo-soft);margin:0 0 12px"></p>
+      <div id="acc-contenuto"></div>
     </div>
     <div id="tab-utenti" style="display:none">
       <div style="display:flex;justify-content:flex-end;margin-bottom:14px">
@@ -1318,6 +1333,9 @@ let utenteCorrente = null;
 // Super Admin: vedono la scheda "Tempi". Il ruolo nel database resta "master" (da cui dipendono le regole di sicurezza).
 const SUPERADMIN_EMAIL = ['stefano.testa@primaria.iccastelcovati.edu.it', 'luca.recaldini@primaria.iccastelcovati.edu.it'];
 const _isSuperAdmin = () => SUPERADMIN_EMAIL.includes(String(utenteCorrente?.email || '').toLowerCase());
+// Accessi alle cartelle Drive delle diagnosi: solo questo account (la stessa regola è nelle regole di sicurezza di Firebase).
+const ACCESSI_DRIVE_EMAIL = 'stefano.testa@primaria.iccastelcovati.edu.it';
+const _vedeAccessiDrive = () => String(utenteCorrente?.email || '').toLowerCase() === ACCESSI_DRIVE_EMAIL;
 let ruoloCorrente  = null;
 let pdpCorrenteId  = null;
 let pdpCorrenteDoc = null;
@@ -1454,6 +1472,8 @@ onAuthStateChanged(auth, async (user) => {
   if (tabLogs) tabLogs.style.display = ruoloCorrente === 'master' ? '' : 'none';
   const tabTempi = document.getElementById('tab-tempi-btn');
   if (tabTempi) tabTempi.style.display = _isSuperAdmin() ? '' : 'none';
+  const tabAccessi = document.getElementById('tab-accessi-btn');
+  if (tabAccessi) tabAccessi.style.display = _vedeAccessiDrive() ? '' : 'none';
   const tabBackup = document.getElementById('tab-backup-btn');
   if (tabBackup) tabBackup.style.display = ruoloCorrente === 'master' ? '' : 'none';
   // Crea PDP: master e referente
@@ -1743,6 +1763,8 @@ window.showTab = (tab) => {
   document.getElementById('tab-logs').style.display     = tab === 'logs'     ? 'block' : 'none';
   const _tt = document.getElementById('tab-tempi'); if (_tt) _tt.style.display = tab === 'tempi' ? 'block' : 'none';
   if (tab === 'tempi') renderTempi();
+  const _ta = document.getElementById('tab-accessi'); if (_ta) _ta.style.display = tab === 'accessi' ? 'block' : 'none';
+  if (tab === 'accessi') renderAccessiDrive();
   if (tab === 'archivio') renderArchivio();
   if (tab === 'logs') renderLogs();
   // Mostra/nascondi pulsante torna-su solo quando il tab logs è attivo
@@ -2067,6 +2089,77 @@ window.scaricaTempiCSV = () => {
   const blob = new Blob(['\ufeff' + cols.join(';') + '\n' + righe.join('\n')], { type: 'text/csv;charset=utf-8' });
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'tempi_gestionale_' + new Date().toISOString().slice(0, 10) + '.csv'; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+};
+
+// ─── ACCESSI ALLE CARTELLE DRIVE DELLE DIAGNOSI (solo ACCESSI_DRIVE_EMAIL) ───
+// I dati li scrive ogni notte lo script "Registro accessi cartelle" (raccolta accessi_drive). Qui si leggono solo, su richiesta.
+let _accEventi = [], _accGiorni = 0, _accStato = null;
+window.renderAccessiDrive = async (forza) => {
+  const cont = document.getElementById('acc-contenuto'), info = document.getElementById('acc-info');
+  if (!_vedeAccessiDrive()) { cont.textContent = ''; info.textContent = ''; return; }
+  const giorni = Number(document.getElementById('acc-periodo').value) || 30;
+  if (!forza && giorni === _accGiorni && _accEventi.length) { disegnaAccessiDrive(); return; }
+  cont.innerHTML = '<div class="lista-vuota" style="padding:30px"><p>Caricamento…</p></div>';
+  try {
+    const dal = new Date(Date.now() - giorni * 864e5);
+    const snap = await getDocs(query(collection(db, 'accessi_drive'), where('quando', '>=', dal), orderBy('quando', 'desc')));
+    _accEventi = snap.docs.map(d => { const x = d.data(); x.quando = x.quando?.toDate ? x.quando.toDate() : new Date(x.quando); return x; });
+    _accGiorni = giorni;
+    const st = await getDoc(doc(db, 'accessi_drive_stato', 'ultimo'));
+    _accStato = st.exists() ? st.data() : null;
+  } catch (e) {
+    cont.innerHTML = '<div class="lista-vuota" style="padding:30px"><p>⚠️ Non riesco a leggere gli accessi (' + (e.code || 'errore') + '). Se è "permission-denied", manca la regola della raccolta "accessi_drive" in Firebase.</p></div>';
+    return;
+  }
+  const sel = document.getElementById('acc-cartella'), prima = sel.value;
+  const cartelle = [...new Set(_accEventi.map(e => e.cartella).filter(Boolean))].sort();
+  sel.innerHTML = '<option value="">tutte</option>' + cartelle.map(c => '<option>' + String(c).replace(/[&<>"]/g, '') + '</option>').join('');
+  if (cartelle.includes(prima)) sel.value = prima;
+  disegnaAccessiDrive();
+};
+window.disegnaAccessiDrive = () => {
+  const cont = document.getElementById('acc-contenuto'), info = document.getElementById('acc-info');
+  if (!_vedeAccessiDrive()) return;
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const dt = d => d instanceof Date && !isNaN(d) ? d.toLocaleString('it-IT', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
+  const cart = document.getElementById('acc-cartella').value, cerca = document.getElementById('acc-cerca').value.trim().toLowerCase();
+  const ev = _accEventi.filter(e => (!cart || e.cartella === cart) && (!cerca || (e.persona + ' ' + e.documento).toLowerCase().includes(cerca)));
+  const st = _accStato;
+  info.textContent = (st ? 'Ultima lettura dal registro di Drive: ' + dt(st.aggiornato?.toDate ? st.aggiornato.toDate() : null) + ' · documenti controllati: ' + (st.documenti ?? '?') + ' (' + (st.cartelle || '') + ') · ' : 'Lo script notturno non ha ancora scritto nulla · ')
+    + ev.length + ' eventi nel periodo. Gli eventi compaiono con qualche ora di ritardo.';
+  if (!_accEventi.length) { cont.innerHTML = '<div class="lista-vuota" style="padding:30px"><p>Nessun accesso registrato nel periodo.</p></div>'; return; }
+  const tab = (titolo, nota, cols, righe, vuoto) => '<h3 style="font-size:0.95rem;color:var(--blu);margin:18px 0 4px">' + titolo + '</h3>'
+    + (nota ? '<p style="font-size:0.78rem;color:var(--testo-soft);margin:0 0 8px">' + nota + '</p>' : '')
+    + (righe.length ? '<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:0.82rem;background:#fff"><thead><tr>'
+      + cols.map(c => '<th style="text-align:left;padding:6px 8px;border-bottom:2px solid var(--grigio-bordo)">' + c + '</th>').join('') + '</tr></thead><tbody>'
+      + righe.map(r => '<tr>' + r.map(v => '<td style="padding:5px 8px;border-bottom:1px solid var(--grigio-bordo);vertical-align:top">' + esc(v) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>'
+      : '<p style="font-size:0.85rem;margin:0 0 8px">' + vuoto + '</p>');
+  const segn = ev.filter(e => e.segnala);
+  const perP = {};
+  ev.forEach(e => {
+    const k = e.persona + '\u0001' + e.cartella;
+    const g = perP[k] = perP[k] || { persona: e.persona, cartella: e.cartella, ap: 0, usc: 0, docs: new Set(), ultimo: e.quando, sit: new Set() };
+    if (['view', 'preview'].includes(e.codice_evento)) g.ap++;
+    if (['download', 'print', 'copy'].includes(e.codice_evento)) g.usc++;
+    g.docs.add(e.documento); g.sit.add(e.situazione);
+    if (e.quando > g.ultimo) g.ultimo = e.quando;
+  });
+  const P = Object.values(perP).sort((a, b) => b.ultimo - a.ultimo);
+  const perD = {};
+  ev.forEach(e => {
+    const g = perD[e.documento_id] = perD[e.documento_id] || { doc: e.documento, cartella: e.cartella, pers: new Set(), n: 0, ultimo: e.quando };
+    g.pers.add(e.persona); g.n++; if (e.quando > g.ultimo) g.ultimo = e.quando;
+  });
+  const D = Object.values(perD).sort((a, b) => b.ultimo - a.ultimo);
+  cont.innerHTML =
+      tab('⚠️ Da guardare (' + segn.length + ')', 'Download, stampe, copie, cambi di condivisione, eliminazioni, account esterni e aperture di chi oggi non ha la condivisione.',
+        ['Quando', 'Persona', 'Evento', 'Documento', 'Cartella', 'Motivo'], segn.map(e => [dt(e.quando), e.persona, e.evento, e.documento, e.cartella, e.segnala]), 'Nulla da segnalare nel periodo.')
+    + tab('Per persona', '', ['Persona', 'Cartella', 'Aperture', 'Download / stampe / copie', 'Documenti', 'Ultimo accesso', 'Situazione'],
+        P.map(g => [g.persona, g.cartella, g.ap, g.usc, g.docs.size, dt(g.ultimo), [...g.sit].join(', ')]), '')
+    + tab('Per documento', '', ['Documento', 'Cartella', 'Persone', 'Eventi', 'Ultimo accesso'],
+        D.map(g => [g.doc, g.cartella, [...g.pers].join(', '), g.n, dt(g.ultimo)]), '')
+    + '<details style="margin-top:18px"><summary style="cursor:pointer;font-weight:700;color:var(--blu)">Tutti gli eventi (' + ev.length + ')</summary>'
+    + tab('', '', ['Quando', 'Persona', 'Evento', 'Documento', 'Cartella', 'Situazione'], ev.map(e => [dt(e.quando), e.persona, e.evento, e.documento, e.cartella, e.situazione]), '') + '</details>';
 };
 
 // Pollici dati alle risposte di Adelia nei giorni caricati: totale, schede con più "no", elenco dei "no" con la domanda.
