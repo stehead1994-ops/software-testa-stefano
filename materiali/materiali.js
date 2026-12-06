@@ -496,5 +496,44 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "L'effetto Stroop",
+    "descrizione": "Gioco online per l'inibizione e la flessibilità: toccare il colore dell'inchiostro e non quello scritto. Tre modalità, anche con le frecce per chi non legge, e il confronto dei tempi alla fine. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/stroop.html",
+    "anteprima": "mente-in-gioco-stroop.png",
+    "tag": [
+      "funzioni esecutive",
+      "inibizione",
+      "flessibilità",
+      "Stroop",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La torre di Hanoi",
+    "descrizione": "Gioco online per la pianificazione: spostare la torre di dischi un disco alla volta, mai uno grande sopra uno piccolo. Da 3 a 7 dischi, con aiuto, annulla e record. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/torre.html",
+    "anteprima": "mente-in-gioco-torre.png",
+    "tag": [
+      "funzioni esecutive",
+      "pianificazione",
+      "torre di Hanoi",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;

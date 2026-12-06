@@ -174,9 +174,9 @@
   .info { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; margin-bottom:2rem; }
   .info div { background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:14px 16px; font-size:14px; color:var(--sub); line-height:1.55; }
   .info b { display:block; color:var(--testo); font-size:15px; margin-bottom:2px; }
-  .aree { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr)); gap:2rem 24px; }
+  .aree { display:grid; gap:2.4rem; }
   .area { min-width:0; }
-  .area .giochi { grid-template-columns:minmax(0,1fr); }
+  .presti { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:2rem 24px; }
   .area h2 { font-family:'Playfair Display',serif; font-size:1.5rem; margin-bottom:.3rem; display:flex; align-items:center; gap:10px; }
   .area h2 i { width:12px; height:12px; border-radius:50%; display:inline-block; }
   .area > p { color:var(--sub); font-size:14.5px; margin-bottom:1rem; max-width:70ch; }
@@ -243,6 +243,8 @@
     <p>Pianificare, fermarsi prima di agire, cambiare strategia.</p>
     <div class="giochi">
       <article class="gioco"><a href="labirinto.html" tabindex="-1" aria-hidden="true"><img src="anteprima-labirinto.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>Il labirinto</h3><span class="tag">Pianificazione · 20 livelli</span><p>Porta il pinguino ADELIA fino al pesce. 20 livelli sempre più difficili: frecce di ghiaccio da attraversare nel verso giusto, cancelli che si aprono con la chiave dello stesso colore e tunnel che collegano punti lontani.</p><div class="azioni"><a class="gioca" href="labirinto.html">Gioca online →</a><a class="scarica" href="labirinto.html" download="labirinto.html">Scarica per usarlo offline</a></div></div></article>
+      <article class="gioco"><a href="stroop.html" tabindex="-1" aria-hidden="true"><img src="anteprima-stroop.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>L'effetto Stroop</h3><span class="tag">Inibizione e flessibilità · 3 modalità</span><p>La parola dice un colore ma è scritta con un altro: bisogna fermarsi e toccare il colore dell'inchiostro. Tre modalità: parole e colori, «colore o parola?» per allenare la flessibilità e le frecce per chi non legge ancora. Alla fine si vede quanto rallenta il conflitto.</p><div class="azioni"><a class="gioca" href="stroop.html">Gioca online →</a><a class="scarica" href="stroop.html" download="stroop.html">Scarica per usarlo offline</a></div></div></article>
+      <article class="gioco"><a href="torre.html" tabindex="-1" aria-hidden="true"><img src="anteprima-torre.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>La torre di Hanoi</h3><span class="tag">Pianificazione · da 3 a 7 dischi</span><p>Il classico gioco di legno: spostare tutta la torre sul piolo di arrivo, un disco alla volta e mai uno grande sopra uno piccolo. Da 3 a 7 dischi, con l'aiuto che suggerisce la mossa migliore, l'annulla e i record.</p><div class="azioni"><a class="gioca" href="torre.html">Gioca online →</a><a class="scarica" href="torre.html" download="torre.html">Scarica per usarlo offline</a></div></div></article>
     </div>
   </section>
 
@@ -254,6 +256,7 @@
     </div>
   </section>
 
+  <div class="presti">
   <section class="area" id="numeri">
     <h2><i style="background:#1D9E75"></i>Numeri e calcolo</h2>
     <div class="presto">I giochi di quest'area sono in preparazione.</div>
@@ -263,6 +266,7 @@
     <h2><i style="background:#B5373A"></i>Lettura e linguaggio</h2>
     <div class="presto">I giochi di quest'area sono in preparazione.</div>
   </section>
+  </div>
   </div>
 </div>
 
