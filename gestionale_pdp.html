@@ -2891,7 +2891,7 @@ function _adeliaCarica() {
       ok(_adeliaIdx);
     };
     if (window.ADELIA_BASE) return fine();
-    const sc = document.createElement('script'); sc.src = 'adelia_base.js?v=31';
+    const sc = document.createElement('script'); sc.src = 'adelia_base.js?v=32';
     sc.onload = fine; sc.onerror = () => { _adeliaCaricamento = null; ko(new Error('base non raggiungibile')); };
     document.head.appendChild(sc);
   });
@@ -3043,6 +3043,7 @@ const ADELIA_DISCIPLINE = [
   ['musica', 'musica', /\bmusica\b|musicale|(\bdi|insegno|prof\w*|docente) strumento\b|flauto|solfeggio|pentagramma|pianoforte|chitarra|violino|clarinetto|percussioni/],
   ['religione', 'religione', /religione|\birc\b|attivita alternativa|\balternativa\b/]
 ];
+const ADELIA_PRIMI_ANNI = /\b(prima|seconda|1a|2a|1\^|2\^|i|ii) (classe )?(della |di )?(primaria|elementare)|(classe|in) (prima|seconda) (primaria|elementare)|\b(primaria|elementare) (in |classe )?(prima|seconda)\b/;
 const ADELIA_Q = { dislessia: 'Q1', disortografia: 'Q2', disgrafia: 'Q3', discalculia: 'Q4', attenzione: 'Q15', memoria: 'Q13', linguaggio: 'Q21', nai: 'O1' };
 const ADELIA_F = { italiano: 'F9', matematica: 'F10', scienze: 'F11', lingue: 'F12', storia: 'F13', geografia: 'F13', tecnologia: 'F14', arte: 'F15', musica: 'F15', motoria: 'F15', religione: 'F15' };
 function _adeliaIncrocio(domanda) {
@@ -3050,12 +3051,16 @@ function _adeliaIncrocio(domanda) {
   // domande su perché, dove, valutazione, obbligo di compilare: hanno già le loro schede
   if (/\bperche\b|come mai|\bdov[e ]|in (che|quale) (sezione|parte|punto)|valut|\bvot[oi]\b|corregg|serve (il|un) pdp|cosa (devo )?compil|devo compilare|chi compila|esame|invalsi|dispensa dallo scritto|esonero/.test(q)) return null;
   let dist = ADELIA_DISTURBI.filter(d => d[2].test(q));
-  const dsaGenerico = !dist.length && /\bdsa\b|disturb[oi] specific[oi]/.test(q);
+  // "non DSA", "altra diagnosi", "certificazione non DSA": è un alunno con BES, non vanno proposti gli strumenti per i DSA
+  const nonDsa = /\bnon (e |ha |sono |c e )?(un |una |di |la |il )?(dsa|disturb[oi] specific)|altra diagnosi|altre diagnosi/.test(q);
+  const dsaGenerico = !dist.length && !nonDsa && /\bdsa\b|disturb[oi] specific[oi]/.test(q);
   if (dsaGenerico) dist = ADELIA_DISTURBI.slice(0, 4);
   // tolgo dalla domanda le parole del disturbo ("non parla italiano" non è la disciplina italiano), poi cerco le discipline
   let resto = q; dist.forEach(d => { resto = resto.replace(new RegExp(d[2].source, 'g'), ' '); });
   const disc = ADELIA_DISCIPLINE.filter(d => { const c = d[2].test(resto); if (c && (d[0] === 'motoria' || d[0] === 'tecnologia' || d[0] === 'civica' || d[0] === 'arte')) resto = resto.replace(new RegExp(d[2].source, 'g'), ' '); return c; });
-  if (!dist.length) return /\bbes\b/.test(q) && (disc.length || /strument|(usare|utilizzare|uso)\b|misur[ae]|cosa (faccio|gli do|le do)/.test(q)) ? { bes: true, disc } : null;
+  const emo = /emotiv|ansi[ae]|ansios|si blocc|autostima|fiducia in se|fragil|rifiut|piange/.test(q);
+  const lin = /letto ?scrittur|lettura|scrittura|area linguistic|linguagg/.test(q);
+  if (!dist.length) return (/\bbes\b/.test(q) || nonDsa) && (disc.length || emo || lin || /strument|(usare|utilizzare|uso)\b|misur[ae]|cosa (faccio|gli do|le do)|consigl/.test(q)) ? { bes: true, disc, emo, lin, primiAnni: ADELIA_PRIMI_ANNI.test(q) } : null;
   const vuole = /strument|cosa (posso|si puo|potrei|devo|dovrei) (usare|utilizzare|dare|dargli|darle|mettere|fare|proporre)|cosa (uso|gli do|le do|metto|faccio|serve)|che cosa (uso|posso usare|serve)|misur[ae]|compensativ|dispensativ|\baiut|trovare|consigl|da dove (parto|comincio)/.test(q);
   // se la domanda nomina già uno strumento ("calcolatrice per la discalculia"), vale la sua scheda
   const nominato = ix.schede.find(o => o.s.tp && [_adNorm(o.s.t), ...o.chiavi].some(c => c.length > 3 && !/^strument/.test(c) && new RegExp('(^|[^a-z0-9])' + c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9])').test(q)));
@@ -3063,7 +3068,9 @@ function _adeliaIncrocio(domanda) {
   const haAlunno = /\b(ho|abbiamo|c e|mi e arrivat[oa]|seguo)\b.*(alunn|bambin|ragazz|student)|in classe (ho|abbiamo)|(verific|prov)[ae] (per|a|di) (un |una |l )?(alunn|bambin|ragazz|student)/.test(q);
   if (!disc.length && !haAlunno && !/strument|(usare|utilizzare|uso)\b|misur[ae]|compensativ|dispensativ/.test(q)) return null;
   const idDist = dist.map(d => d[0]), idDisc = disc.map(d => d[0]);
-  const voci = ix.schede.map(o => o.s).filter(s => s.tp && s.pr.some(x => idDist.includes(x)) && (!idDisc.length || s.dv.includes('tutte') || s.dv.some(x => idDisc.includes(x))))
+  // in prima e seconda primaria non si propongono strumenti pensati per alunni più grandi
+  const fuori = ADELIA_PRIMI_ANNI.test(q) ? ['W4', 'W5', 'W6', 'W7', 'W13', 'W16'] : [];
+  const voci = ix.schede.map(o => o.s).filter(s => s.tp && !fuori.includes(s.id) && s.pr.some(x => idDist.includes(x)) && (!idDisc.length || s.dv.includes('tutte') || s.dv.some(x => idDisc.includes(x))))
     .map(s => ({ s, peso: (s.dv.some(x => idDisc.includes(x)) ? 10 : 0) + s.pr.filter(x => idDist.includes(x)).length * 2 - s.pr.length * 0.1 }))
     .sort((a, b) => b.peso - a.peso).map(v => v.s);
   if (!voci.length) return null;
@@ -3166,6 +3173,19 @@ async function _adeliaRispondi(testo) {
     const voci = [['R3', null], ['T7', null], [F, null]].filter(v => v[0] && _adeliaIdx.perId[v[0]]).map(v => ({ etichetta: _adeliaIdx.perId[v[0]].t, azione: () => adeliaMostra(v[0]) }));
     voci.push({ etichetta: 'Ho un alunno con DSA', azione: () => adeliaInvia('strumenti per alunno con dsa' + (pres[1] ? ' in ' + pres[1] : '')) });
     _adChips(voci); _adInFondo(m); return;
+  }
+  if (inc && inc.bes && (inc.emo || inc.lin)) {
+    // alunno con BES descritto dalla docente: prima la scheda che parla di lui, poi i rimandi utili
+    const princ = (inc.emo && inc.lin) || inc.primiAnni || inc.disc.some(d => d[0] === 'religione') ? 'S36' : (inc.emo ? 'Q19' : 'Q21');
+    if (_adeliaIdx.perId[princ]) {
+      adeliaMostra(princ);
+      // "area linguistica" descrive la difficoltà, non la disciplina: se la docente ne nomina un'altra, vale quella
+      const discUtili = inc.disc.length > 1 ? inc.disc.filter(d => d[0] !== 'italiano') : inc.disc;
+      const rim = [...discUtili.map(d => ADELIA_F[d[0]]), inc.emo ? 'Q19' : '', inc.lin ? 'Q21' : '', inc.primiAnni ? 'S7' : ''].filter(id => id && id !== princ && _adeliaIdx.perId[id]);
+      const uniche = [...new Set(rim)].slice(0, 4); _adeliaAltre = uniche;
+      if (uniche.length) _adChips(uniche.map(id => ({ etichetta: _adeliaIdx.perId[id].t, azione: () => adeliaMostra(id) })));
+      return;
+    }
   }
   if (inc && inc.bes) {
     const m = _adMsg('a', 'BES è una sigla larga: dentro ci sono difficoltà molto diverse, e gli strumenti cambiano. Qual è la difficoltà che vedi di più?');
