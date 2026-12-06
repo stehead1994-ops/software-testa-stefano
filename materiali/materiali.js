@@ -499,7 +499,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "L'effetto Stroop",
-    "descrizione": "Gioco online per l'inibizione e la flessibilità: toccare il colore dell'inchiostro e non quello scritto. Tre modalità, anche con le frecce per chi non legge, e il confronto dei tempi alla fine. Si può anche scaricare e usare offline.",
+    "descrizione": "Gioco online per l'inibizione e la flessibilità: toccare il colore dell'inchiostro e non quello scritto. Cinque modalità, anche con le frecce per chi non legge e con i numeri (quale numero è scritto o quante volte compare), e il confronto dei tempi alla fine. Si può anche scaricare e usare offline.",
     "categoria": "giochi",
     "discipline": [
       "trasversale"
@@ -513,6 +513,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "inibizione",
       "flessibilità",
       "Stroop",
+      "numeri",
       "offline"
     ],
     "data": "2026-12"

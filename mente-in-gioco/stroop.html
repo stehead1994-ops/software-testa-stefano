@@ -85,6 +85,7 @@ body.calma .coriandoli{display:none}
 .risp button:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.35)}
 .risp.frecce button{background:#fff;color:var(--blu);text-shadow:none;place-items:center;padding:0;font-size:44px}
 .contatore{color:#C9D1E8;font-size:15px}
+.numeri{letter-spacing:.12em;color:#14202B}
 .conto{font-family:Fredoka,sans-serif;font-size:120px;color:#fff;min-height:60vh;display:grid;place-items:center}
 /* barre del risultato */
 .barre{display:grid;gap:10px;margin:6px 0 18px}
@@ -152,7 +153,9 @@ let cfg = Object.assign({ modo: 'parole', colori: '4', prove: '24', tempo: '0', 
 const CONSEGNE = {
   parole: 'Tocca il colore dell\'inchiostro, non quello che c\'è scritto.',
   cambio: 'Guarda il cartellino sopra la carta: COLORE vuol dire tocca il colore dell\'inchiostro, PAROLA vuol dire tocca il colore che c\'è scritto.',
-  frecce: 'Tocca il verso in cui punta la freccia, non il lato in cui compare.'
+  frecce: 'Tocca il verso in cui punta la freccia, non il lato in cui compare.',
+  conta: 'Conta quanti numeri ci sono, non guardare quale numero è scritto.',
+  leggi: 'Tocca il numero che è scritto, non quante volte compare.'
 };
 const freccia = verso => { const s = S('svg', { viewBox: '0 0 200 120', class: 'freccia' }); s.innerHTML = `<path d="M${verso > 0 ? '20 40 H120 V10 L190 60 L120 110 V80 H20 Z' : '180 40 H80 V10 L10 60 L80 110 V80 H180 Z'}" fill="#003087" stroke="#001d55" stroke-width="6" stroke-linejoin="round"/>`; return s; };
 
@@ -165,8 +168,8 @@ function impostazioni() {
     $('form', { class: 'card', onsubmit: e => { e.preventDefault(); store.set('pc-cfg-stroop', cfg); gioca(); } },
       $('div', { class: 'imp' },
         $('div', {},
-          $('p', { class: 'come' }, 'La parola dice un colore, ma è scritta con un altro. Il cervello vuole leggere: il gioco sta nel fermarsi e guardare il colore. Per chi non legge c\'è la versione con le frecce.'),
-          opz('modo', 'Modalità', [['parole', 'Parole e colori'], ['cambio', 'Colore o parola?'], ['frecce', 'Frecce (senza lettura)']]),
+          $('p', { class: 'come' }, 'La parola dice un colore, ma è scritta con un altro. Il cervello vuole leggere: il gioco sta nel fermarsi e guardare il colore. Per chi non legge c\'è la versione con le frecce; con i numeri si allena lo stesso freno tra la cifra scritta e quante volte compare.'),
+          opz('modo', 'Modalità', [['parole', 'Parole e colori'], ['cambio', 'Colore o parola?'], ['frecce', 'Frecce (senza lettura)'], ['leggi', 'Numeri: quale numero è?'], ['conta', 'Numeri: quante volte?']]),
           opz('colori', 'Quanti colori', [['3', '3'], ['4', '4']]),
           opz('prove', 'Numero di carte', [['16', '16'], ['24', '24'], ['40', '40']]),
           opz('tempo', 'Tempo per rispondere', [['0', 'Senza limite'], ['3000', '3 secondi'], ['2000', '2 secondi']]),
@@ -183,13 +186,15 @@ async function gioca() {
   try { await partita(); } catch (e) { if (e !== 'stop') throw e; }
 }
 async function partita() {
-  const modo = cfg.modo, N = +cfg.prove, lim = +cfg.tempo, nc = modo === 'frecce' ? 2 : +cfg.colori;
+  const modo = cfg.modo, N = +cfg.prove, lim = +cfg.tempo, nc = modo === 'frecce' ? 2 : modo === 'conta' || modo === 'leggi' ? 4 : +cfg.colori;
+  const num = modo === 'conta' || modo === 'leggi';
   const cols = COLORI.slice(0, nc);
   /* le prove: metà coerenti, metà in conflitto, in ordine casuale */
   const prove = [];
   for (let i = 0; i < N; i++) {
     const coer = i % 2 === 0;
     if (modo === 'frecce') { const v = Math.random() < .5 ? -1 : 1; prove.push({ coer, verso: v, lato: coer ? v : -v, giusta: v > 0 ? 1 : 0 }); }
+    else if (num) { const q = 1 + Math.floor(Math.random() * 4); let d = q; if (!coer) while (d === q) d = 1 + Math.floor(Math.random() * 4); prove.push({ coer, q, d, giusta: modo === 'conta' ? q - 1 : d - 1 }); }
     else {
       const ink = Math.floor(Math.random() * nc); let w = ink; if (!coer) while (w === ink) w = Math.floor(Math.random() * nc);
       const reg = modo === 'cambio' ? (Math.random() < .5 ? 'colore' : 'parola') : 'colore';
@@ -207,12 +212,14 @@ async function partita() {
   const carta = modo === 'frecce' ? $('div', { class: 'frecce-campo' }) : $('div', { class: 'carta' });
   const cont = $('p', { class: 'contatore', style: 'margin:0' });
   let rispondi = null;
-  const bottoni = modo === 'frecce'
+  const bottoni = num
+    ? [1, 2, 3, 4].map((n, i) => $('button', { type: 'button', 'aria-label': `${n}`, onclick: () => rispondi && rispondi(i) }, String(n)))
+    : modo === 'frecce'
     ? [$('button', { type: 'button', 'aria-label': 'Sinistra', onclick: () => rispondi && rispondi(0) }, '←'), $('button', { type: 'button', 'aria-label': 'Destra', onclick: () => rispondi && rispondi(1) }, '→')]
     : cols.map(([nome, hex], i) => $('button', { type: 'button', 'aria-label': nome.toLowerCase(), style: `background:${hex}`, onclick: () => rispondi && rispondi(i) }, `${i + 1}`));
   app.replaceChildren(
     $('div', { class: 'titolo' }, $('div', {}, $('h1', {}, "L'effetto Stroop"), $('p', {}, CONSEGNE[modo])), $('button', { class: 'btn', type: 'button', onclick: impostazioni }, 'Impostazioni')),
-    $('div', { class: 'tavolo' }, indizio, carta, $('div', { class: 'risp' + (modo === 'frecce' ? ' frecce' : ''), style: `--n:${bottoni.length}` }, bottoni), cont));
+    $('div', { class: 'tavolo' }, indizio, carta, $('div', { class: 'risp' + (modo === 'frecce' || num ? ' frecce' : ''), style: `--n:${bottoni.length}` }, bottoni), cont));
   tasti = e => { if (!rispondi) return; if (modo === 'frecce') { if (e.key === 'ArrowLeft') rispondi(0); if (e.key === 'ArrowRight') rispondi(1); } else { const k = +e.key; if (k >= 1 && k <= nc) rispondi(k - 1); } };
   const ris = [];
   for (let i = 0; i < N; i++) {
@@ -222,7 +229,8 @@ async function partita() {
     carta.replaceChildren(modo === 'frecce' ? '' : $('span', { class: 'croce' }, '+'));
     indizio.textContent = '';
     await attesa(450);
-    if (modo === 'frecce') { const f = freccia(p.verso); f.setAttribute('class', 'freccia pop ' + (p.lato < 0 ? 'sx' : 'dx')); carta.replaceChildren(f); }
+    if (num) carta.replaceChildren($('span', { class: 'parola pop numeri' }, Array(p.q).fill(p.d).join(' ')));
+    else if (modo === 'frecce') { const f = freccia(p.verso); f.setAttribute('class', 'freccia pop ' + (p.lato < 0 ? 'sx' : 'dx')); carta.replaceChildren(f); }
     else {
       if (modo === 'cambio') indizio.textContent = p.reg === 'colore' ? '🎨 COLORE' : '🔤 PAROLA';
       carta.replaceChildren($('span', { class: 'parola pop', style: `color:${cols[p.ink][1]}` }, cols[p.w][0]));
@@ -250,7 +258,8 @@ function risultato(ris, modo) {
   const eC = ris.filter(r => r.coer && !r.giusto).length, eI = ris.filter(r => !r.coer && !r.giusto).length, lenti = ris.filter(r => r.lento).length;
   const max = Math.max(tC, tI, 1);
   const sec = ms => (ms / 1000).toFixed(2).replace('.', ',') + ' s';
-  const nomeC = modo === 'frecce' ? 'Freccia dalla sua parte' : 'Parola e colore uguali', nomeI = modo === 'frecce' ? 'Freccia dalla parte opposta' : 'Parola e colore diversi';
+  const NOMI = { frecce: ['Freccia dalla sua parte', 'Freccia dalla parte opposta'], conta: ['Numero e quantità uguali', 'Numero e quantità diversi'], leggi: ['Numero e quantità uguali', 'Numero e quantità diversi'] };
+  const [nomeC, nomeI] = NOMI[modo] || ['Parola e colore uguali', 'Parola e colore diversi'];
   app.replaceChildren(
     $('div', { class: 'titolo' }, $('div', {}, $('h1', {}, "L'effetto Stroop"))),
     $('div', { class: 'card' },
@@ -264,7 +273,7 @@ function risultato(ris, modo) {
           $('div', { class: 'barre' },
             $('div', { class: 'barra-r' }, $('span', {}, nomeC), $('div', { class: 't' }, $('i', { style: `width:${tC / max * 100}%;background:#1FA35B` })), $('b', {}, tC ? sec(tC) : '–')),
             $('div', { class: 'barra-r' }, $('span', {}, nomeI), $('div', { class: 't' }, $('i', { style: `width:${tI / max * 100}%;background:#E23B3B` })), $('b', {}, tI ? sec(tI) : '–'))),
-          $('p', { class: 'spiega' }, 'Di solito si è più lenti, e si sbaglia di più, quando le due informazioni sono in conflitto: serve un freno in più per non seguire la prima risposta. Allenandosi la differenza si riduce.'),
+          $('p', { class: 'spiega' }, (modo === 'conta' ? 'Il cervello legge la cifra prima ancora di contare: quando cifra e quantità non coincidono serve un freno in più. ' : modo === 'leggi' ? 'Anche la quantità disturba: vedere tre volte il 2 spinge a rispondere 3. ' : '') + 'Di solito si è più lenti, e si sbaglia di più, quando le due informazioni sono in conflitto. Allenandosi la differenza si riduce.'),
           $('div', { class: 'riga' }, $('button', { class: 'btn primario grande', type: 'button', onclick: gioca }, 'Gioca ancora'), $('button', { class: 'btn grande', type: 'button', onclick: impostazioni }, 'Cambia impostazioni'))))));
 }
 impostazioni();
