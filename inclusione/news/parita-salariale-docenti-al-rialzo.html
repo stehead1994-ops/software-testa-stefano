@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stessa dignità, stipendi diversi: perché la parità salariale tra docenti va fatta al rialzo — L'Archivio del Maestro Stefano Testa</title>
+<meta name="description" content="Un docente di primaria guadagna fino a 5.600 euro l'anno in meno di un collega delle superiori, con una laurea magistrale obbligatoria dal 2011. I numeri, il confronto con gli altri Paesi OCSE e perché la parità va chiesta per tutti, al rialzo." />
+<meta name="author" content="Stefano Testa" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --blu:#003087;--blu2:#00205c;--verde:#1D9E75;--verde2:#085041;
+    --oro:#c8a84b;--bianco:#ffffff;--grigio:#f4f6f9;--testo:#1a1a2e;--sub:#5a6a85;
+    --inc:#1D9E75;--inc2:#085041;
+  }
+  html { scroll-behavior:smooth; }
+  body { font-family:'DM Sans',sans-serif; background:var(--grigio); color:var(--testo); min-height:100vh; padding-top:52px; }
+
+  .navbar { position:fixed; top:0; left:0; right:0; z-index:1000; background:rgba(0,32,92,.97); backdrop-filter:blur(12px); border-bottom:1px solid rgba(255,255,255,.08); height:52px; display:flex; align-items:center; }
+  .navbar-inner { max-width:1200px; margin:0 auto; padding:0 1.5rem; width:100%; display:flex; align-items:center; justify-content:space-between; }
+  .navbar-brand { font-family:'Playfair Display',serif; font-size:15px; font-weight:700; color:#fff; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; min-width:0; }
+  .navbar-brand span { color:var(--oro); }
+  .navbar-links { display:flex; align-items:center; gap:.25rem; flex-shrink:0; }
+  .navbar-link { font-size:13px; font-weight:500; color:rgba(255,255,255,.75); text-decoration:none; padding:6px 14px; border-radius:8px; transition:background .15s,color .15s; white-space:nowrap; border:1px solid rgba(255,255,255,.15); }
+  .navbar-link:hover { background:rgba(255,255,255,.1); color:#fff; }
+  .navbar-link-ai  { background:rgba(0,68,200,.85);  color:#fff !important; font-weight:600 !important; }
+  .navbar-link-inc { background:rgba(29,158,117,.85); color:#fff !important; font-weight:600 !important; }
+  .navbar-link-bib { background:rgba(124,58,237,.85); color:#fff !important; font-weight:600 !important; }
+  .navbar-link-pod { background:rgba(200,168,75,.85); color:#00205c !important; font-weight:600 !important; }
+  @media(max-width:700px) { .navbar-brand { font-size:12px; } .navbar-link { font-size:11px; padding:5px 8px; } }
+
+  header { background:linear-gradient(135deg,var(--inc2) 0%,var(--inc) 60%,#25c48e 100%); color:#fff; position:relative; overflow:hidden; }
+  header::before { content:""; position:absolute; inset:0; background:radial-gradient(ellipse 80% 60% at 110% 120%,rgba(0,48,135,.25) 0%,transparent 60%),radial-gradient(ellipse 50% 50% at -10% -10%,rgba(200,168,75,.15) 0%,transparent 60%); pointer-events:none; }
+  header::after { content:""; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px); background-size:48px 48px; pointer-events:none; }
+  .hero-inner { position:relative; z-index:1; max-width:800px; margin:0 auto; padding:3.5rem 2rem 3rem; text-align:center; }
+  .breadcrumb { font-size:13px; margin-bottom:1.4rem; text-align:left; }
+  .breadcrumb a { color:rgba(255,255,255,.75); text-decoration:none; }
+  .breadcrumb a:hover { color:#fff; }
+  .breadcrumb span { color:rgba(255,255,255,.4); margin:0 6px; }
+  .breadcrumb strong { color:rgba(255,255,255,.9); }
+  .article-meta { display:flex; align-items:center; justify-content:center; gap:10px; font-size:11px; font-weight:600; letter-spacing:1.8px; text-transform:uppercase; color:rgba(255,255,255,.9); margin-bottom:1.2rem; flex-wrap:wrap; }
+  .article-meta .dot { width:5px; height:5px; border-radius:50%; background:rgba(255,255,255,.4); }
+  .article-meta .date { color:rgba(255,255,255,.65); letter-spacing:normal; text-transform:none; font-weight:500; }
+  .hero-title { font-family:'Playfair Display',serif; font-size:clamp(1.7rem,4vw,2.6rem); font-weight:700; line-height:1.2; margin-bottom:1rem; letter-spacing:-.5px; }
+  .hero-sub { font-size:16px; font-weight:300; color:rgba(255,255,255,.8); line-height:1.7; margin:0 auto; max-width:650px; }
+  .wave { display:block; width:100%; height:60px; background:var(--grigio); clip-path:ellipse(55% 100% at 50% 100%); margin-top:-2px; }
+
+  main { max-width:760px; margin:0 auto; padding:2rem 1.5rem 5rem; }
+  .article-body { background:var(--bianco); border-radius:16px; border:1px solid #e2e8f0; padding:2.5rem; }
+  .article-body h2 { font-family:'Playfair Display',serif; font-size:21px; color:var(--inc2); margin:2rem 0 .8rem; line-height:1.3; }
+  .article-body h2:first-child { margin-top:0; }
+  .article-body p { font-size:15px; line-height:1.85; color:var(--testo); margin-bottom:1rem; }
+  .article-body ul { margin:0 0 1rem 1.4rem; font-size:15px; line-height:1.8; color:var(--testo); }
+  .article-body li { margin-bottom:.5rem; }
+  .article-body strong { color:var(--inc2); }
+  .article-body a { color:var(--inc); }
+
+  .callout { border-radius:10px; padding:1.1rem 1.3rem; font-size:14px; line-height:1.7; margin:1.5rem 0; }
+  .callout-verde { background:#e1f5ee; border-left:3px solid var(--verde); color:var(--inc2); }
+  .callout-blu { background:#eef2ff; border-left:3px solid var(--blu); color:var(--blu2); }
+  .callout-oro { background:#fdf6e3; border-left:3px solid var(--oro); color:#7a5c00; }
+  .callout-rosso { background:#fef2f2; border-left:3px solid #dc2626; color:#7f1d1d; }
+
+  .stat-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1rem; margin:1.5rem 0; }
+  .stat-box { background:#f0fdf8; border:1px solid #a7f3d0; border-radius:10px; padding:1rem 1.1rem; text-align:center; }
+  .stat-num { font-family:'Playfair Display',serif; font-size:2rem; font-weight:700; color:var(--inc); line-height:1; margin-bottom:.3rem; }
+  .stat-label { font-size:12px; color:var(--sub); line-height:1.4; }
+
+  .parere { background:linear-gradient(135deg,#e1f5ee,#f0fdf8); border:1px solid #a7dfc9; border-radius:12px; padding:1.4rem 1.5rem; margin:1.8rem 0; }
+  .parere-label { font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--inc2); margin-bottom:.6rem; display:flex; align-items:center; gap:6px; }
+  .parere p { font-size:14.5px; line-height:1.8; color:#0f3d28; margin-bottom:.7rem; }
+  .parere p:last-child { margin-bottom:0; }
+
+  .podcast-box { background:linear-gradient(135deg,var(--blu2),#003087); color:#fff; border-radius:12px; padding:1.4rem 1.8rem; margin:1.5rem 0; display:flex; align-items:center; gap:16px; }
+  .podcast-box .pod-icon { font-size:2rem; flex-shrink:0; }
+  .podcast-box .pod-text { font-size:13.5px; line-height:1.7; opacity:.9; }
+  .podcast-box .pod-text strong { color:var(--oro); }
+
+  .box-finale { background:linear-gradient(135deg,var(--inc2),#0a6645); color:#fff; border-radius:12px; padding:2rem; margin:2rem 0; }
+  .box-finale h3 { font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--oro); margin-bottom:1rem; }
+  .box-finale p { font-size:14.5px; line-height:1.8; color:#ffffff; margin-bottom:.8rem; }
+  .box-finale p:last-child { margin-bottom:0; }
+
+  .article-tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:2rem; padding-top:1.5rem; border-top:1px solid #e2e8f0; }
+  .tag { font-size:11px; padding:3px 10px; border-radius:20px; background:#e1f5ee; color:var(--inc2); font-weight:500; border:1px solid #a7f3d0; }
+
+  .article-nav { display:flex; justify-content:space-between; align-items:center; margin-top:2rem; gap:1rem; }
+  .nav-link { font-size:13px; font-weight:600; color:var(--verde); text-decoration:none; display:flex; align-items:center; gap:6px; padding:10px 18px; border-radius:10px; background:var(--bianco); border:1px solid #a7f3d0; transition:opacity .15s,transform .1s; }
+  .nav-link:hover { opacity:.85; transform:translateY(-1px); }
+
+  footer { background:var(--inc2); color:rgba(255,255,255,.55); text-align:center; padding:2rem 1rem; font-size:12px; line-height:1.8; }
+  footer strong { color:rgba(255,255,255,.85); }
+  footer a { color:rgba(255,255,255,.75); text-decoration:none; }
+  footer a:hover { color:#fff; }
+
+  @media(max-width:600px) { .hero-inner { padding:2.5rem 1.25rem 2rem; } .article-body { padding:1.8rem 1.4rem; } .stat-row { grid-template-columns:1fr 1fr; } .podcast-box { flex-direction:column; gap:10px; } }
+</style>
+<style>
+.tab-wrap{overflow-x:auto;margin:1.4rem 0;}
+.tab-stip{width:100%;border-collapse:collapse;font-size:14px;min-width:520px;}
+.tab-stip th{background:#1D9E75;color:#fff;text-align:left;padding:.6rem .7rem;font-weight:600;}
+.tab-stip td{padding:.55rem .7rem;border-bottom:1px solid #e2e8e5;}
+.tab-stip tbody tr:nth-child(even){background:#f3f8f6;}
+.tab-stip td:first-child{font-weight:600;}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="../../index.html" class="navbar-brand">L'Archivio del <span>Maestro Stefano Testa</span></a>
+    <div class="navbar-links">
+      <a href="../../index.html" class="navbar-link">🏠 Archivio</a>
+      <a href="../../blog/index.html" class="navbar-link navbar-link-ai">🤖 Blog AI</a>
+      <a href="index.html" class="navbar-link navbar-link-inc">♿ Inclusione</a>
+      <a href="../../biblioteca/index.html" class="navbar-link navbar-link-bib">📚 Biblioteca</a>
+      <a href="../../formazione/index.html" class="navbar-link navbar-link-for" style="background:#003087;color:#fff;font-weight:700;border-color:#C8A84B">🎓 Formazione</a>
+      <a href="../../materiali/index.html" class="navbar-link navbar-link-mat" style="background:#1D9E75;color:#fff;font-weight:700">🧩 Materiali</a>
+      <a href="../../zaino/index.html" class="navbar-link navbar-link-zaino" style="background:#7B4FA0;color:#fff;font-weight:700">🎒 Zaino smart</a>
+      <a href="../../mente-in-gioco/index.html" class="navbar-link navbar-link-mig" style="background:#E07A1F;color:#fff;font-weight:700">🧠 Mente in gioco</a>
+      <a href="../../podcast.html" class="navbar-link navbar-link-pod">🎙️ Podcast</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="../../index.html">L'Archivio</a>
+      <span>/</span>
+      <a href="index.html">Inclusione</a>
+      <span>/</span>
+      <strong>Articolo</strong>
+    </div>
+    <div class="article-meta">
+      Riflessioni &amp; Analisi
+      <span class="dot"></span>
+      <span class="date">6 Dicembre 2026</span>
+    </div>
+    <h1 class="hero-title">Stessa dignità, stipendi diversi: perché la parità salariale tra docenti va fatta al rialzo</h1>
+    <p class="hero-sub">
+      Dal 2011 per insegnare all'infanzia e alla primaria serve una laurea magistrale quinquennale. La tabella stipendiale,
+      però, è rimasta quella dei diplomati. Il divario con la secondaria cresce a ogni contratto ed è il doppio della media
+      OCSE. Ma la risposta non è una gara tra ordini di scuola: è la parità, per tutti, al rialzo.
+    </p>
+  </div>
+  <div class="wave"></div>
+</header>
+
+<main>
+  <div class="article-body">
+
+    <p>
+      Nel pezzo sulla trattenuta per malattia avevo scritto che tutti i docenti sono uguali: stesso rischio, stessa usura,
+      stessa dignità. C'è un posto, però, dove questa uguaglianza si interrompe in modo netto, ed è il cedolino. Lì i docenti
+      non sono uguali per niente: dipende dall'ordine di scuola in cui insegnano.
+    </p>
+
+    <p>
+      Prima di entrare nei numeri, una premessa che per me viene prima di tutto: <strong>questo non è un articolo contro i
+      colleghi della secondaria</strong>. Non è una gara a chi lavora di più o a chi ha il curriculum più lungo. È un articolo
+      sulla parità, e la parità che chiedo è <strong>al rialzo</strong>, per tutti.
+    </p>
+
+    <h2>Cosa dicono le tabelle</h2>
+
+    <p>
+      Queste sono le retribuzioni annue lorde in vigore dal 1° gennaio 2026, secondo le tabelle del CCNL 2022-2024:
+    </p>
+
+    <div class="tab-wrap">
+      <table class="tab-stip">
+        <thead>
+          <tr><th>Anzianità</th><th>Infanzia e primaria</th><th>Secondaria I grado</th><th>Secondaria II grado (laureati)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>0-8 anni</td><td>22.420 €</td><td>24.268 €</td><td>24.268 €</td></tr>
+          <tr><td>9-14 anni</td><td>24.793 €</td><td>27.031 €</td><td>27.726 €</td></tr>
+          <tr><td>15-20 anni</td><td>26.874 €</td><td>29.444 €</td><td>30.341 €</td></tr>
+          <tr><td>21-27 anni</td><td>28.907 €</td><td>31.824 €</td><td>33.724 €</td></tr>
+          <tr><td>28-34 anni</td><td>30.295 €</td><td>34.195 €</td><td>35.957 €</td></tr>
+          <tr><td>35+ anni</td><td>32.449 €</td><td>35.957 €</td><td>37.729 €</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="font-size:13.5px;opacity:.85;">
+      Perché «laureati» solo per le superiori? Perché è l'unico ordine con due tabelle distinte: una per i docenti laureati e
+      una per i docenti diplomati, cioè gli insegnanti tecnico-pratici, per i quali storicamente bastava il diploma. Alle
+      medie la tabella è una sola. Per confronto, qui uso quella dei laureati.
+    </p>
+
+    <p>
+      Un docente di primaria parte con circa <strong>1.850 euro lordi l'anno in meno</strong> di un collega della secondaria.
+      Con il passare degli anni la distanza cresce: oltre i 28 anni di servizio arriva a quasi <strong>3.900 euro</strong>
+      rispetto alle medie e a oltre <strong>5.600</strong> rispetto alle superiori.
+    </p>
+
+    <div class="stat-row">
+      <div class="stat-box">
+        <div class="stat-num">1.848 €</div>
+        <div class="stat-label">divario annuo a inizio carriera</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">5.662 €</div>
+        <div class="stat-label">divario annuo massimo, rispetto alle superiori</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">≈160.000 €</div>
+        <div class="stat-label">divario su un'intera carriera, rispetto alle superiori</div>
+      </div>
+    </div>
+
+    <p>
+      L'ultima cifra è una stima mia: ho sommato, fascia per fascia, la differenza annua lungo una carriera di 41 anni di
+      servizio. Rispetto alla secondaria di primo grado il totale è di circa <strong>114.000 euro lordi</strong>; rispetto alla
+      secondaria di secondo grado, circa <strong>160.000</strong>. Non sono soldi persi in un anno sfortunato: è il prezzo di
+      aver scelto di insegnare ai più piccoli.
+    </p>
+
+    <h2>Una tabella da diplomati per un lavoro da laureati</h2>
+
+    <p>
+      C'è un dettaglio delle tabelle che racconta tutta la storia. Per i primi vent'anni di carriera, la tabella di infanzia e
+      primaria coincide quasi al centesimo con quella dei docenti <strong>diplomati</strong> delle superiori. È un'eredità di
+      quando per insegnare alla primaria bastava il diploma magistrale.
+    </p>
+
+    <p>
+      Quel tempo è finito. Dal 2011 per insegnare all'infanzia e alla primaria serve la laurea magistrale in
+      <strong>Scienze della Formazione Primaria</strong>: un percorso quinquennale a ciclo unico, abilitante, obbligatorio. Il
+      titolo richiesto è salito al livello di quello della secondaria. La tabella è rimasta dov'era.
+    </p>
+
+    <div class="callout callout-oro">
+      ⚖️ <strong>Il punto.</strong> Da quando esiste Scienze della Formazione Primaria, la disparità ha perso l'unica
+      giustificazione che aveva, cioè la differenza di titolo di studio. Oggi resta in piedi solo per inerzia.
+    </div>
+
+    <h2>E ogni contratto allarga la forbice</h2>
+
+    <p>
+      Si potrebbe pensare che il divario resti fermo, in attesa che qualcuno lo sistemi. Non è così: cresce a ogni rinnovo. Il
+      CCNL 2025-2027, firmato ad aprile, aumenta lo stipendio tabellare del 5,9% per tutti. Ma la stessa percentuale applicata
+      a basi diverse produce aumenti diversi: si va da circa <strong>115 euro</strong> al mese per un docente di primaria a
+      inizio carriera a circa <strong>194 euro</strong> per un docente delle superiori oltre i 35 anni.
+    </p>
+
+    <p>
+      È la matematica degli aumenti in percentuale: chi parte più in alto riceve di più. Finché i rinnovi funzioneranno così,
+      la disparità non si ridurrà mai da sola. Si allargherà, contratto dopo contratto.
+    </p>
+
+    <h2>E negli altri Paesi?</h2>
+
+    <p>
+      Il confronto internazionale aiuta a capire se la disparità italiana sia normale o un'anomalia. I dati del rapporto OCSE
+      <em>Education at a Glance 2026</em> dicono che nella maggior parte dei Paesi lo stipendio cresce con il livello di
+      scuola in cui si insegna. Ma di poco, e non ovunque.
+    </p>
+
+    <ul>
+      <li><strong>In media nei Paesi OCSE</strong>, dopo 15 anni di servizio, un docente delle superiori guadagna circa il <strong>7%</strong> in più di un docente di primaria, uno delle medie circa il <strong>3,5%</strong> in più.</li>
+      <li><strong>In Italia</strong>, secondo gli stessi dati OCSE, le distanze sono più ampie: circa il <strong>12%</strong> in più alle superiori e il <strong>9%</strong> in più alle medie. Un divario circa doppio rispetto alla media.</li>
+      <li><strong>In circa un quarto dei Paesi OCSE</strong> lo stipendio è lo stesso a prescindere dal livello. In Grecia, Polonia, Portogallo e Lituania la scala stipendiale è identica dalla scuola dell'infanzia alle superiori.</li>
+    </ul>
+
+    <p>
+      Dove il divario è ampio, di solito c'è una ragione dichiarata: il titolo di studio. In Finlandia, per esempio, i docenti
+      delle superiori guadagnano molto più di quelli dell'infanzia, e l'OCSE lo spiega con il fatto che per insegnare alle
+      superiori serve una qualifica più alta. È una logica coerente: più titolo, più stipendio.
+    </p>
+
+    <p>
+      Applicata all'Italia, però, quella logica non regge più. Il titolo richiesto per insegnare all'infanzia e alla primaria è
+      oggi una laurea magistrale, come per la secondaria. La giustificazione è caduta, il divario è rimasto. E resta più ampio
+      della media dei Paesi che lo giustificano con il titolo.
+    </p>
+
+    <h2>Non sono le ore in classe</h2>
+
+    <p>
+      L'obiezione più comune è l'orario: alla primaria si fanno 22 ore di lezione più 2 di programmazione, alla secondaria 18;
+      all'infanzia le ore di attività sono 25. Si potrebbe usare questo dato per dire che alla primaria si lavora di più. Non è
+      il ragionamento che voglio fare.
+    </p>
+
+    <div class="parere">
+      <div class="parere-label">💬 Il mio parere</div>
+      <p>
+        Non è tanto quanto prende un docente all'ora, ma tutto quello che ci sta dietro. So bene qual è il carico di lavoro a
+        casa di chi insegna alla secondaria, perché la mia compagna ci lavora. Non sono le 18 ore a scuola che pesano, ma tutto
+        quello che c'è dietro. E lo stesso ragionamento vale per tutti gli ordini.
+      </p>
+      <p>
+        Nessuno è più duro, e tutti lo sono. Ognuno ha le proprie fatiche, calibrate sull'età degli alunni: gli adolescenti
+        perché sono adolescenti; i piccoli dai 3 ai 6 anni perché sono piccoli, non ancora autonomi, da guidare in tutto. E
+        ognuno sceglie il percorso che vuole: nessuno ha obbligato me a diventare docente di sostegno, e nessuno obbliga un
+        professore di matematica delle superiori a fare il suo mestiere.
+      </p>
+      <p>
+        Ma tutti abbiamo la stessa dignità di docenti, gli stessi impegni, le stesse scadenze, le stesse fatiche.
+      </p>
+    </div>
+
+    <h2>La parità non si ottiene facendosi la guerra</h2>
+
+    <p>
+      Il rischio di questo dibattito è trasformarlo in una competizione tra ordini di scuola: chi lavora di più, chi ha la
+      responsabilità maggiore, chi ha il curriculum più lungo. È una strada che non porta da nessuna parte. Se la primaria
+      chiede di essere pagata come la secondaria dimostrando di faticare di più, la secondaria risponderà dimostrando il
+      contrario, e alla fine nessuno otterrà niente.
+    </p>
+
+    <p>
+      A luglio il Movimento Docenti Attivi ha depositato in Senato una petizione che chiede, tra le altre cose, ruolo unico e
+      stessa tabella stipendiale per infanzia e primaria. La richiesta di parità è giusta. Ma credo che vada posta in un altro
+      modo: non come rivendicazione di una categoria contro un'altra, ma come principio che vale per tutti.
+    </p>
+
+    <div class="callout callout-verde">
+      ✅ <strong>La proposta.</strong> Tutti i docenti sullo stesso piano, con una <strong>parità stipendiale al rialzo</strong>
+      come base di partenza: una sola tabella per tutti gli ordini, allineata verso l'alto, non verso il basso. Nessuno deve
+      perdere qualcosa perché qualcun altro lo guadagni.
+    </div>
+
+    <h2>Il merito che conta</h2>
+
+    <p>
+      Si parla spesso di merito, nella scuola. Ma quale merito? Se lo si misura sui risultati finali, si premiano le scuole e
+      le classi che partono già avvantaggiate. Il merito vero è un altro: quello della fatica, del percorso fatto rispetto al
+      punto di partenza.
+    </p>
+
+    <p>
+      È esattamente il lavoro che fa la scuola quando funziona. Il docente e la scuola sono l'unico <strong>ascensore
+      sociale</strong> davvero meritocratico: quello che valorizza le potenzialità di ciascuno, a prescindere da dove parte. E
+      quell'ascensore comincia a muoversi a tre anni, non a quattordici.
+    </p>
+
+    <div class="box-finale">
+      <h3>In sintesi</h3>
+      <p>Un docente di primaria guadagna da 1.800 a oltre 5.600 euro lordi l'anno in meno di un collega della secondaria, e circa 160.000 euro in meno lungo l'intera carriera rispetto alle superiori. La sua tabella è ancora, di fatto, quella dei diplomati, nonostante dal 2011 serva una laurea magistrale quinquennale.</p>
+      <p>Ogni rinnovo in percentuale allarga la distanza invece di ridurla. E la risposta non è una gara tra ordini su chi fatica di più: ognuno ha le sue fatiche, e tutti hanno la stessa dignità.</p>
+      <p>Tutti guidiamo le generazioni future, dai tre anni ai diciannove. Non vedo perché debbano esserci differenze stipendiali. Parità al rialzo, per tutti, come punto di partenza.</p>
+    </div>
+
+    <h2>Fonti</h2>
+
+    <p><strong>Tabelle e contratti</strong></p>
+    <ul>
+      <li>Stipendi annui lordi dei docenti dal 1° gennaio 2026 per ordine e grado (CCNL 2022-2024) — <a href="https://www.orizzontescuola.it/aumenti-stipendiali-docenti-ecco-guadagnera-annualmente-un-docente-dal-1-gennaio-2026-tutti-gli-importi-per-ordine-e-grado-di-scuola/" target="_blank" rel="noopener">Orizzonte Scuola</a>.</li>
+      <li>CCNL Istruzione e Ricerca 2025-2027, ipotesi del 1° aprile 2026: aumenti del 5,9% sul tabellare, da 115,46 a 193,68 euro mensili per i docenti — <a href="https://www.flcgil.it/contratto-istruzione-ricerca/ccnl-istruzione-e-ricerca-2025-2027-tabelle-aumenti-e-arretrati.flc" target="_blank" rel="noopener">FLC CGIL, 7 aprile 2026</a>.</li>
+      <li>Il divario su un'intera carriera è un calcolo dell'autore: somma delle differenze annue tra le tabelle, fascia per fascia, su 41 anni di servizio, al lordo e senza gli aumenti del CCNL 2025-2027.</li>
+    </ul>
+
+    <p><strong>Dibattito e proposte</strong></p>
+    <ul>
+      <li>Disparità retributiva tra primaria e secondaria e obbligo di laurea — <a href="https://www.orizzontescuola.it/stipendio-disparita-retributiva-tra-docenti-della-primaria-e-della-secondaria-supera-i-1-000-euro-lordi-in-un-anno/" target="_blank" rel="noopener">Orizzonte Scuola, 16 aprile 2026</a>.</li>
+      <li>OCSE, <em>Education at a Glance 2026</em>, capitolo D3 «How much are teachers and school heads paid?», Tabella D3.1 (stipendi statutari 2025, docenti con la qualifica più diffusa dopo 15 anni di servizio) — <a href="https://www.oecd.org/en/publications/2026/09/education-at-a-glance-2026_3bce4131/full-report/how-much-are-teachers-and-school-heads-paid_a6233c97.html" target="_blank" rel="noopener">OCSE</a>. Le percentuali per l'Italia e per la media OCSE sono calcolate dall'autore sui valori della tabella.</li>
+      <li>Il caso finlandese e il legame tra stipendio e qualifica richiesta — OCSE, <em>Education at a Glance 2025</em>, capitolo D3 — <a href="https://www.oecd.org/en/publications/2025/09/education-at-a-glance-2025_c58fc9ae/full-report/how-much-are-teachers-and-school-heads-paid_5daf5678.html" target="_blank" rel="noopener">OCSE</a>.</li>
+      <li>Petizione del Movimento Docenti Attivi depositata in Senato il 2 luglio 2026 — <a href="https://www.orizzontescuola.it/docenti-infanzia-e-primaria-stipendio-come-colleghi-della-secondaria-e-pensionamento-anticipato-a-62-anni-depositata-in-senato-la-petizione-nazionale/" target="_blank" rel="noopener">Orizzonte Scuola, 14 luglio 2026</a>.</li>
+    </ul>
+
+    <div class="article-tags">
+      <span class="tag">Parità salariale</span>
+      <span class="tag">Stipendi docenti</span>
+      <span class="tag">Scienze della Formazione Primaria</span>
+      <span class="tag">CCNL</span>
+      <span class="tag">Infanzia e primaria</span>
+      <span class="tag">Dignità docente</span>
+      <span class="tag">Ascensore sociale</span>
+      <span class="tag">Confronto OCSE</span>
+      <span class="tag">Condizioni di lavoro</span>
+    </div>
+  </div>
+
+  <div class="article-nav">
+    <a href="index.html" class="nav-link">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      Tutti gli articoli
+    </a>
+    <a href="../../index.html" class="nav-link">
+      Torna all'Archivio
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</main>
+
+
+<footer>
+  <strong>L'Archivio del Maestro Stefano Testa</strong> &mdash; Blog Inclusione<br>
+  <a href="index.html">&larr; Torna agli aggiornamenti</a> &mdash; &copy; <span id="anno"></span> Stefano Testa
+</footer>
+
+<script>document.getElementById("anno").textContent = new Date().getFullYear();</script>
+<script src="../../lingua.js" defer></script>
+</body>
+</html>
