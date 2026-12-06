@@ -458,5 +458,43 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "verifica"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Il labirinto",
+    "descrizione": "Gioco online con 20 livelli per allenare la pianificazione: il pinguino ADELIA cerca il pesce tra frecce di ghiaccio, cancelli con chiave e tunnel. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/labirinto.html",
+    "anteprima": "mente-in-gioco-labirinto.png",
+    "tag": [
+      "funzioni esecutive",
+      "pianificazione",
+      "ADELIA",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "L'ascensore degli scoiattoli",
+    "descrizione": "Gioco online per la memoria di lavoro: l'ascensore sale e scende e bisogna tenere a mente quanti scoiattoli entrano ed escono, e a che piano si trova. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Attenzione e memoria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ascensore.html",
+    "anteprima": "mente-in-gioco-ascensore.png",
+    "tag": [
+      "memoria di lavoro",
+      "attenzione",
+      "ADELIA",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
