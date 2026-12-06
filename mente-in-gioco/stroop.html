@@ -85,6 +85,9 @@ body.calma .coriandoli{display:none}
 .risp button:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.35)}
 .risp.frecce button{background:#fff;color:var(--blu);text-shadow:none;place-items:center;padding:0;font-size:44px}
 .contatore{color:#C9D1E8;font-size:15px}
+.quante{display:flex;gap:8px;align-items:center}
+.quante input{width:110px;min-height:52px;border:2px solid var(--line);border-radius:12px;font:700 22px Fredoka,sans-serif;text-align:center;color:var(--ink);background:#fff}
+.quante .btn{min-width:52px;padding:0;font-size:26px}
 .numeri{letter-spacing:.12em;color:#14202B}
 .conto{font-family:Fredoka,sans-serif;font-size:120px;color:#fff;min-height:60vh;display:grid;place-items:center}
 /* barre del risultato */
@@ -149,7 +152,7 @@ function festa() {
 /* ---------- dati ---------- */
 const COLORI = [['ROSSO', '#E23B3B'], ['BLU', '#2E6BE6'], ['VERDE', '#1FA35B'], ['GIALLO', '#F2C200']];
 const pick = a => a[Math.floor(Math.random() * a.length)];
-let cfg = Object.assign({ modo: 'parole', colori: '4', prove: '24', tempo: '0', voce: 'no' }, store.get('pc-cfg-stroop', {}));
+let cfg = Object.assign({ modo: 'parole', colori: '4', prove: '20', tempo: '0', voce: 'no' }, store.get('pc-cfg-stroop', {}));
 const CONSEGNE = {
   parole: 'Tocca il colore dell\'inchiostro, non quello che c\'è scritto.',
   cambio: 'Guarda il cartellino sopra la carta: COLORE vuol dire tocca il colore dell\'inchiostro, PAROLA vuol dire tocca il colore che c\'è scritto.',
@@ -165,13 +168,19 @@ function impostazioni() {
   const es = $('div', { class: 'tavolo', 'aria-hidden': 'true' }, $('div', { class: 'carta' }, $('span', { class: 'parola', style: 'color:#2E6BE6;font-size:clamp(36px,5vw,60px)' }, 'ROSSO')), $('p', { class: 'contatore', style: 'margin:0;text-align:center' }, 'Qui la risposta giusta è BLU'));
   app.replaceChildren(
     $('div', { class: 'titolo' }, $('div', {}, $('h1', {}, "L'effetto Stroop"), $('p', {}, 'Funzioni esecutive · inibizione e flessibilità'))),
-    $('form', { class: 'card', onsubmit: e => { e.preventDefault(); store.set('pc-cfg-stroop', cfg); gioca(); } },
+    $('form', { class: 'card', onsubmit: e => { e.preventDefault(); const q = document.getElementById('o-prove'); if (q) cfg.prove = String(Math.max(4, Math.min(200, Math.round(+q.value || 20)))); store.set('pc-cfg-stroop', cfg); gioca(); } },
       $('div', { class: 'imp' },
         $('div', {},
           $('p', { class: 'come' }, 'La parola dice un colore, ma è scritta con un altro. Il cervello vuole leggere: il gioco sta nel fermarsi e guardare il colore. Per chi non legge c\'è la versione con le frecce; con i numeri si allena lo stesso freno tra la cifra scritta e quante volte compare.'),
           opz('modo', 'Modalità', [['parole', 'Parole e colori'], ['cambio', 'Colore o parola?'], ['frecce', 'Frecce (senza lettura)'], ['leggi', 'Numeri: quale numero è?'], ['conta', 'Numeri: quante volte?']]),
           opz('colori', 'Quanti colori', [['3', '3'], ['4', '4']]),
-          opz('prove', 'Numero di carte', [['16', '16'], ['24', '24'], ['40', '40']]),
+          (() => {
+            const inp = $('input', { type: 'number', id: 'o-prove', min: 4, max: 200, step: 1, inputmode: 'numeric', value: cfg.prove, 'aria-label': 'Numero di carte' });
+            const fissa = v => { v = Math.max(4, Math.min(200, Math.round(+v || 4))); cfg.prove = String(v); inp.value = v; };
+            inp.onchange = () => fissa(inp.value);
+            return $('fieldset', { class: 'campo' }, $('legend', {}, 'Numero di carte (scrivi quante ne vuoi, da 4 a 200)'),
+              $('div', { class: 'quante' }, $('button', { type: 'button', class: 'btn', 'aria-label': 'Una carta in meno', onclick: () => fissa(+inp.value - 1) }, '−'), inp, $('button', { type: 'button', class: 'btn', 'aria-label': 'Una carta in più', onclick: () => fissa(+inp.value + 1) }, '+')));
+          })(),
           opz('tempo', 'Tempo per rispondere', [['0', 'Senza limite'], ['3000', '3 secondi'], ['2000', '2 secondi']]),
           opz('voce', 'Leggi la consegna ad alta voce', [['no', 'No'], ['si', 'Sì']]),
           $('button', { class: 'btn primario grande', type: 'submit' }, 'Inizia')),
