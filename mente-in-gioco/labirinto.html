@@ -99,6 +99,7 @@ main{max-width:1060px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-le
 .stelle{font-size:44px;color:#E0A100;letter-spacing:.08em;margin:0;line-height:1}
 .cancello{transition:opacity .5s,transform .5s}
 .cancello.aperto{opacity:.18}
+.fumetto{transform-box:fill-box;transform-origin:30% 100%}
 .fluttua{animation:fluttua 1.8s ease-in-out infinite}
 @keyframes fluttua{50%{transform:translateY(-8px)}}
 .presa{transition:transform .5s,opacity .5s;opacity:0}
@@ -425,16 +426,22 @@ function gioca(lv) {
   const msg = $('p', { class: 'aiuto', 'aria-live': 'polite' }, 'Frecce della tastiera, pulsanti, oppure trascina il dito sul labirinto.');
   const metti = () => { const [x, y] = r.cell(pos); r.topo.setAttribute('transform', `translate(${x} ${y})`); r.corpo.setAttribute('transform', `scale(${verso} 1)`); };
   let fermo = false;
-  const blocco = (t, d) => {
+  let fumetto = null;
+  const blocco = (t, d, k) => {
     urti++; st.u.textContent = urti; suono('urto'); if (t) msg.textContent = t;
-    if (!d || PREF.calma) return;
-    const [dx, dy] = DIR[d], [x, y] = r.cell(pos);
-    r.topo.animate([{ transform: `translate(${x}px,${y}px)` }, { transform: `translate(${x + dx * 22}px,${y + dy * 22}px)` }, { transform: `translate(${x}px,${y}px)` }], { duration: 260, easing: 'ease-out' });
-    for (let f = 0; f < 5; f++) {
-      const lf = S('ellipse', { rx: 7, ry: 4, fill: f % 2 ? '#5DBB6E' : '#2F8A4B' }); r.foglie.append(lf);
-      const ox = x + dx * 50, oy = y + dy * 50, ax = (Math.random() - .5) * 70 - dx * 30, ay = (Math.random() - .5) * 70 - dy * 30 - 20;
-      lf.animate([{ transform: `translate(${ox}px,${oy}px) rotate(0deg)`, opacity: 1 }, { transform: `translate(${ox + ax}px,${oy + ay + 40}px) rotate(${200 + Math.random() * 200}deg)`, opacity: 0 }], { duration: 700, easing: 'ease-out' }).finished.then(() => lf.remove());
-    }
+    if (!d) return;
+    const [x, y] = r.cell(pos);
+    if (fumetto) fumetto.remove();
+    const f = S('g', { transform: `translate(${x + 30} ${y - 62})` }), b = S('g', { class: 'fumetto' });
+    b.append(S('path', { d: 'M-30 -24 h60 a12 12 0 0 1 12 12 v24 a12 12 0 0 1 -12 12 h-30 l-16 16 l2 -16 h-16 a12 12 0 0 1 -12 -12 v-24 a12 12 0 0 1 12 -12z', fill: '#fff', stroke: '#2B2230', 'stroke-width': 4, 'stroke-linejoin': 'round' }));
+    if (k !== undefined) { const c = S('g', { transform: 'scale(.8)' }); c.append(chiaveSVG(COL[k], 1)); b.append(c); }
+    else { const tx = S('text', { x: 0, y: 13, 'text-anchor': 'middle', 'font-size': 38, 'font-weight': 900, fill: '#D64545', 'font-family': 'inherit' }); tx.textContent = '!'; b.append(tx); }
+    f.append(b); r.foglie.append(f); fumetto = f;
+    const via = () => { if (fumetto === f) fumetto = null; f.remove(); };
+    if (PREF.calma) { setTimeout(via, 1100); return; }
+    b.animate([{ transform: 'scale(0)', opacity: 0 }, { transform: 'scale(1.15)', opacity: 1, offset: .18 }, { transform: 'scale(1)', opacity: 1, offset: .3 }, { transform: 'scale(1)', opacity: 1, offset: .8 }, { transform: 'scale(.9) translateY(-8px)', opacity: 0 }], { duration: 1300, easing: 'ease-out' }).finished.then(via, via);
+    const [dx, dy] = DIR[d];
+    r.topo.animate([{ transform: `translate(${x}px,${y}px)` }, { transform: `translate(${x + dx * 9}px,${y + dy * 9}px)` }, { transform: `translate(${x}px,${y}px)` }], { duration: 220, easing: 'ease-out' });
   };
   const mostraZaino = () => { zaino.replaceChildren(); let q = 0; for (let k = 0; k < M.D; k++) if (mask >> k & 1) { q++; const s = S('svg', { viewBox: '-35 -20 75 40', width: 44, height: 24 }); s.append(chiaveSVG(COL[k], 1)); zaino.append(s); } if (!q) zaino.append('nessuna'); };
   const finito = () => {
@@ -449,7 +456,7 @@ function gioca(lv) {
     if (fermo) return;
     if (M.c[pos][d] || x < 0 || y < 0 || x >= n || y >= n) return blocco('', d);
     const j = y * n + x, k = ek(pos, j);
-    if (M.porte[k] !== undefined && !(mask >> M.porte[k] & 1)) return blocco(`Il cancello è chiuso: serve la chiave ${COL[M.porte[k]][1]}.`, d);
+    if (M.porte[k] !== undefined && !(mask >> M.porte[k] & 1)) return blocco(`Il cancello è chiuso: serve la chiave ${COL[M.porte[k]][1]}.`, d, M.porte[k]);
     if (M.sensi[k] !== undefined && M.sensi[k] !== pos) return blocco('Freccia di ghiaccio: si scivola solo nell\'altra direzione.', d);
     if (PROG.traccia) { const [cx, cy] = r.cell(pos); r.scia.append(S('circle', { cx, cy, r: 9, fill: '#C9A86A', opacity: .7 })); }
     if (d === 'e') verso = 1; if (d === 'w') verso = -1;
