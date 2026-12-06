@@ -22,7 +22,6 @@ window.ZAINO = {
         {nome:"Eduaide", ia:true, url:"https://www.eduaide.ai", tipo:"app", costo:"freemium", desc:"Generatore di attività, organizzatori grafici e materiali per la lezione."},
         {nome:"SchoolAI", ia:true, url:"https://schoolai.com", tipo:"app", costo:"freemium", desc:"Spazi con un assistente IA guidato dal docente, da usare con la classe."},
         {nome:"Khanmigo", ia:true, url:"https://www.khanmigo.ai", tipo:"app", costo:"freemium", desc:"Il tutor di Khan Academy che guida con domande invece di dare la risposta."},
-        {nome:"Wayground (ex Quizizz)", ia:true, url:"https://wayground.com", tipo:"sito", costo:"freemium", desc:"Quiz e lezioni interattive generati anche da un PDF, un video o un testo."},
         {nome:"Conker", ia:true, url:"https://www.conker.ai", tipo:"sito", costo:"freemium", desc:"Crea quiz su un argomento o un testo, esportabili in Google Moduli."}
       ]},
     { id:"testi", nome:"Leggere, scrivere e semplificare", ico:"✍️", colore:"#2E8B57",
@@ -95,6 +94,8 @@ window.ZAINO = {
         {nome:"Interland", url:"https://beinternetawesome.withgoogle.com/it_it/interland", tipo:"sito", costo:"gratis", desc:"Il gioco di Google per imparare a stare sicuri in rete: password, privacy, gentilezza online."},
         {nome:"LearningApps", url:"https://learningapps.org", tipo:"sito", costo:"gratis", desc:"Esercizi interattivi già pronti o da costruire, con molte attività in italiano."},
         {nome:"Kahoot!", ia:true, url:"https://kahoot.com", tipo:"app", costo:"freemium", desc:"Quiz a tempo da giocare in classe con il proiettore."},
+        {nome:"Wayground (ex Quizizz)", ia:true, url:"https://wayground.com", tipo:"sito", costo:"freemium", desc:"Quiz e lezioni interattive da giocare in classe o da assegnare a casa; l'IA li genera anche da un PDF, un video o un testo."},
+        {nome:"Panquiz", ia:true, url:"https://www.panquiz.com", tipo:"sito", costo:"a pagamento", desc:"Quiz dal vivo in classe e verifiche stampabili, nato in Italia. Gli alunni entrano con un PIN, senza account. L'IA crea domande da testi, documenti e video. Prova gratuita di 15 giorni, poi abbonamento."},
         {nome:"Blooket", url:"https://www.blooket.com", tipo:"sito", costo:"freemium", desc:"Quiz in forma di gioco, a squadre o in autonomia."},
         {nome:"Genially", ia:true, url:"https://genially.com", tipo:"sito", costo:"freemium", desc:"Escape room, giochi e presentazioni interattive."}
       ]},
