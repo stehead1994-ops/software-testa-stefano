@@ -556,5 +556,81 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Giorno e notte",
+    "descrizione": "Gioco online del contrario per allenare l'inibizione: compare il sole e si tocca la luna, e viceversa. Adatto anche all'infanzia, con la variante cane e gatto e quella con la cornice che cambia regola. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/giornonotte.html",
+    "anteprima": "mente-in-gioco-giornonotte.png",
+    "tag": [
+      "inibizione",
+      "infanzia",
+      "giorno e notte",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Cambia regola",
+    "descrizione": "Gioco online di carte per la flessibilità, sul modello del test di Wisconsin: abbinare per colore, animale o numero scoprendo la regola, che cambia senza avvisare. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/regola.html",
+    "anteprima": "mente-in-gioco-regola.png",
+    "tag": [
+      "flessibilità",
+      "Wisconsin",
+      "cambio di regola",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Uniamo i puntini",
+    "descrizione": "Gioco online sul modello del Trail Making: unire i cerchi in ordine con solo numeri, numeri e colori alternati o numeri e lettere alternati, con tempo ed errori. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/puntini.html",
+    "anteprima": "mente-in-gioco-puntini.png",
+    "tag": [
+      "flessibilità",
+      "attenzione",
+      "Trail Making",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La spesa di ADELIA",
+    "descrizione": "Gioco online per la memoria di lavoro e le categorie: ascoltare o guardare la lista della spesa e poi riempire il carrello al supermercato con i simboli ADELIA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Attenzione e memoria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/spesa.html",
+    "anteprima": "mente-in-gioco-spesa.png",
+    "tag": [
+      "memoria di lavoro",
+      "categorie",
+      "ADELIA",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
