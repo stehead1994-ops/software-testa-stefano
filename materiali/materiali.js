@@ -632,5 +632,81 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Il mouse di ADELIA",
+    "descrizione": "Gioco online per imparare il mouse e il touch: muovere, cliccare, fare il doppio clic e trascinare, con i simboli ADELIA. Per infanzia e primaria. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/mouse.html",
+    "anteprima": "mente-in-gioco-mouse.png",
+    "tag": [
+      "mouse",
+      "approccio al digitale",
+      "infanzia",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La tastiera di ADELIA",
+    "descrizione": "Gioco online per trovare lettere, numeri e parole sulla tastiera, con la tastiera disegnata che si usa anche su tablet e LIM. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tastiera.html",
+    "anteprima": "mente-in-gioco-tastiera.png",
+    "tag": [
+      "tastiera",
+      "approccio al digitale",
+      "lettere",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Programma ADELIA",
+    "descrizione": "Gioco online di coding: si costruisce un programma con i blocchi-freccia (o avanti e gira) e il pinguino ADELIA lo esegue fino al pesce. Con i blocchi che ripetono. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Coding",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/programma.html",
+    "anteprima": "mente-in-gioco-programma.png",
+    "tag": [
+      "coding",
+      "programmazione",
+      "debug",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il codice dei quadretti",
+    "descrizione": "Coding unplugged: leggere un codice di frecce e colorare il percorso, o scrivere il codice di un percorso. Si gioca sullo schermo e si stampano le schede con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Coding",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/codice.html",
+    "anteprima": "mente-in-gioco-codice.png",
+    "tag": [
+      "coding unplugged",
+      "schede stampabili",
+      "frecce",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
