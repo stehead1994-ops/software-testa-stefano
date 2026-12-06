@@ -535,5 +535,25 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Le sequenze",
+    "descrizione": "Gioco online per la memoria di lavoro: guardare una sequenza, tenerla a mente e rifarla, anche al contrario. Tre giochi: i salti di ADELIA sui blocchi di ghiaccio, le carte con i simboli e i colori con i suoni. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Attenzione e memoria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/sequenze.html",
+    "anteprima": "mente-in-gioco-sequenze.png",
+    "tag": [
+      "memoria di lavoro",
+      "sequenze",
+      "span",
+      "ADELIA",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
