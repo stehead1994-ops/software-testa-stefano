@@ -437,5 +437,26 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "privacy"
     ],
     "data": "2026-11"
+  },
+  {
+    "titolo": "Umanesimo e Rinascimento",
+    "descrizione": "Sette schede di studio con parole chiave evidenziate a colori: l'Umanesimo, il Rinascimento, scienza e tecnica, le corti del Rinascimento, la mappa con la linea del tempo, le domande per il ripasso e la preparazione alla verifica.",
+    "categoria": "schede",
+    "discipline": [
+      "storia"
+    ],
+    "ordine": "Umanesimo e Rinascimento",
+    "formato": "pdf",
+    "file": "umanesimo-e-rinascimento.pdf",
+    "anteprima": "umanesimo-e-rinascimento-anteprima.png",
+    "tag": [
+      "metodo di studio",
+      "evidenziatori",
+      "mappa",
+      "linea del tempo",
+      "ripasso",
+      "verifica"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
