@@ -748,5 +748,24 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Il ritmo di ADELIA",
+    "descrizione": "Gioco online di memoria di ritmi: ADELIA suona un ritmo sul tamburo e sul campanello, poi lo si rifà uguale. Si scelgono colpi, velocità, precisione e se vedere il ritmo disegnato. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Attenzione e memoria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ritmi.html",
+    "anteprima": "mente-in-gioco-ritmi.png",
+    "tag": [
+      "memoria uditiva",
+      "ritmo",
+      "ascolto",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
