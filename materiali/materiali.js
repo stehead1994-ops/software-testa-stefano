@@ -223,7 +223,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
     "anteprima": "come-avvicinare-i-bambini-alla-scrittura-anteprima.png"
   },
   {
-    "titolo": "Il DNA",
+    "titolo": "Il DNA – parte 1",
     "descrizione": "Cinque schede di studio sul DNA con parole chiave evidenziate a colori: che cos'è, nucleotidi e doppia elica, il DNA come un libro, la mappa riassuntiva e le domande per il ripasso con l'autovalutazione.",
     "categoria": "schede",
     "discipline": [
@@ -706,6 +706,27 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "schede stampabili",
       "frecce",
       "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il DNA – parte 2",
+    "descrizione": "Sei schede di studio, dal foglio 6 all'11, con parole chiave evidenziate a colori: la duplicazione del DNA, dai geni alle proteine, l'RNA, trascrizione, traduzione e mutazioni, la mappa della seconda parte e le domande per il ripasso con due esercizi.",
+    "categoria": "schede",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Il DNA",
+    "formato": "pdf",
+    "file": "il-dna-parte-2.pdf",
+    "anteprima": "il-dna-parte-2-anteprima.png",
+    "tag": [
+      "metodo di studio",
+      "evidenziatori",
+      "mappa",
+      "ripasso",
+      "RNA",
+      "proteine"
     ],
     "data": "2026-12"
   }
