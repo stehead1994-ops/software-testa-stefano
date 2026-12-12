@@ -767,5 +767,119 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Doppio clic",
+    "descrizione": "Gioco online per imparare il doppio clic: due clic veloci sull'uovo e nasce un piccolo ADELIA, con dieci livelli di difficoltà. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/doppio.html",
+    "anteprima": "mente-in-gioco-doppio.png",
+    "tag": [
+      "mouse",
+      "doppio clic",
+      "approccio al digitale",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il clic destro",
+    "descrizione": "Gioco online per imparare il tasto destro del mouse e il menu contestuale: si apre il menu sull'oggetto giusto e si sceglie l'azione. Funziona anche su tablet. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/destro.html",
+    "anteprima": "mente-in-gioco-destro.png",
+    "tag": [
+      "mouse",
+      "tasto destro",
+      "menu",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Prendi tutti",
+    "descrizione": "Gioco online per imparare a selezionare più cose insieme, con il rettangolo di selezione e con Ctrl + clic, come si fa con i file. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/seleziona.html",
+    "anteprima": "mente-in-gioco-seleziona.png",
+    "tag": [
+      "mouse",
+      "selezione",
+      "Ctrl",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La scrivania di ADELIA",
+    "descrizione": "Un finto computer per imparare cartelle, finestre, file e cestino: doppio clic, chiudere, ridurre e ingrandire le finestre, trascinare i file, svuotare il cestino. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/scrivania.html",
+    "anteprima": "mente-in-gioco-scrivania.png",
+    "tag": [
+      "computer",
+      "finestre",
+      "cartelle",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "I tasti speciali",
+    "descrizione": "Gioco online per imparare i tasti Invio, Spazio, Cancella, le frecce e Maiuscolo, con piccole prove su un quaderno con il cursore. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tasti.html",
+    "anteprima": "mente-in-gioco-tasti.png",
+    "tag": [
+      "tastiera",
+      "tasti speciali",
+      "cursore",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Copia e incolla",
+    "descrizione": "Gioco online per imparare a selezionare, copiare, tagliare e incollare, con il menu del tasto destro o con Ctrl+C e Ctrl+V. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/copia.html",
+    "anteprima": "mente-in-gioco-copia.png",
+    "tag": [
+      "copia e incolla",
+      "appunti",
+      "Ctrl+C",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
