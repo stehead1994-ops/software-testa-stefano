@@ -139,6 +139,18 @@
 .cat-list li.empty{opacity:.55}
 .disc-bar{display:flex;flex-wrap:wrap;gap:6px;margin:-.4rem 0 1.4rem}
 .disc-bar[hidden]{display:none}
+.tipo-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:-.2rem 0 1.1rem}
+.tipo-bar[hidden]{display:none}
+.tipo{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 8px;min-width:0;text-align:left;font:inherit;background:#fff;border:1.5px solid #d5e6df;border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--bib2);transition:border-color .12s,background .12s}
+.tipo:hover{border-color:var(--bib)}
+.tipo[aria-pressed="true"]{background:#e3f3ed;border-color:var(--bib);box-shadow:inset 0 0 0 1px var(--bib)}
+.tipo-ico{font-size:22px}
+.tipo b{font:700 15px 'DM Sans',sans-serif;hyphens:auto;min-width:0}
+@media(max-width:480px){.tipo-bar{grid-template-columns:repeat(2,minmax(0,1fr))}.tipo{padding:10px}.tipo b{font-size:13.5px}.tipo-ico{font-size:18px}}
+.tipo small{grid-column:1/-1;font-size:12px;color:var(--sub);line-height:1.35}
+.tipo .n{font-size:12px;font-weight:700;background:#e3f3ed;color:var(--bib);border-radius:20px;padding:1px 8px}
+.tipo[aria-pressed="true"] .n{background:var(--bib);color:#fff}
+.tipo:focus-visible{outline:3px solid #C8A84B;outline-offset:2px}
 .disc-label{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--sub);align-self:center;margin-right:4px}
 .chip{font:500 12.5px 'DM Sans',sans-serif;padding:5px 12px;border-radius:20px;border:1.5px solid #d5e6df;background:#fff;color:var(--bib2);cursor:pointer;transition:background .12s,border-color .12s}
 .chip:hover{border-color:var(--bib)}
@@ -236,6 +248,7 @@
       <h2 class="section-label" id="section-label">Tutti i materiali</h2>
       <div class="results-count" id="results-count" aria-live="polite"></div>
     </div>
+    <div class="tipo-bar" id="tipo-bar" role="group" aria-label="Tipo di materiale in CAA" hidden></div>
     <div class="disc-bar" id="disc-bar" role="group" aria-label="Filtra per disciplina" hidden></div>
     <div class="grid" id="grid"></div>
   </main>
@@ -268,14 +281,17 @@
   var FORMATI = {pdf:"PDF", pagina:"Pagina web", presentazione:"Presentazione", video:"Video", doc:"Documento", zip:"Cartella"};
   var CTA = {pdf:"Scarica il PDF", pagina:"Apri", presentazione:"Apri la presentazione", video:"Guarda", doc:"Scarica", zip:"Scarica"};
 
-  var dati = (window.MATERIALI || []).concat((window.CAA_SCHEDE||[]).map(function(c){ return {titolo:c.titolo, descrizione:c.descrizione, categoria:"caa", discipline:[c.disciplina], ordine:c.argomento, formato:"pdf", file:"../caa/file/"+c.file, anteprima:c.anteprima?"../caa/anteprime/"+c.anteprima:"", pagine:c.pagine, tag:["CAA","simboli",c.argomento], data:c.data||"2026-11"}; })).sort(function(a,b){ return (b.data||"").localeCompare(a.data||""); });
-  var stato = {cat:"tutti", disc:"", q:""};
+  var dati = (window.MATERIALI || []).concat((window.CAA_SCHEDE||[]).map(function(c){ return {titolo:c.titolo, descrizione:c.descrizione, categoria:"caa", tipo:c.tipo||"", discipline:[c.disciplina], ordine:c.argomento, formato:"pdf", file:"../caa/file/"+c.file, anteprima:c.anteprima?"../caa/anteprime/"+c.anteprima:"", pagine:c.pagine, tag:["CAA","simboli",c.argomento], data:c.data||"2026-11"}; })).sort(function(a,b){ return (b.data||"").localeCompare(a.data||""); });
+  var TIPI = window.CAA_TIPI || [];
+  function tipoDi(id){ for(var i=0;i<TIPI.length;i++) if(TIPI[i].id===id) return TIPI[i]; return null; }
+  var stato = {cat:"tutti", tipo:"", disc:"", q:""};
 
   function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
   function catDi(id){ for(var i=0;i<CATEGORIE.length;i++) if(CATEGORIE[i].id===id) return CATEGORIE[i]; return {id:id,nome:id,ico:"📄"}; }
-  function testo(m){ return [m.titolo,m.descrizione,(m.tag||[]).join(" "),(m.crediti||[]).map(function(c){return c.nome+" "+(c.handle||"");}).join(" "),(m.discipline||[]).map(function(d){return DISCIPLINE[d]||d;}).join(" "),m.ordine].join(" ").toLowerCase(); }
-  function passa(m, ignoraDisc){
+  function testo(m){ var tp=m.tipo&&tipoDi(m.tipo); return [tp?tp.nome:"",m.titolo,m.descrizione,(m.tag||[]).join(" "),(m.crediti||[]).map(function(c){return c.nome+" "+(c.handle||"");}).join(" "),(m.discipline||[]).map(function(d){return DISCIPLINE[d]||d;}).join(" "),m.ordine].join(" ").toLowerCase(); }
+  function passa(m, ignoraDisc, ignoraTipo){
     if(stato.cat!=="tutti" && m.categoria!==stato.cat) return false;
+    if(!ignoraTipo && stato.tipo && m.tipo!==stato.tipo) return false;
     if(!ignoraDisc && stato.disc && (m.discipline||[]).indexOf(stato.disc)<0) return false;
     if(stato.q && testo(m).indexOf(stato.q)<0) return false;
     return true;
@@ -292,6 +308,17 @@
       html += '<li role="option" tabindex="0" data-cat="'+c.id+'" aria-selected="'+on+'" class="'+(on?"active ":"")+(n?"":"empty")+'"><span><span class="cat-ico" aria-hidden="true">'+c.ico+'</span>'+esc(c.nome)+'</span><span class="cat-count">'+n+'</span></li>';
     });
     ul.innerHTML=html;
+  }
+
+  function disegnaTipi(){
+    var bar=document.getElementById("tipo-bar");
+    if(stato.cat!=="caa" || !TIPI.length){ bar.hidden=true; bar.innerHTML=""; return; }
+    var html="";
+    TIPI.forEach(function(t){
+      var n=dati.filter(function(m){ return m.tipo===t.id && passa(m,true,true); }).length;
+      html+='<button class="tipo" type="button" data-tipo="'+t.id+'" aria-pressed="'+(stato.tipo===t.id)+'"><span class="tipo-ico" aria-hidden="true">'+t.ico+'</span><b>'+esc(t.nome)+'</b><span class="n">'+n+'</span><small>'+esc(t.desc)+'</small></button>';
+    });
+    bar.innerHTML=html; bar.hidden=false;
   }
 
   function disegnaDiscipline(){
@@ -326,7 +353,8 @@
     var esterno = !m.pagina && link;
     var tags = (m.discipline||[]).map(function(d){return '<span class="tag tag-disc">'+esc(DISCIPLINE[d]||d)+'</span>';}).join("")
              + (m.tag||[]).map(function(t){return '<span class="tag">'+esc(t)+'</span>';}).join("");
-    var meta = esc(c.nome) + (m.ordine ? " · "+esc(m.ordine) : "");
+    var tp = m.tipo && tipoDi(m.tipo);
+    var meta = (tp ? esc(c.nome)+" · "+esc(tp.nome) : esc(c.nome)) + (m.ordine ? " · "+esc(m.ordine) : "");
     var dentro =
       (m.anteprima ? '<div class="card-thumb" style="background-image:url(\''+encodeURI("file/"+m.anteprima)+'\')" role="img" aria-label="Anteprima: '+esc(m.titolo)+'"></div>' : '<div class="card-accent"></div>')+
       '<div class="card-body">'+
@@ -357,33 +385,35 @@
       g.innerHTML='<div class="empty-state"><strong>Nessun materiale con questi filtri</strong>Prova un\'altra disciplina o un\'altra parola.<br><button type="button" id="azzera">Mostra tutti i materiali</button></div>';
     } else g.innerHTML=vis.map(scheda).join("");
     var nomeCat = stato.cat==="tutti" ? "Tutti i materiali" : catDi(stato.cat).nome;
+    if(stato.tipo && tipoDi(stato.tipo)) nomeCat += " · " + tipoDi(stato.tipo).nome;
     document.getElementById("section-label").textContent = nomeCat + (stato.disc ? " · "+(DISCIPLINE[stato.disc]||stato.disc) : "");
     document.getElementById("results-count").textContent = dati.length ? (vis.length===1?"1 materiale":vis.length+" materiali") : "";
   }
 
   function salvaUrl(){
-    var p=[]; if(stato.cat!=="tutti") p.push("cat="+stato.cat); if(stato.disc) p.push("disc="+encodeURIComponent(stato.disc));
+    var p=[]; if(stato.cat!=="tutti") p.push("cat="+stato.cat); if(stato.tipo) p.push("tipo="+stato.tipo); if(stato.disc) p.push("disc="+encodeURIComponent(stato.disc));
     try{ history.replaceState(null,"",p.length?"#"+p.join("&"):location.pathname+location.search); }catch(e){}
   }
   function leggiUrl(){
     location.hash.replace(/^#/,"").split("&").forEach(function(kv){
-      var x=kv.split("="); if(x[0]==="cat"&&x[1]) stato.cat=x[1]; if(x[0]==="disc"&&x[1]) stato.disc=decodeURIComponent(x[1]);
+      var x=kv.split("="); if(x[0]==="cat"&&x[1]) stato.cat=x[1]; if(x[0]==="tipo"&&x[1]&&tipoDi(x[1])) stato.tipo=x[1]; if(x[0]==="disc"&&x[1]) stato.disc=decodeURIComponent(x[1]);
     });
   }
-  function tutto(){ disegnaCategorie(); disegnaDiscipline(); disegnaGriglia(); salvaUrl(); }
+  function tutto(){ if(stato.cat!=="caa") stato.tipo=""; disegnaCategorie(); disegnaTipi(); disegnaDiscipline(); disegnaGriglia(); salvaUrl(); }
 
-  function scegliCat(li){ if(!li) return; stato.cat=li.getAttribute("data-cat"); stato.disc=""; tutto(); }
+  function scegliCat(li){ if(!li) return; stato.cat=li.getAttribute("data-cat"); stato.tipo=""; stato.disc=""; tutto(); }
   var ul=document.getElementById("cat-list");
   ul.addEventListener("click",function(e){ scegliCat(e.target.closest("li[data-cat]")); });
   ul.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); scegliCat(e.target.closest("li[data-cat]")); var li=ul.querySelector('[data-cat="'+stato.cat+'"]'); if(li) li.focus(); }});
+  document.getElementById("tipo-bar").addEventListener("click",function(e){ var b=e.target.closest("button[data-tipo]"); if(!b) return; var t=b.getAttribute("data-tipo"); stato.tipo = stato.tipo===t ? "" : t; stato.disc=""; tutto(); });
   document.getElementById("disc-bar").addEventListener("click",function(e){ var b=e.target.closest("button[data-disc]"); if(!b) return; stato.disc=b.getAttribute("data-disc"); tutto(); });
-  document.getElementById("grid").addEventListener("click",function(e){ if(e.target.id==="azzera"){ stato={cat:"tutti",disc:"",q:""}; document.getElementById("search-input").value=""; tutto(); }});
-  document.getElementById("search-input").addEventListener("input",function(e){ stato.q=e.target.value.toLowerCase().trim(); disegnaDiscipline(); disegnaGriglia(); });
+  document.getElementById("grid").addEventListener("click",function(e){ if(e.target.id==="azzera"){ stato={cat:"tutti",tipo:"",disc:"",q:""}; document.getElementById("search-input").value=""; tutto(); }});
+  document.getElementById("search-input").addEventListener("input",function(e){ stato.q=e.target.value.toLowerCase().trim(); disegnaTipi(); disegnaDiscipline(); disegnaGriglia(); });
 
   leggiUrl(); tutto();
 })();
 </script>
-<script src="../vetrina.js" data-cards="#grid .card" data-filters="#cat-list li" data-key="data-cat" data-card-key="data-cats" data-list=".content &gt; .content-header, #disc-bar, #grid" data-mount=".content &gt; .content-header" data-search="#search-input" data-ultimo="first" data-noun="materiale|materiali"></script>
+<script src="../vetrina.js" data-cards="#grid .card" data-filters="#cat-list li" data-key="data-cat" data-card-key="data-cats" data-list=".content &gt; .content-header, #tipo-bar, #disc-bar, #grid" data-mount=".content &gt; .content-header" data-search="#search-input" data-ultimo="first" data-noun="materiale|materiali"></script>
 <script src="../lingua.js" defer></script>
 <script src="../statistiche.js" defer></script>
 </body>

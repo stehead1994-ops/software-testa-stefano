@@ -881,5 +881,63 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Il sudoku di ADELIA",
+    "descrizione": "Gioco online di sudoku con i simboli: in ogni riga, colonna e riquadro ogni simbolo una volta sola. Animali, frutta, forme o numeri, griglie 4×4, 6×6 e 9×9, avviso degli errori e aiuto. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/sudoku.html",
+    "anteprima": "mente-in-gioco-sudoku.png",
+    "tag": [
+      "logica",
+      "sudoku",
+      "ragionamento",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Continua la serie",
+    "descrizione": "Gioco online sulle regolarità: si guarda una fila di carte che si ripete (mela, mela, banana…) e si sceglie quella che manca. Quattro livelli, con frutta, animali, forme o colori. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/serie.html",
+    "anteprima": "mente-in-gioco-serie.png",
+    "tag": [
+      "logica",
+      "sequenze",
+      "pattern",
+      "offline"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Dove si trova ADELIA?",
+    "descrizione": "Gioco online sui concetti spaziali con i simboli: ADELIA è sopra, sotto, dentro, dietro, vicino… Si sceglie la parola giusta per la scena o la scena giusta per la parola. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "geografia"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/dove.html",
+    "anteprima": "mente-in-gioco-dove.png",
+    "tag": [
+      "concetti spaziali",
+      "CAA",
+      "linguaggio",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;

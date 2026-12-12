@@ -345,17 +345,22 @@
     </div>
   </section>
 
-  <div class="presti">
   <section class="area" id="numeri">
-    <h2><i style="background:#1D9E75"></i>Numeri e calcolo</h2>
-    <div class="presto">I giochi di quest'area sono in preparazione.</div>
+    <h2><i style="background:#1D9E75"></i>Logica e numeri</h2>
+    <p>Trovare la regola, ragionare con calma, escludere le possibilità una alla volta.</p>
+    <div class="giochi">
+      <article class="gioco"><a href="sudoku.html" tabindex="-1" aria-hidden="true"><img src="anteprima-sudoku.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>Il sudoku di ADELIA</h3><span class="tag">Logica · 4×4, 6×6 e 9×9</span><p>In ogni riga, colonna e riquadro ogni simbolo una volta sola. Si gioca con animali, frutta, forme o numeri, su griglie da 4×4 a 9×9 e con poche o tante caselle vuote. Si può farsi avvisare subito degli errori e chiedere un aiuto.</p><div class="azioni"><a class="gioca" href="sudoku.html">Gioca online →</a><a class="scarica" href="sudoku.html" download="sudoku.html">Scarica per usarlo offline</a></div></div></article>
+      <article class="gioco"><a href="serie.html" tabindex="-1" aria-hidden="true"><img src="anteprima-serie.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>Continua la serie</h3><span class="tag">Logica · regolarità e sequenze</span><p>Mela, mela, banana, mela, mela, banana… Si guarda la fila, si scopre la regola che si ripete e si sceglie la carta che manca, alla fine o in mezzo. Quattro livelli, con frutta, animali, forme o colori.</p><div class="azioni"><a class="gioca" href="serie.html">Gioca online →</a><a class="scarica" href="serie.html" download="serie.html">Scarica per usarlo offline</a></div></div></article>
+    </div>
   </section>
 
   <section class="area" id="lettura">
     <h2><i style="background:#B5373A"></i>Lettura e linguaggio</h2>
-    <div class="presto">I giochi di quest'area sono in preparazione.</div>
+    <p>Le parole dello spazio, del tempo e delle relazioni, anche con i simboli.</p>
+    <div class="giochi">
+      <article class="gioco"><a href="dove.html" tabindex="-1" aria-hidden="true"><img src="anteprima-dove.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>Dove si trova ADELIA?</h3><span class="tag">Concetti spaziali · con i simboli</span><p>ADELIA è sopra, sotto, dentro, dietro, vicino alla scatola o al tavolo. Si guarda la scena e si sceglie la parola con il suo simbolo, oppure si legge la parola e si trova la scena giusta. Si scelgono i concetti, da sopra e sotto fino a destra e sinistra.</p><div class="azioni"><a class="gioca" href="dove.html">Gioca online →</a><a class="scarica" href="dove.html" download="dove.html">Scarica per usarlo offline</a></div></div></article>
+    </div>
   </section>
-  </div>
   </div>
   </div>
   </div>
@@ -369,7 +374,7 @@
 (function(){
   document.documentElement.classList.add('js');
   var mig=document.getElementById('mig'), lato=document.getElementById('lato'), home=document.getElementById('home'), aree=document.getElementById('aree');
-  var META={'funzioni-esecutive':['🧩','Pianificare, fermarsi prima di agire, cambiare regola e strategia.'],'attenzione-memoria':['👀','Tenere a mente, ascoltare, guardare con attenzione.'],'primi-passi':['🖱️','Mouse, tastiera, finestre, cartelle e tasti speciali.'],'coding':['🤖','Mettere in fila le istruzioni, leggere e scrivere un codice.'],'numeri':['🔢','In preparazione.'],'lettura':['📖','In preparazione.']};
+  var META={'funzioni-esecutive':['🧩','Pianificare, fermarsi prima di agire, cambiare regola e strategia.'],'attenzione-memoria':['👀','Tenere a mente, ascoltare, guardare con attenzione.'],'primi-passi':['🖱️','Mouse, tastiera, finestre, cartelle e tasti speciali.'],'coding':['🤖','Mettere in fila le istruzioni, leggere e scrivere un codice.'],'numeri':['🔢','Sudoku e serie: trovare la regola e ragionare.'],'lettura':['📖','Le parole dello spazio, anche con i simboli.']};
   var A=[].slice.call(aree.querySelectorAll('section.area')).map(function(s){
     var g=[].slice.call(s.querySelectorAll('article.gioco')).map(function(a){var f=a.querySelector('.gioca').getAttribute('href');a.id='g-'+f.replace('.html','');return {el:a,tit:a.querySelector('h3').textContent,f:f,img:a.querySelector('img').getAttribute('src'),testo:a.textContent.toLowerCase()};});
     return {id:s.id,el:s,nome:s.querySelector('h2').textContent.trim(),col:s.querySelector('h2 i').style.background,g:g};
