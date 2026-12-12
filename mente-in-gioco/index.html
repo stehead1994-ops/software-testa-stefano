@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" class="js-no">
 <head>
 <meta charset="UTF-8">
 <link rel="canonical" href="https://maestrotesta.com/mente-in-gioco/">
@@ -195,6 +195,59 @@
   .azioni .scarica { border:1.5px solid #d3dbe7; color:var(--testo); }
   .azioni .scarica:hover { border-color:var(--blu); }
   .presto { border:2px dashed #d3dbe7; border-radius:18px; padding:20px; color:var(--sub); font-size:14.5px; background:#fbfcfe; }
+
+  /* ── MENTE IN GIOCO: aree e barra laterale ── */
+  .mig { display:block; scroll-margin-top:68px; }
+  .mig.con-lato { display:grid; grid-template-columns:250px minmax(0,1fr); gap:2rem; align-items:start; }
+  .lato { position:sticky; top:68px; background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:12px; display:flex; flex-direction:column; gap:10px; max-height:calc(100vh - 84px); overflow:auto; }
+  .lato[hidden] { display:none; }
+  .lato .tutte { font-size:13.5px; font-weight:600; color:var(--blu); text-decoration:none; padding:6px 8px; border-radius:8px; }
+  .lato .tutte:hover { background:var(--grigio); }
+  .cerca { position:relative; }
+  .cerca input { width:100%; padding:10px 12px 10px 36px; border-radius:10px; border:1.5px solid #dfe5ee; font:inherit; font-size:14px; background:var(--grigio); color:var(--testo); }
+  .cerca input:focus { outline:none; border-color:var(--blu); background:#fff; }
+  .cerca svg { position:absolute; left:11px; top:50%; transform:translateY(-50%); width:17px; height:17px; color:var(--sub); pointer-events:none; }
+  .lato-titolo { font-size:11px; font-weight:700; letter-spacing:1.6px; text-transform:uppercase; color:var(--sub); padding:4px 8px 0; }
+  .lato ul { list-style:none; display:flex; flex-direction:column; gap:2px; }
+  .lato .ar > a { display:flex; align-items:center; gap:9px; padding:8px; border-radius:10px; text-decoration:none; color:var(--testo); font-size:14.5px; font-weight:600; }
+  .lato .ar > a:hover { background:var(--grigio); }
+  .lato .ar > a i { width:10px; height:10px; border-radius:50%; flex:none; }
+  .lato .ar > a .n { margin-left:auto; font-size:12px; font-weight:700; color:var(--sub); background:var(--grigio); border-radius:999px; padding:1px 8px; }
+  .lato .ar.attiva > a { background:#eef2fa; color:var(--blu); }
+  .lato .ar.attiva > a .n { background:var(--blu); color:#fff; }
+  .lato .ar.spenta > a { color:#9aa5b5; }
+  .lato .sotto { padding:2px 0 6px 27px; gap:0; }
+  .lato .sotto a { display:block; font-size:13.5px; color:var(--sub); text-decoration:none; padding:5px 8px; border-radius:8px; border-left:2px solid #e2e8f0; }
+  .lato .sotto a:hover { color:var(--blu); background:var(--grigio); border-left-color:var(--blu); }
+  .riquadri-testa { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:1rem; }
+  .riquadri-testa h2 { font-family:'Playfair Display',serif; font-size:1.6rem; color:var(--blu2); }
+  .riquadri-testa .cerca { width:min(100%,340px); }
+  .riquadri { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr)); gap:16px; }
+  .riquadro { position:relative; display:flex; flex-direction:column; background:#fff; border:1px solid #e2e8f0; border-radius:18px; overflow:hidden; text-decoration:none; color:var(--testo); transition:transform .15s, box-shadow .15s; }
+  .riquadro:hover, .riquadro:focus-visible { transform:translateY(-3px); box-shadow:0 12px 30px rgba(0,48,135,.13); outline:none; }
+  .riquadro .fascia { height:96px; background:var(--c); position:relative; display:flex; align-items:flex-end; padding:0 16px; gap:6px; overflow:hidden; }
+  .riquadro .fascia .ic { position:absolute; left:16px; top:14px; font-size:34px; }
+  .riquadro .fascia img { width:31%; aspect-ratio:16/9; object-fit:cover; border-radius:8px 8px 0 0; box-shadow:0 -2px 10px rgba(0,0,0,.18); margin-left:auto; transform:translateY(6px); }
+  .riquadro .fascia img + img { margin-left:0; }
+  .riquadro .dentro { padding:14px 16px 16px; display:flex; flex-direction:column; gap:4px; flex:1; }
+  .riquadro h3 { font-family:'Playfair Display',serif; font-size:1.25rem; }
+  .riquadro p { font-size:14px; color:var(--sub); line-height:1.5; flex:1; }
+  .riquadro .piede { display:flex; justify-content:space-between; align-items:center; margin-top:8px; font-weight:700; font-size:14px; color:var(--blu); }
+  .riquadro .piede span:first-child { color:var(--sub); font-weight:600; font-size:13px; }
+  .riquadro.spento { opacity:.6; pointer-events:none; }
+  .riquadro.spento .fascia { filter:grayscale(.6); }
+  .vista-titolo { display:flex; align-items:center; gap:12px; margin-bottom:.4rem; }
+  .nessuno { background:#fff; border:2px dashed #d3dbe7; border-radius:16px; padding:22px; color:var(--sub); text-align:center; }
+  .js .mig:not(.con-lato) .aree { display:none; }
+  .gioco.evidenzia { box-shadow:0 0 0 4px #F8B81F, 0 10px 28px rgba(0,48,135,.12); }
+  .gioco p { display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
+  @media(max-width:860px) {
+    .mig.con-lato { grid-template-columns:minmax(0,1fr); gap:1rem; }
+    .lato { position:static; max-height:none; }
+    .lato ul.aree-l { flex-direction:row; flex-wrap:wrap; gap:6px; }
+    .lato .ar > a { border:1px solid #e2e8f0; padding:6px 10px; font-size:13.5px; }
+    .lato .sotto, .lato .lato-titolo { display:none; }
+  }
 </style>
 </head>
 <body>
@@ -237,7 +290,11 @@
     <div><b>Nessun dato raccolto</b>I progressi restano solo sul dispositivo che si sta usando.</div>
   </div>
 
-  <div class="aree">
+  <div class="mig" id="mig">
+  <aside class="lato" id="lato" hidden aria-label="Aree e giochi"></aside>
+  <div class="mig-main">
+  <div id="home"></div>
+  <div class="aree" id="aree">
   <section class="area" id="funzioni-esecutive">
     <h2><i style="background:#E07A1F"></i>Funzioni esecutive</h2>
     <p>Pianificare, fermarsi prima di agire, cambiare regola e strategia.</p>
@@ -299,12 +356,76 @@
   </section>
   </div>
   </div>
+  </div>
+  </div>
 </div>
 
 <footer>
   <strong>L'Archivio del Maestro Stefano Testa</strong> · <a href="../index.html">Torna all'Archivio</a> · <a href="../materiali/index.html">Materiali</a> · <a href="../zaino/index.html">Zaino smart</a>
   <p>© 2026 Stefano Testa · Simboli ADELIA · DOI 10.5281/zenodo.20668858 · Licenza CC BY-NC-SA 4.0</p>
 </footer>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var mig=document.getElementById('mig'), lato=document.getElementById('lato'), home=document.getElementById('home'), aree=document.getElementById('aree');
+  var META={'funzioni-esecutive':['🧩','Pianificare, fermarsi prima di agire, cambiare regola e strategia.'],'attenzione-memoria':['👀','Tenere a mente, ascoltare, guardare con attenzione.'],'primi-passi':['🖱️','Mouse, tastiera, finestre, cartelle e tasti speciali.'],'coding':['🤖','Mettere in fila le istruzioni, leggere e scrivere un codice.'],'numeri':['🔢','In preparazione.'],'lettura':['📖','In preparazione.']};
+  var A=[].slice.call(aree.querySelectorAll('section.area')).map(function(s){
+    var g=[].slice.call(s.querySelectorAll('article.gioco')).map(function(a){var f=a.querySelector('.gioca').getAttribute('href');a.id='g-'+f.replace('.html','');return {el:a,tit:a.querySelector('h3').textContent,f:f,img:a.querySelector('img').getAttribute('src'),testo:a.textContent.toLowerCase()};});
+    return {id:s.id,el:s,nome:s.querySelector('h2').textContent.trim(),col:s.querySelector('h2 i').style.background,g:g};
+  });
+  var presti=aree.querySelector('.presti');
+  function el(t,a,c){var e=document.createElement(t);for(var k in (a||{}))e.setAttribute(k,a[k]);(c||[]).forEach(function(x){if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));});return e;}
+  var lente='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
+  function campoCerca(id){var w=el('div',{'class':'cerca'});w.innerHTML=lente;var i=el('input',{type:'search',id:id,placeholder:'Cerca un gioco…','aria-label':'Cerca un gioco'});w.append(i);var su=function(){var q=i.value.trim();if(q){if(location.hash!=='#cerca')history.replaceState(null,'','#cerca');mostra('cerca',q);}else{history.replaceState(null,'',location.pathname+location.search);mostra('');var q1=document.getElementById('q1');if(q1)q1.value='';}};i.addEventListener('input',su);i.addEventListener('search',su);return w;}
+  /* pagina iniziale: le macro aree */
+  var tot=A.reduce(function(s,a){return s+a.g.length;},0);
+  var griglia=el('div',{'class':'riquadri'});
+  A.forEach(function(a){var m=META[a.id]||['🎲',''];var r=el('a',{'class':'riquadro'+(a.g.length?'':' spento'),href:'#'+a.id,style:'--c:'+a.col});
+    var f=el('div',{'class':'fascia'},[el('span',{'class':'ic','aria-hidden':'true'},[m[0]])]);a.g.slice(0,3).forEach(function(g){f.append(el('img',{src:g.img,alt:'',loading:'lazy'}));});
+    r.append(f,el('div',{'class':'dentro'},[el('h3',{},[a.nome]),el('p',{},[m[1]]),el('div',{'class':'piede'},[el('span',{},[a.g.length?(a.g.length+(a.g.length===1?' gioco':' giochi')):'In preparazione']),a.g.length?el('span',{},['Apri →']):null])]));griglia.append(r);});
+  var cerca1=campoCerca('q1');
+  home.append(el('div',{'class':'riquadri-testa'},[el('h2',{},['Scegli un\'area']),cerca1]),griglia,el('p',{style:'margin-top:1rem;font-size:14px'},[el('a',{href:'#tutti',style:'color:var(--blu);font-weight:600'},['Oppure vedi tutti i '+tot+' giochi in un unico elenco →'])]));
+  /* barra laterale */
+  function disegnaLato(att){
+    lato.replaceChildren();
+    var q=document.getElementById('q2');var val=q?q.value:'';
+    lato.append(el('a',{'class':'tutte',href:'#'},['← Tutte le aree']));
+    var c2=campoCerca('q2');c2.querySelector('input').value=val;lato.append(c2);
+    lato.append(el('div',{'class':'lato-titolo'},['Aree']));
+    var ul=el('ul',{'class':'aree-l'});
+    ul.append(el('li',{'class':'ar'+(att==='tutti'?' attiva':'')},[el('a',{href:'#tutti'},[el('i',{style:'background:#14202B'}),'Tutti i giochi',el('span',{'class':'n'},[String(tot)])])]));
+    A.forEach(function(a){var li=el('li',{'class':'ar'+(att===a.id?' attiva':'')+(a.g.length?'':' spenta')},[el('a',{href:'#'+a.id},[el('i',{style:'background:'+a.col}),a.nome,el('span',{'class':'n'},[String(a.g.length)])])]);
+      if(att===a.id&&a.g.length){var s=el('ul',{'class':'sotto'});a.g.forEach(function(g){var l=el('a',{href:'#'+a.id},[g.tit]);l.addEventListener('click',function(e){e.preventDefault();vaiA(g);});s.append(el('li',{},[l]));});li.append(s);}
+      ul.append(li);});
+    lato.append(ul);
+  }
+  function vaiA(g){g.el.scrollIntoView({behavior:'smooth',block:'center'});g.el.classList.add('evidenzia');setTimeout(function(){g.el.classList.remove('evidenzia');},1600);var a=g.el.querySelector('.gioca');a&&a.focus({preventScroll:true});}
+  function mostra(v,q){
+    if(!v){mig.classList.remove('con-lato');lato.hidden=true;home.hidden=false;return;}
+    home.hidden=true;mig.classList.add('con-lato');lato.hidden=false;
+    var vuoto=aree.querySelector('.nessuno');if(vuoto)vuoto.remove();
+    var n=0;
+    A.forEach(function(a){var vis;
+      if(v==='cerca'){var ql=(q||'').toLowerCase();var k=0;a.g.forEach(function(g){var ok=g.testo.indexOf(ql)>=0||a.nome.toLowerCase().indexOf(ql)>=0;g.el.hidden=!ok;if(ok)k++;});vis=k>0;n+=k;}
+      else{a.g.forEach(function(g){g.el.hidden=false;});vis=v==='tutti'?true:a.id===v;}
+      a.el.hidden=!vis;});
+    if(presti)presti.style.display=(v==='numeri'||v==='lettura')?'block':(v==='tutti'?'':'contents');
+    if(v==='cerca'&&!n)aree.prepend(el('p',{'class':'nessuno'},['Nessun gioco trovato per «'+q+'». Prova con un\'altra parola, per esempio «mouse», «memoria» o «coding».']));
+    if(v!=='cerca'||!document.getElementById('q2')){disegnaLato(v==='cerca'?'':v);}
+    else{[].forEach.call(lato.querySelectorAll('.ar'),function(li){li.classList.remove('attiva');});}
+    if(v==='cerca'){var i=document.getElementById('q2');if(document.activeElement!==i){i.value=q;i.focus();i.setSelectionRange(i.value.length,i.value.length);}}
+  }
+  function daHash(scorri){var h=decodeURIComponent(location.hash.slice(1));
+    if(h==='cerca'){var q=(document.getElementById('q2')||document.getElementById('q1')).value;if(q)return mostra('cerca',q);h='';}
+    if(h.indexOf('g-')===0){var g=null;A.forEach(function(a){a.g.forEach(function(x){if(x.el.id===h)g={a:a,g:x};});});if(g){mostra(g.a.id);setTimeout(function(){vaiA(g.g);},50);return;}h='';}
+    if(h&&h!=='tutti'&&!A.some(function(a){return a.id===h;}))h='';
+    mostra(h);
+    if(scorri)mig.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  window.addEventListener('hashchange',function(){daHash(true);});
+  daHash(false);
+})();
+</script>
 <script src="../lingua.js" defer></script>
 <script src="../statistiche.js" defer></script>
 </body>

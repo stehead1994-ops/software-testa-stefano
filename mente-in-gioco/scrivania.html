@@ -75,7 +75,7 @@ body.calma .coriandoli{display:none}
 .ico span{font-weight:700;font-size:13px;line-height:1.15;text-align:center;color:#0B1A2B;background:rgba(255,255,255,.7);border-radius:5px;padding:0 4px;pointer-events:none;word-break:break-word}
 .ico.sel{background:rgba(30,111,184,.25);border-color:rgba(30,111,184,.7)}
 .ico.bersaglio{background:rgba(30,111,184,.35);border-color:#1E6FB8}
-.ico.trascina{opacity:.85;z-index:40;pointer-events:none}
+.ico.trascina{opacity:.9;z-index:100000;pointer-events:none;background:rgba(255,255,255,.5)}
 .ico.aiuto,.fin .tb button.aiuto,.barra-t .aiuto{animation:aiuto 1s ease-in-out infinite;box-shadow:0 0 0 4px var(--giallo)}
 @keyframes aiuto{50%{box-shadow:0 0 0 9px rgba(248,184,31,.4)}}
 .fin{position:absolute;background:#fff;border-radius:10px;box-shadow:0 14px 40px rgba(0,0,0,.28);display:flex;flex-direction:column;overflow:hidden;min-width:220px;z-index:10}
@@ -94,7 +94,7 @@ body.calma .coriandoli{display:none}
 .fin .grande{display:grid;place-items:center;height:100%}
 .fin .grande svg{width:min(70%,260px);height:auto}
 .fin.bersaglio{outline:4px solid #1E6FB8}
-.barra-t{position:absolute;left:0;right:0;bottom:0;height:44px;background:#0B2A5B;display:flex;align-items:center;gap:6px;padding:0 8px;z-index:30}
+.barra-t{position:absolute;left:0;right:0;bottom:0;height:44px;background:#0B2A5B;display:flex;align-items:center;gap:6px;padding:0 8px;z-index:99999}
 .barra-t .avvio{width:36px;height:36px;border-radius:8px;background:#fff;display:grid;place-items:center}
 .barra-t .avvio img{height:28px}
 .barra-t .task{height:34px;border:0;border-radius:6px;background:rgba(255,255,255,.14);color:#fff;font-weight:700;padding:0 10px;display:flex;align-items:center;gap:6px;cursor:pointer;max-width:150px;font-size:13px}
@@ -273,7 +273,8 @@ function gioca() {
   function icona(it) {
     const el = $('div', { class: 'ico' + (selez === it.id ? ' sel' : ''), tabindex: 0, role: 'button', 'aria-label': (it.tipo === 'cartella' ? 'Cartella ' : it.tipo === 'file' ? 'File ' : '') + nomeDi(it), 'data-id': it.id });
     el.innerHTML = svgDi(it); el.append($('span', {}, nomeDi(it)));
-    let giu = null, ultimo = 0, trasc = false, lungo = null, dx = 0, dy = 0;
+    let giu = null, ultimo = 0, trasc = false, lungo = null, dx = 0, dy = 0, fantasma = null;
+    const togliFantasma = () => { if (fantasma) { fantasma.remove(); fantasma = null; } el.style.opacity = ''; };
     el.addEventListener('pointerdown', e => {
       if (e.button === 2) return; e.stopPropagation(); chiudiMenu();
       giu = [e.clientX, e.clientY]; trasc = false; el.setPointerCapture(e.pointerId);
@@ -282,18 +283,19 @@ function gioca() {
     });
     el.addEventListener('pointermove', e => {
       if (!giu) return;
-      if (!trasc && Math.hypot(e.clientX - giu[0], e.clientY - giu[1]) > 7 && it.tipo === 'file') { trasc = true; clearTimeout(lungo); const s = schermo.getBoundingClientRect(); el.classList.add('trascina'); if (el.parentElement !== schermo) { schermo.append(el); } el.style.position = 'absolute'; el.style.margin = 0; }
-      if (trasc) { const s = schermo.getBoundingClientRect(); el.style.left = (e.clientX - s.left - dx) + 'px'; el.style.top = (e.clientY - s.top - dy) + 'px'; evidenziaDrop(e.clientX, e.clientY, it); }
+      if (!trasc && Math.hypot(e.clientX - giu[0], e.clientY - giu[1]) > 7 && it.tipo === 'file') { trasc = true; clearTimeout(lungo); fantasma = el.cloneNode(true); fantasma.classList.add('trascina'); fantasma.classList.remove('sel', 'aiuto'); fantasma.removeAttribute('data-id'); fantasma.style.position = 'absolute'; fantasma.style.margin = 0; fantasma.style.width = el.offsetWidth + 'px'; schermo.append(fantasma); el.style.opacity = .35; }
+      if (trasc) { const s = schermo.getBoundingClientRect(); fantasma.style.left = (e.clientX - s.left - dx) + 'px'; fantasma.style.top = (e.clientY - s.top - dy) + 'px'; evidenziaDrop(e.clientX, e.clientY, it); }
       else if (Math.hypot(e.clientX - giu[0], e.clientY - giu[1]) > 7) clearTimeout(lungo);
     });
     const su = e => {
       clearTimeout(lungo); if (!giu) return; giu = null;
-      if (trasc) { trasc = false; lascia(it, e.clientX, e.clientY); return; }
+      if (trasc) { trasc = false; togliFantasma(); lascia(it, e.clientX, e.clientY); return; }
       const t = performance.now();
       if (t - ultimo < 550) { ultimo = 0; apri(it); }
       else { ultimo = t; selez = it.id; schermo.querySelectorAll('.ico.sel').forEach(x => x.classList.remove('sel')); el.classList.add('sel'); }
     };
-    el.addEventListener('pointerup', su); el.addEventListener('pointercancel', () => { clearTimeout(lungo); giu = null; if (trasc) { trasc = false; disegna(); } });
+    el.addEventListener('pointerup', su); el.addEventListener('pointercancel', () => { clearTimeout(lungo); giu = null; if (trasc) { trasc = false; togliFantasma(); schermo.querySelectorAll('.bersaglio').forEach(x => x.classList.remove('bersaglio')); } });
+    el.addEventListener('lostpointercapture', () => { if (trasc) { trasc = false; togliFantasma(); schermo.querySelectorAll('.bersaglio').forEach(x => x.classList.remove('bersaglio')); giu = null; } });
     el.addEventListener('contextmenu', e => { e.preventDefault(); e.stopPropagation(); menuDi(it, e.clientX, e.clientY); });
     el.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); apri(it); } else if (e.key === 'ContextMenu' || (e.shiftKey && e.key === 'F10')) { e.preventDefault(); const r = el.getBoundingClientRect(); menuDi(it, r.left + 30, r.top + 30); } });
     return el;
