@@ -729,5 +729,24 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "proteine"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Grande e piccolo",
+    "descrizione": "Gioco online sull'effetto Navon: una figura grande fatta di figure piccole, e si risponde guardando il grande o i piccoli, anche alternando. Con lettere, numeri o forme. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Attenzione e memoria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/navon.html",
+    "anteprima": "mente-in-gioco-navon.png",
+    "tag": [
+      "attenzione",
+      "effetto Navon",
+      "flessibilità",
+      "offline"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
