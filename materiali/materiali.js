@@ -827,7 +827,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "La scrivania di ADELIA",
-    "descrizione": "Un finto computer per imparare cartelle, finestre, file e cestino: doppio clic, chiudere, ridurre e ingrandire le finestre, trascinare i file, svuotare il cestino. Si può anche scaricare e usare offline.",
+    "descrizione": "Un finto computer per imparare cartelle, finestre, file e cestino: doppio clic, chiudere, ridurre e ingrandire le finestre, trascinare i file, creare una nuova cartella, cambiare nome a file e cartelle, svuotare il cestino. Si può anche scaricare e usare offline.",
     "categoria": "giochi",
     "discipline": [
       "trasversale"
