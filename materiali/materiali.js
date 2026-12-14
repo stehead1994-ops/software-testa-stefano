@@ -1106,5 +1106,125 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "stampabile"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Il browser di ADELIA",
+    "descrizione": "Gioco per la scuola primaria: un browser finto e sicuro con siti inventati, per imparare a cliccare i collegamenti, scrivere un indirizzo, usare le frecce, i preferiti e le schede, cercare una parola e riconoscere pubblicità e finestre «HAI VINTO!». Con missioni o esplorazione libera, voce e simboli CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/browser.html",
+    "anteprima": "mente-in-gioco-browser.png",
+    "tag": [
+      "primaria",
+      "internet",
+      "browser",
+      "sicurezza in rete",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La posta di ADELIA",
+    "descrizione": "Gioco per la scuola primaria: una casella di posta elettronica finta e sicura per imparare ad aprire messaggi e allegati, rispondere, scrivere con l'indirizzo e l'oggetto giusti, allegare un file, usare cestino e Inviati e riconoscere i messaggi-trucco da segnalare come spam. Con missioni o esplorazione libera, voce e simboli CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/posta.html",
+    "anteprima": "mente-in-gioco-posta.png",
+    "tag": [
+      "primaria",
+      "posta elettronica",
+      "email",
+      "sicurezza in rete",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il quaderno di ADELIA",
+    "descrizione": "Gioco per la scuola primaria: scrivere al computer come in un programma di videoscrittura. Maiuscole con Shift (o tutto in stampato maiuscolo con Bloc Maiusc), punto, accenti, apostrofo, andare a capo, correggere un errore, grassetto, colori e titolo al centro. Il gioco spiega che cosa manca. Con voce e simboli CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/quaderno.html",
+    "anteprima": "mente-in-gioco-quaderno.png",
+    "tag": [
+      "primaria",
+      "videoscrittura",
+      "tastiera",
+      "scrittura",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La password di ADELIA",
+    "descrizione": "Gioco per la scuola primaria sulla password: riconoscere una password forte o debole, inventarne una forte (tre parole a caso, un numero e un simbolo) con il misuratore, capire a chi si può dire e a chi no, ed entrare nel diario segreto con la password inventata. Con voce e simboli CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/password.html",
+    "anteprima": "mente-in-gioco-password.png",
+    "tag": [
+      "primaria",
+      "password",
+      "sicurezza in rete",
+      "cittadinanza digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Salva con nome",
+    "descrizione": "Gioco per la scuola primaria: la finestra «Salva con nome» e «Apri» di un programma. Scegliere la cartella, anche dentro altre cartelle, dare il nome al file, creare una cartella nuova, ritrovare un file, usare «Salva» dopo la prima volta e leggere il messaggio «Il file esiste già». Con voce e simboli CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/salva.html",
+    "anteprima": "mente-in-gioco-salva.png",
+    "tag": [
+      "primaria",
+      "file",
+      "cartelle",
+      "salvare",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il tablet di ADELIA",
+    "descrizione": "Gioco per la primaria (anche infanzia) sui gesti del tablet: toccare, scorrere le pagine e le foto, allargare due dita per ingrandire, tenere premuto per togliere un'app, tirare giù le notifiche, tornare alla Home. Con le dita su un tablet vero o con il mouse. Con voce e simboli CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tablet.html",
+    "anteprima": "mente-in-gioco-tablet.png",
+    "tag": [
+      "primaria",
+      "infanzia",
+      "tablet",
+      "gesti",
+      "touch",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
