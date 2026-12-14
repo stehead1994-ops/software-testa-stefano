@@ -939,5 +939,61 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "offline"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Le parti del computer",
+    "descrizione": "Gioco per la scuola dell'infanzia: una scrivania con un computer fisso; toccando le parti ADELIA dice il nome e a che cosa servono, poi si gioca a trovarle («Dov'è il mouse?»). Con la voce e la CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/parti.html",
+    "anteprima": "mente-in-gioco-parti.png",
+    "tag": [
+      "infanzia",
+      "computer",
+      "propedeutica digitale",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Fisso, portatile o tablet?",
+    "descrizione": "Gioco per la scuola dell'infanzia: si mette ogni oggetto nella casetta giusta (computer fisso, portatile, tablet, telefono o «non è un computer») e ADELIA spiega come si riconoscono. Con la voce. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/dispositivi.html",
+    "anteprima": "mente-in-gioco-dispositivi.png",
+    "tag": [
+      "infanzia",
+      "computer",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Che cosa serve per…?",
+    "descrizione": "Gioco per la scuola dell'infanzia: «Per scrivere le lettere, che cosa uso?» Si tocca la parte del computer giusta (tastiera, mouse, schermo, casse, cuffie, stampante, microfono, telecamera). Con la voce e la CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/serve.html",
+    "anteprima": "mente-in-gioco-serve.png",
+    "tag": [
+      "infanzia",
+      "computer",
+      "propedeutica digitale",
+      "CAA"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;

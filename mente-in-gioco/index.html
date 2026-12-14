@@ -321,6 +321,16 @@
     </div>
   </section>
 
+  <section class="area" id="infanzia">
+    <h2><i style="background:#D24F7E"></i>Il computer all'infanzia</h2>
+    <p>Per chi non sa ancora leggere: le parti del computer, i suoi nomi e a che cosa servono, la differenza tra computer fisso, portatile e tablet. Tutto con la voce, le figure grandi e un tocco alla volta.</p>
+    <div class="giochi">
+      <article class="gioco"><a href="parti.html" tabindex="-1" aria-hidden="true"><img src="anteprima-parti.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>Le parti del computer</h3><span class="tag">Infanzia · nomi delle cose del computer</span><p>Una scrivania con un computer fisso: si tocca una parte e ADELIA dice il nome e a che cosa serve. Poi si gioca a trovarle: «Dov'è il mouse?». Da 4 parti (schermo, tastiera, mouse, unità centrale) fino a 9, con casse, stampante, cuffie, microfono e telecamera.</p><div class="azioni"><a class="gioca" href="parti.html">Gioca online →</a><a class="scarica" href="parti.html" download="parti.html">Scarica per usarlo offline</a></div></div></article>
+      <article class="gioco"><a href="dispositivi.html" tabindex="-1" aria-hidden="true"><img src="anteprima-dispositivi.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>Fisso, portatile o tablet?</h3><span class="tag">Infanzia · riconoscere i computer</span><p>Arriva un oggetto e si mette nella casetta giusta: computer fisso, computer portatile, tablet, telefono, oppure «non è un computer» (televisione, forno, radio). Ogni volta ADELIA spiega come si riconosce.</p><div class="azioni"><a class="gioca" href="dispositivi.html">Gioca online →</a><a class="scarica" href="dispositivi.html" download="dispositivi.html">Scarica per usarlo offline</a></div></div></article>
+      <article class="gioco"><a href="serve.html" tabindex="-1" aria-hidden="true"><img src="anteprima-serve.png" alt="" loading="lazy" width="960" height="540"></a><div class="corpo"><h3>Che cosa serve per…?</h3><span class="tag">Infanzia · a che cosa servono le parti</span><p>«Per scrivere le lettere, che cosa uso?» Si guarda la figura, si ascolta la domanda e si tocca la cosa giusta: tastiera, mouse, schermo, casse, cuffie, stampante e, con tutte le domande, anche microfono, telecamera e pulsante di accensione.</p><div class="azioni"><a class="gioca" href="serve.html">Gioca online →</a><a class="scarica" href="serve.html" download="serve.html">Scarica per usarlo offline</a></div></div></article>
+    </div>
+  </section>
+
   <section class="area" id="primi-passi">
     <h2><i style="background:#1E6FB8"></i>Primi passi al computer</h2>
     <p>Prendere confidenza con mouse, touch e tastiera, giocando: clic, doppio clic, tasto destro, finestre, cartelle e tasti speciali.</p>
@@ -374,7 +384,7 @@
 (function(){
   document.documentElement.classList.add('js');
   var mig=document.getElementById('mig'), lato=document.getElementById('lato'), home=document.getElementById('home'), aree=document.getElementById('aree');
-  var META={'funzioni-esecutive':['🧩','Pianificare, fermarsi prima di agire, cambiare regola e strategia.'],'attenzione-memoria':['👀','Tenere a mente, ascoltare, guardare con attenzione.'],'primi-passi':['🖱️','Mouse, tastiera, finestre, cartelle e tasti speciali.'],'coding':['🤖','Mettere in fila le istruzioni, leggere e scrivere un codice.'],'numeri':['🔢','Sudoku e serie: trovare la regola e ragionare.'],'lettura':['📖','Le parole dello spazio, anche con i simboli.']};
+  var META={'infanzia':['🧸','Le parti del computer, i nomi, fisso, portatile o tablet: con la voce e le figure.'],'funzioni-esecutive':['🧩','Pianificare, fermarsi prima di agire, cambiare regola e strategia.'],'attenzione-memoria':['👀','Tenere a mente, ascoltare, guardare con attenzione.'],'primi-passi':['🖱️','Mouse, tastiera, finestre, cartelle e tasti speciali.'],'coding':['🤖','Mettere in fila le istruzioni, leggere e scrivere un codice.'],'numeri':['🔢','Sudoku e serie: trovare la regola e ragionare.'],'lettura':['📖','Le parole dello spazio, anche con i simboli.']};
   var A=[].slice.call(aree.querySelectorAll('section.area')).map(function(s){
     var g=[].slice.call(s.querySelectorAll('article.gioco')).map(function(a){var f=a.querySelector('.gioca').getAttribute('href');a.id='g-'+f.replace('.html','');return {el:a,tit:a.querySelector('h3').textContent,f:f,img:a.querySelector('img').getAttribute('src'),testo:a.textContent.toLowerCase()};});
     return {id:s.id,el:s,nome:s.querySelector('h2').textContent.trim(),col:s.querySelector('h2 i').style.background,g:g};
