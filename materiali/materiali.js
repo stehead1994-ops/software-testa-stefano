@@ -995,5 +995,60 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "CAA"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Le regole del computer",
+    "descrizione": "Gioco per la scuola dell'infanzia: piccole scene con le figure («Mangio la merenda sopra la tastiera», «Prima mi lavo le mani»); va bene o non va bene? ADELIA spiega il perché. Con la voce e la CAA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/regole.html",
+    "anteprima": "mente-in-gioco-regole.png",
+    "tag": [
+      "infanzia",
+      "computer",
+      "educazione civica digitale",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Accendi e spegni",
+    "descrizione": "Gioco per la scuola dell'infanzia: trovare il pulsante di accensione su computer fisso, portatile, tablet e telefono, aspettare che si accenda e poi spegnere. Con la voce. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/accendi.html",
+    "anteprima": "mente-in-gioco-accendi.png",
+    "tag": [
+      "infanzia",
+      "computer",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Componi il computer",
+    "descrizione": "Gioco per la scuola dell'infanzia: si mette ogni parte del computer sulla sua ombra (con un tocco o trascinando) e alla fine lo si accende. Con la voce. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/componi.html",
+    "anteprima": "mente-in-gioco-componi.png",
+    "tag": [
+      "infanzia",
+      "computer",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
