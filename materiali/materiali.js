@@ -673,7 +673,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "Programma ADELIA",
-    "descrizione": "Gioco online di coding: si costruisce un programma con i blocchi-freccia (o avanti e gira) e il pinguino ADELIA lo esegue fino al pesce. Con i blocchi che ripetono. Si può anche scaricare e usare offline.",
+    "descrizione": "Gioco online di coding: con i blocchi «avanti», «gira a sinistra» e «gira a destra» si programma il pinguino ADELIA fino al pesce, ragionando dal suo punto di vista (S e D sulle pinne, lago che può girare con lei). Con i blocchi che ripetono. Si può anche scaricare e usare offline.",
     "categoria": "giochi",
     "discipline": [
       "trasversale"
@@ -692,7 +692,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "Il codice dei quadretti",
-    "descrizione": "Coding unplugged: leggere un codice di frecce e colorare il percorso, o scrivere il codice di un percorso. Si gioca sullo schermo e si stampano le schede con le soluzioni.",
+    "descrizione": "Coding unplugged dal punto di vista di ADELIA: leggere un codice (avanti, gira a sinistra, gira a destra) e colorare il percorso, o scrivere il codice di un percorso. Si gioca sullo schermo e si stampano le schede con le soluzioni.",
     "categoria": "giochi",
     "discipline": [
       "trasversale"
