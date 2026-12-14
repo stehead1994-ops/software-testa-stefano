@@ -2722,13 +2722,9 @@ window.riapriDaEditor = async () => {
     mostraToast(`🔓 PDP riaperto (${nuovoStato === 'bozza' ? 'bozza' : 'in corso'})`, 'blu');
     scriviLog('riapertura_pdp', pdpCorrenteId, { alunno: nome, chi, motivo: motivo.trim(), da_stato: statoAttuale });
     pdpCorrenteDoc = { ...pdpCorrenteDoc, stato: nuovoStato, riaperto_da: chi, riaperto_data_str: dataStr, riaperto_motivo: motivo.trim() };
-    // Rimuovi banner e riabilita campi
-    ['banner-definitivo','banner-non-redatto'].forEach(id => { const el = document.getElementById(id); if (el) el.remove(); });
-    document.querySelectorAll('#area-editing input, #area-editing textarea, #area-editing select').forEach(el => el.disabled = false);
-    document.querySelectorAll('#area-editing button').forEach(el => el.disabled = false);
-    _aggiornaHeaderEditor(pdpCorrenteDoc);
-    // Ricollegare l'autosave dopo la riapertura (era disabilitato sul PDP chiuso)
-    _collegaAutosave();
+    // Dopo la riapertura il PDP si ricarica dal database: così il modulo riparte con tutti i dati salvati
+    // e l'autosave si collega solo a una scheda completa (mai a un modulo rimasto vuoto).
+    await apriEditor(pdpCorrenteId);
   } catch(e) {
     mostraToast('❌ Errore: ' + (e.code || e.message), 'rosso');
   }
@@ -2816,7 +2812,17 @@ window.apriEditor = async (id) => {
 
     // 3. Aggiorna header e ripristina tutti i dati
     _aggiornaHeaderEditor(pdpCorrenteDoc);
+    // Un PDP chiuso (versione definitiva o da non redigere) ha i campi bloccati già dall'intestazione, ma il ripristino
+    // salta i campi bloccati: senza questo passaggio il PDP chiuso si apriva quasi vuoto. Si sbloccano solo per
+    // riempirli e si ribloccano subito; sul PDP chiuso l'autosave non è collegato, quindi nulla viene scritto.
+    const chiuso = ['protocollato', 'non_redatto'].includes(pdpCorrenteDoc.stato);
+    const areaEd = document.getElementById('area-editing');
+    if (chiuso && areaEd) areaEd.querySelectorAll('input, textarea, select').forEach(el => { el.disabled = false; });
     _ripristinaDatiFirebase(dati, grado);
+    if (chiuso && areaEd) {
+      areaEd.querySelectorAll('input, textarea, select').forEach(el => { el.disabled = true; });
+      areaEd.querySelectorAll('button:not(.guida-btn):not(#banner-definitivo button):not(#banner-non-redatto button)').forEach(el => { el.disabled = true; });
+    }
     _righeBase = _fotografaRighe();
 
     // 4. Rilascia il blocco autosave PRIMA di collegare i listener
