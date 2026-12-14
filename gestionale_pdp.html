@@ -1069,6 +1069,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--grigio-bg); color: 
     </div>
     <div id="tab-pdp">
       <div id="filtri-pdp" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center">
+        <input type="search" id="filtro-pdp-nome" oninput="applicaFiltroPDP()" placeholder="🔎 Cerca alunno (nome o cognome)" aria-label="Cerca alunno per nome o cognome" autocomplete="off" style="padding:6px 12px;border:1.5px solid var(--grigio-bordo);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.85rem;background:white;color:var(--testo);min-width:220px">
         <select id="filtro-pdp-ordine" onchange="applicaFiltroPDP()" style="padding:6px 12px;border:1.5px solid var(--grigio-bordo);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.85rem;background:white;cursor:pointer;color:var(--testo)">
           <option value="">— Tutti gli ordini —</option>
           <option value="infanzia">🌱 Infanzia</option>
@@ -1097,6 +1098,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--grigio-bg); color: 
     </div>
     <div id="tab-archivio" style="display:none">
       <div id="filtri-archivio" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;align-items:center">
+        <input type="search" id="filtro-arch-nome" oninput="applicaFiltroArchivio()" placeholder="🔎 Cerca alunno (nome o cognome)" aria-label="Cerca alunno per nome o cognome" autocomplete="off" style="padding:6px 12px;border:1.5px solid var(--grigio-bordo);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.85rem;background:white;color:var(--testo);min-width:220px">
         <select id="filtro-arch-ordine" onchange="applicaFiltroArchivio()" style="padding:6px 12px;border:1.5px solid var(--grigio-bordo);border-radius:8px;font-family:'DM Sans',sans-serif;font-size:0.85rem;background:white;cursor:pointer;color:var(--testo)">
           <option value="">— Tutti gli ordini —</option>
           <option value="infanzia">🌱 Infanzia</option>
@@ -1852,11 +1854,13 @@ function _renderListaPDP() {
     const fOrdine = document.getElementById('filtro-pdp-ordine')?.value || '';
     const fPlesso = document.getElementById('filtro-pdp-plesso')?.value || '';
     const fStato  = document.getElementById('filtro-pdp-stato')?.value  || '';
+    const fNome   = document.getElementById('filtro-pdp-nome')?.value || '';
     if (fOrdine) docs = docs.filter(p => (p.grado || 'primaria') === fOrdine);
     if (fPlesso) docs = docs.filter(p => (p.dati?.s1_plesso || '').toLowerCase().includes(fPlesso));
     if (fStato)  docs = docs.filter(p => (p.stato || 'bozza') === fStato);
+    if (fNome.trim()) docs = docs.filter(p => _nomeCorrisponde(p.alunno, fNome));
     const countEl = document.getElementById('filtro-pdp-count');
-    if (countEl) countEl.textContent = (fOrdine || fPlesso || fStato) ? `${docs.length} PDP` : '';
+    if (countEl) countEl.textContent = (fOrdine || fPlesso || fStato || fNome.trim()) ? `${docs.length} PDP` : '';
   }
 
   // Filtri referente (stato + ricerca per nome)
@@ -1902,8 +1906,15 @@ function _renderListaPDP() {
 }
 
 window.applicaFiltroPDP  = () => _renderListaPDP();
+// Ricerca per nome: ogni parola scritta deve comparire nel nome dell'alunno, in qualsiasi ordine,
+// senza badare a maiuscole e accenti ("ajla muca", "Muca", "aj" trovano tutti MUCA AJLA).
+const _senzaAccenti = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function _nomeCorrisponde(alunno, cerca) {
+  const nome = _senzaAccenti(alunno);
+  return _senzaAccenti(cerca).split(/\s+/).filter(Boolean).every(par => nome.includes(par));
+}
 window.resetFiltroPDP = () => {
-  ['filtro-pdp-ordine','filtro-pdp-plesso','filtro-pdp-stato'].forEach(id => {
+  ['filtro-pdp-ordine','filtro-pdp-plesso','filtro-pdp-stato','filtro-pdp-nome'].forEach(id => {
     const el = document.getElementById(id); if (el) el.value = '';
   });
   _renderListaPDP();
@@ -1952,11 +1963,13 @@ function _renderArchivioFiltrato() {
   const fOrdine = document.getElementById('filtro-arch-ordine')?.value || '';
   const fPlesso = document.getElementById('filtro-arch-plesso')?.value || '';
   const fStato  = document.getElementById('filtro-arch-stato')?.value  || '';
+  const fNome   = document.getElementById('filtro-arch-nome')?.value || '';
 
   let docs = _archivioAllDocs;
   if (fOrdine) docs = docs.filter(p => (p.grado || 'primaria') === fOrdine);
   if (fPlesso) docs = docs.filter(p => (p.dati?.s1_plesso || '').toLowerCase().includes(fPlesso));
   if (fStato)  docs = docs.filter(p => (p.stato || 'bozza') === fStato);
+  if (fNome.trim()) docs = docs.filter(p => _nomeCorrisponde(p.alunno, fNome));
 
   const countEl = document.getElementById('filtro-arch-count');
   if (countEl) countEl.textContent = docs.length > 0 ? `${docs.length} PDP` : '';
@@ -2028,7 +2041,7 @@ function _renderArchivioFiltrato() {
 
 window.applicaFiltroArchivio = () => _renderArchivioFiltrato();
 window.resetFiltroArchivio = () => {
-  ['filtro-arch-ordine','filtro-arch-plesso','filtro-arch-stato'].forEach(id => {
+  ['filtro-arch-ordine','filtro-arch-plesso','filtro-arch-stato','filtro-arch-nome'].forEach(id => {
     const el = document.getElementById(id); if (el) el.value = '';
   });
   _renderArchivioFiltrato();
