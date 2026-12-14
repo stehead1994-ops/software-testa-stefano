@@ -1050,5 +1050,61 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "propedeutica digitale"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Il mouse magico",
+    "descrizione": "Gioco per la scuola dell'infanzia: tre giochi in fila per i primi passi con il mouse; la torcia (muovere), le bolle (un clic), il colore magico (tenere premuto e muovere). Funziona anche con il dito. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/mousemagico.html",
+    "anteprima": "mente-in-gioco-mousemagico.png",
+    "tag": [
+      "infanzia",
+      "mouse",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "I tasti giganti",
+    "descrizione": "Gioco per la scuola dell'infanzia: una tastiera enorme in stampato maiuscolo per trovare le lettere, scrivere il proprio nome e scoprire spazio, Invio e Cancella. Funziona anche con la tastiera vera. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tastigiganti.html",
+    "anteprima": "mente-in-gioco-tastigiganti.png",
+    "tag": [
+      "infanzia",
+      "tastiera",
+      "lettere",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Schede da stampare: il computer",
+    "descrizione": "Schede A4 per la scuola dell'infanzia: le parti del computer da colorare, il memory dei computer, unisci con una linea, la tastiera di carta. Con i simboli ADELIA e le parole in stampato maiuscolo.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/schede.html",
+    "anteprima": "mente-in-gioco-schede.png",
+    "tag": [
+      "infanzia",
+      "computer",
+      "schede",
+      "stampabile"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
