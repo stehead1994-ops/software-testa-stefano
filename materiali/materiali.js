@@ -1458,5 +1458,86 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "sicurezza in rete"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Sillabe e suoni",
+    "descrizione": "Gioco di consapevolezza fonologica con i simboli ADELIA e la voce: battere le sillabe, trovare la parola che comincia allo stesso modo, la rima, comporre e dividere le parole in sillabe. Tre livelli: infanzia (senza leggere), primaria 1ª–2ª e 3ª–5ª. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/sillabe.html",
+    "anteprima": "mente-in-gioco-sillabe.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "sillabe",
+      "rime",
+      "consapevolezza fonologica",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Ortografia difficile",
+    "descrizione": "Gioco per la primaria sulle difficoltà ortografiche: completare la parola guardando il simbolo e ascoltandola (C/CH, G/GH, GN, GLI, SC, QU/CU/CQU, doppie, H del verbo avere, È/E e accento), con la regola spiegata a ogni errore. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ortografia.html",
+    "anteprima": "mente-in-gioco-ortografia.png",
+    "tag": [
+      "primaria",
+      "ortografia",
+      "dettato",
+      "DSA",
+      "italiano"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Grammatica a colori",
+    "descrizione": "Gioco di grammatica con i colori e le forme Montessori e i simboli ADELIA: uno o tanti, l'articolo giusto, la frase da mettere in ordine, riconoscere articolo, nome, aggettivo e verbo. Livelli per infanzia e primaria. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/grammatica.html",
+    "anteprima": "mente-in-gioco-grammatica.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "grammatica",
+      "Montessori",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Parole per chi arriva",
+    "descrizione": "Gioco di italiano L2 per alunni NAI: le prime parole della scuola e della vita di tutti i giorni con simbolo ADELIA e voce, da scoprire, ascoltare, leggere e scrivere. Undici temi, dalle cose della scuola alle frasi per chiedere aiuto. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/paroleL2.html",
+    "anteprima": "mente-in-gioco-paroleL2.png",
+    "tag": [
+      "NAI",
+      "italiano L2",
+      "intercultura",
+      "CAA",
+      "lessico"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
