@@ -1229,7 +1229,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "L'alfabeto braille",
-    "descrizione": "Gioco sull'alfabeto braille italiano a 6 punti: esplorare la cella e i gruppi di lettere, riconoscere la lettera, comporla accendendo i punti, leggere una parola. Lettere da A a J, tutto l'alfabeto o anche le accentate italiane. Si può anche scaricare e usare offline.",
+    "descrizione": "Gioco sull'alfabeto braille italiano a 6 punti: esplorare la cella e i gruppi di lettere, riconoscere la lettera, comporla accendendo i punti, leggere una parola. Lettere da A a J, tutto l'alfabeto, le accentate italiane, oppure i numeri con il segno di numero e la punteggiatura. Si può anche scaricare e usare offline.",
     "categoria": "giochi",
     "discipline": [
       "tecnologia",
@@ -1244,6 +1244,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "inclusione",
       "disabilità visiva",
       "alfabeto",
+      "numeri",
       "primaria"
     ],
     "data": "2026-12"
@@ -1350,6 +1351,111 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "impostazioni",
       "wi-fi",
       "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Memory braille",
+    "descrizione": "Memory per la scuola primaria: carte coperte con celle braille e lettere, da girare due alla volta per trovare le coppie. Da 3 a 12 coppie, con le lettere da A a J, tutto l'alfabeto, vocali e accentate oppure i numeri. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Braille",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/memorybraille.html",
+    "anteprima": "mente-in-gioco-memorybraille.png",
+    "tag": [
+      "braille",
+      "inclusione",
+      "disabilità visiva",
+      "memoria",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "IA o persona?",
+    "descrizione": "Gioco per la scuola primaria sull'intelligenza artificiale: un chatbot finto che a volte sbaglia con sicurezza, situazioni su come usare l'IA in modo onesto, come scrivere una richiesta chiara e quali dati non dare mai. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "educazione civica"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ia.html",
+    "anteprima": "mente-in-gioco-ia.png",
+    "tag": [
+      "primaria",
+      "intelligenza artificiale",
+      "cittadinanza digitale",
+      "pensiero critico",
+      "privacy"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Cerca bene",
+    "descrizione": "Gioco per la scuola primaria sulla ricerca in internet, con un motore di ricerca finto: scegliere le parole chiave, saltare pubblicità, titoli acchiappa-clic e opinioni a caso, aprire il sito affidabile e trovare la risposta leggendo la pagina. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/cerca.html",
+    "anteprima": "mente-in-gioco-cerca.png",
+    "tag": [
+      "primaria",
+      "ricerca in rete",
+      "fonti affidabili",
+      "cittadinanza digitale",
+      "comprensione del testo"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Posso usarla?",
+    "descrizione": "Gioco per la scuola primaria sul diritto d'autore: quattordici situazioni concrete (disegni propri, foto per la ricerca, canzoni nei video, licenze Creative Commons, citazioni, siti pirata, loghi) in cui scegliere se si può usare, se si può scrivendo la fonte o se serve il permesso. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "educazione civica"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/posso.html",
+    "anteprima": "mente-in-gioco-posso.png",
+    "tag": [
+      "primaria",
+      "diritto d'autore",
+      "Creative Commons",
+      "cittadinanza digitale",
+      "fonti"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Che cosa fai se…",
+    "descrizione": "Gioco per la scuola primaria sul cyberbullismo e le situazioni difficili online: offese nei gruppi, foto girate, sconosciuti, profili falsi, sfide pericolose. Per ognuna si sceglie che cosa fare: non rispondere con cattiveria, salvare le prove, chiedere aiuto a un adulto. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "educazione civica"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/cosafai.html",
+    "anteprima": "mente-in-gioco-cosafai.png",
+    "tag": [
+      "primaria",
+      "cyberbullismo",
+      "cittadinanza digitale",
+      "educazione emotiva",
+      "sicurezza in rete"
     ],
     "data": "2026-12"
   }
