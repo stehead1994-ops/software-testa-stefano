@@ -1226,5 +1226,131 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "propedeutica digitale"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "L'alfabeto braille",
+    "descrizione": "Gioco sull'alfabeto braille italiano a 6 punti: esplorare la cella e i gruppi di lettere, riconoscere la lettera, comporla accendendo i punti, leggere una parola. Lettere da A a J, tutto l'alfabeto o anche le accentate italiane. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Braille",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/braille.html",
+    "anteprima": "mente-in-gioco-braille.png",
+    "tag": [
+      "braille",
+      "inclusione",
+      "disabilità visiva",
+      "alfabeto",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La dattilobraille",
+    "descrizione": "Scrivere in nero e vedere il braille, oppure scrivere in braille con i tasti F D S J K L premuti insieme, come sulla Perkins, e vedere il nero. Missioni con parole da scrivere, tasti grandi per il tablet, stampa del braille come disegno. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Braille",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/dattilo.html",
+    "anteprima": "mente-in-gioco-dattilo.png",
+    "tag": [
+      "braille",
+      "dattilobraille",
+      "Perkins",
+      "inclusione",
+      "disabilità visiva",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Braille da stampare",
+    "descrizione": "Schede A4 da stampare: l'alfabeto braille italiano con lettere accentate e segni, il cartellino con il nome di ogni bambino in braille, la versione da toccare con i cerchi su cui incollare i pallini, e una scheda per leggere parole in braille con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Braille",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/braillestampa.html",
+    "anteprima": "mente-in-gioco-braillestampa.png",
+    "tag": [
+      "braille",
+      "schede da stampare",
+      "inclusione",
+      "disabilità visiva",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Attenti ai trucchi",
+    "descrizione": "Gioco per la scuola primaria: sedici scene realistiche (siti con l'indirizzo quasi uguale, pubblicità che spaventano, sconosciuti in chat, notizie false, app che chiedono troppi permessi, videochiamate da numeri sconosciuti, ma anche messaggi veri) in cui scegliere «Mi fido», «Non mi fido» o «Chiedo a un adulto» e poi trovare l'indizio del trucco. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/trucchi.html",
+    "anteprima": "mente-in-gioco-trucchi.png",
+    "tag": [
+      "primaria",
+      "sicurezza in rete",
+      "cittadinanza digitale",
+      "fake news",
+      "truffe online"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La fotocamera di ADELIA",
+    "descrizione": "Gioco per la scuola primaria: un telefono finto con la fotocamera per inquadrare, scattare, usare lo zoom, fare un selfie, registrare un video e usare la galleria. Con il rispetto: chiedere il permesso prima di fotografare un compagno e prima di condividere una foto con la sua faccia. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/fotocamera.html",
+    "anteprima": "mente-in-gioco-fotocamera.png",
+    "tag": [
+      "primaria",
+      "fotocamera",
+      "privacy",
+      "cittadinanza digitale",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le impostazioni",
+    "descrizione": "Gioco per la scuola primaria: le impostazioni del telefono a partire da situazioni concrete. Volume e cuffie, Non disturbare, Wi‑Fi con la rete giusta (e non quella aperta che non si conosce), modalità aereo, risparmio energetico, luminosità, grandezza del testo, sfondo. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "italiano"
+    ],
+    "ordine": "Primi passi al computer",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/impostazioni.html",
+    "anteprima": "mente-in-gioco-impostazioni.png",
+    "tag": [
+      "primaria",
+      "impostazioni",
+      "wi-fi",
+      "propedeutica digitale"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
