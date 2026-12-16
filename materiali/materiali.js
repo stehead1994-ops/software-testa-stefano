@@ -2308,5 +2308,68 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "CAA"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Studio facilitato",
+    "descrizione": "Otto argomenti di scienze, storia e geografia (il ciclo dell'acqua, la pianta, i cinque sensi, le stagioni, la preistoria, gli Egizi, i paesaggi, gli animali) con frasi brevi, il simbolo ADELIA sopra le parole chiave, la voce e la mappa. Testo e mappa da stampare, anche in stampato maiuscolo. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze",
+      "storia",
+      "geografia"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/studio.html",
+    "anteprima": "mente-in-gioco-studio.png",
+    "tag": [
+      "CAA",
+      "studio facilitato",
+      "testo semplificato",
+      "mappe",
+      "italiano L2"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Storie sociali",
+    "descrizione": "Quattordici storie sociali in prima persona con un simbolo ADELIA per ogni frase: il dottore, la mensa, la supplente, la prova di evacuazione, la gita e altre situazioni nuove. Bambino o bambina, frasi modificabili, voce e stampa in riquadri. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Vita quotidiana",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/storiesociali.html",
+    "anteprima": "mente-in-gioco-storiesociali.png",
+    "tag": [
+      "CAA",
+      "storie sociali",
+      "autismo",
+      "autonomia",
+      "situazioni nuove"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Feste e calendario",
+    "descrizione": "La routine «Che giorno è oggi?» con la data vera, il gioco sul prima e dopo con giorni, mesi, stagioni e feste, nove brevi testi sulle feste con i simboli ADELIA, il calendario del mese da stampare e le carte per il calendario di classe. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Vita quotidiana",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/feste.html",
+    "anteprima": "mente-in-gioco-feste.png",
+    "tag": [
+      "CAA",
+      "calendario",
+      "giorni della settimana",
+      "mesi",
+      "stagioni",
+      "feste"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
