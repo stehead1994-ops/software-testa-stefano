@@ -1539,5 +1539,710 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "lessico"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Semaforo: aspetta e vai",
+    "descrizione": "Gioco sull'inibizione per infanzia e primaria: si tocca col verde e si aspetta col rosso, anche con lo stop all'ultimo momento che si adatta a chi gioca. Velocità regolabile e risultati con partenze col rosso, verdi persi e tempo medio. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/semaforo.html",
+    "anteprima": "mente-in-gioco-semaforo.png",
+    "tag": [
+      "funzioni esecutive",
+      "inibizione",
+      "attenzione",
+      "infanzia",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Prepara lo zaino",
+    "descrizione": "Gioco di pianificazione e organizzazione per la primaria: leggere l'orario del giorno o della settimana e mettere nello zaino solo quello che serve, con il controllo di che cosa manca o è di troppo. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/zaino.html",
+    "anteprima": "mente-in-gioco-zaino.png",
+    "tag": [
+      "funzioni esecutive",
+      "pianificazione",
+      "autonomia",
+      "primaria",
+      "orario"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Prima, poi, infine",
+    "descrizione": "Dodici routine con i simboli ADELIA da mettere in ordine e raccontare con prima, poi, dopo, infine: lavarsi le mani e i denti, la mattina, la merenda, la palestra e altre. Per l'infanzia solo immagini e voce. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/primapoi.html",
+    "anteprima": "mente-in-gioco-primapoi.png",
+    "tag": [
+      "funzioni esecutive",
+      "sequenze",
+      "routine",
+      "CAA",
+      "infanzia",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il piano della giornata",
+    "descrizione": "Gioco sulla gestione del tempo per la primaria: organizzare il pomeriggio a mezz'ore con un impegno fisso, le durate delle attività e le regole di casa. Tre livelli. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "educazione civica"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/piano.html",
+    "anteprima": "mente-in-gioco-piano.png",
+    "tag": [
+      "funzioni esecutive",
+      "pianificazione",
+      "orologio",
+      "tempo",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Due cose insieme",
+    "descrizione": "Gioco di doppio compito per la primaria: toccare la figura giusta mentre si contano le campanelle che suonano nell'angolo. Allena attenzione divisa e memoria di lavoro. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Attenzione e memoria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/duecose.html",
+    "anteprima": "mente-in-gioco-duecose.png",
+    "tag": [
+      "attenzione divisa",
+      "memoria di lavoro",
+      "funzioni esecutive",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Trova l'intruso che cambia",
+    "descrizione": "Gioco sulla flessibilità cognitiva: nello stesso gruppo di figure l'intruso cambia se si guarda il colore, la forma o la grandezza. Nel livello difficile si trovano tutti gli intrusi e si spiega perché. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/intruso.html",
+    "anteprima": "mente-in-gioco-intruso.png",
+    "tag": [
+      "funzioni esecutive",
+      "flessibilità",
+      "classificazione",
+      "infanzia",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il mio piano d'azione",
+    "descrizione": "Gioco di metacognizione per la primaria: scegliere una strategia e prevedere il risultato, cercare le figure nella griglia, confrontare previsione e risultato e decidere se cambiare strategia. Riepilogo finale di tutti i giri. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/strategia.html",
+    "anteprima": "mente-in-gioco-strategia.png",
+    "tag": [
+      "metacognizione",
+      "autoregolazione",
+      "funzioni esecutive",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Emozioni e stop",
+    "descrizione": "Gioco sulla regolazione emotiva per infanzia e primaria: situazioni di scuola, che cosa si prova, quanto è forte e che cosa si può fare per stare meglio, con il respiro guidato con ADELIA. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/emozioni.html",
+    "anteprima": "mente-in-gioco-emozioni.png",
+    "tag": [
+      "emozioni",
+      "regolazione emotiva",
+      "funzioni esecutive",
+      "CAA",
+      "infanzia",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Contare",
+    "descrizione": "Gioco di matematica per infanzia e prima primaria: contare toccando le figure, scegliere quanti sono, dove ce ne sono di più o di meno, mettere nel cestino tante figure quante dice il numero. Fino a 5, 10 o 20. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/conta.html",
+    "anteprima": "mente-in-gioco-conta.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "numeri",
+      "contare",
+      "corrispondenza"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La linea dei numeri",
+    "descrizione": "Gioco di matematica per la primaria: posizionare i numeri sulla linea da 0 a 10, 20 o 100, seguire i salti in avanti e indietro (addizione e sottrazione) e trovare il numero nascosto. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/linea.html",
+    "anteprima": "mente-in-gioco-linea.png",
+    "tag": [
+      "primaria",
+      "linea dei numeri",
+      "addizione",
+      "sottrazione",
+      "stima"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Decine e unità",
+    "descrizione": "Gioco sul valore posizionale con i blocchi base dieci: leggere il numero, costruirlo con decine e unità (e centinaia) e fare il cambio di 10 unità in una decina. Fino a 20, 99 o 999. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/decine.html",
+    "anteprima": "mente-in-gioco-decine.png",
+    "tag": [
+      "primaria",
+      "valore posizionale",
+      "decine",
+      "unità",
+      "cambio"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tabelline",
+    "descrizione": "Gioco per allenare le tabelline con gli schieramenti: scegliere o scrivere il risultato, completare la tabellina in fila. Senza cronometro, con la tabellina contata a salti quando si sbaglia. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tabelline.html",
+    "anteprima": "mente-in-gioco-tabelline.png",
+    "tag": [
+      "primaria",
+      "tabelline",
+      "moltiplicazione",
+      "schieramenti"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Guida il robot",
+    "descrizione": "Gioco di coding per infanzia e primaria: guidare un robot sulla griglia con le frecce, scrivere il programma, usare le ripetizioni con pochi blocchi e trovare l'errore in un programma già scritto. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Coding",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/robot.html",
+    "anteprima": "mente-in-gioco-robot.png",
+    "tag": [
+      "coding",
+      "robotica",
+      "pensiero computazionale",
+      "debug",
+      "infanzia",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Storie in CAA",
+    "descrizione": "Otto brevi storie con i simboli ADELIA sopra le parole, da leggere una frase alla volta anche con la voce, con domande di comprensione a risposta per immagini. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/storie.html",
+    "anteprima": "mente-in-gioco-storie.png",
+    "tag": [
+      "CAA",
+      "storie in simboli",
+      "comprensione",
+      "lettura",
+      "NAI",
+      "infanzia",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Numero e quantità",
+    "descrizione": "Gioco di matematica per infanzia, prima e seconda primaria e recupero: lo stesso numero come cifra, parola, pallini del dado, dita, cornice del 10 e figure. Si abbinano le forme o si riconosce una quantità a colpo d'occhio. Fino a 5, 10 o 20. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/quantita.html",
+    "anteprima": "mente-in-gioco-quantita.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "numero e quantità",
+      "subitizing",
+      "cornice del 10",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Amici del 10 e scomposizioni",
+    "descrizione": "Gioco di matematica sulle scomposizioni: la casetta dei numeri, la cornice del 10 da completare e le coppie che fanno 5, 10, 20 o 100. Risposte da scegliere o da scrivere; all'infanzia con i pallini. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/amici.html",
+    "anteprima": "mente-in-gioco-amici.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "amici del 10",
+      "scomposizioni",
+      "cornice del 10",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Fatti numerici",
+    "descrizione": "Gioco per imparare i fatti numerici: più 1 e meno 1, doppi, quasi doppi, amici del 10, passaggio del 10, sottrazioni, più 10 e meno 10. Ogni fatto ha il suo trucco con la cornice del 10, i fatti sbagliati tornano e la mappa mostra quelli sicuri. Senza cronometro. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/fatti.html",
+    "anteprima": "mente-in-gioco-fatti.png",
+    "tag": [
+      "primaria",
+      "fatti numerici",
+      "calcolo mentale",
+      "doppi",
+      "passaggio del 10",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Confronto e ordine",
+    "descrizione": "Gioco di matematica per infanzia e primaria: maggiore, minore e uguale con i simboli, prima, dopo e tra, mettere in fila i numeri e stimare a occhio. All'infanzia con i gruppi di figure; fino a 20, 100 o 1000. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/confronto.html",
+    "anteprima": "mente-in-gioco-confronto.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "confronto",
+      "ordinamento",
+      "stima",
+      "maggiore minore",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Problemi in figura",
+    "descrizione": "Problemi con le quattro operazioni risolti un passo alla volta: toccare nel testo i dati che servono (anche con un dato in più), scegliere l'operazione, fare il calcolo e scegliere la frase di risposta. Testo da riascoltare e disegno con le figure. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/problemi.html",
+    "anteprima": "mente-in-gioco-problemi.png",
+    "tag": [
+      "primaria",
+      "problemi",
+      "comprensione del testo",
+      "quattro operazioni",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "In colonna",
+    "descrizione": "Addizioni e sottrazioni in colonna a due e tre cifre, guidate passo per passo: si parte dalle unità, si scrive il riporto e si chiede il prestito toccando la cifra a sinistra. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/colonna.html",
+    "anteprima": "mente-in-gioco-colonna.png",
+    "tag": [
+      "primaria",
+      "calcolo in colonna",
+      "riporto",
+      "prestito",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Che ore sono?",
+    "descrizione": "Gioco sull'orologio a lancette: leggere l'ora, spostare le lancette, le ore della giornata e quanto tempo passa. Dalle ore intere ai minuti, anche con le ore del pomeriggio. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Vita quotidiana",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/orologio.html",
+    "anteprima": "mente-in-gioco-orologio.png",
+    "tag": [
+      "primaria",
+      "orologio",
+      "tempo",
+      "autonomia",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Gli euro di ADELIA",
+    "descrizione": "Gioco sugli euro: riconoscere monete e banconote, contare i soldi, pagare il giusto e calcolare il resto. Euro interi fino a 10 o 50, centesimi, fino a 100 euro. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "educazione civica"
+    ],
+    "ordine": "Vita quotidiana",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/euro.html",
+    "anteprima": "mente-in-gioco-euro.png",
+    "tag": [
+      "primaria",
+      "euro",
+      "soldi",
+      "autonomia",
+      "resto",
+      "recupero"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il dettato di ADELIA",
+    "descrizione": "Dettato di parole con la voce e il simbolo ADELIA: si scrive mettendo in ordine le lettere o con la tastiera. Parole facili, lunghe o con i suoni difficili; dopo un errore compaiono le sillabe. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/dettato.html",
+    "anteprima": "mente-in-gioco-dettato.png",
+    "tag": [
+      "primaria",
+      "dettato",
+      "scrittura",
+      "ortografia",
+      "CAA",
+      "DSA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Leggi e trova",
+    "descrizione": "Gioco di lettura per capire: si legge una parola o una frase e si sceglie la figura giusta tra tre che cambiano un solo dettaglio (il numero, la cosa, il non). Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/frasi.html",
+    "anteprima": "mente-in-gioco-frasi.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "comprensione",
+      "lettura",
+      "CAA",
+      "NAI"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le forme",
+    "descrizione": "Gioco di geometria: riconoscere le forme anche girate e di grandezze diverse, trovarle tutte in mezzo alle altre, contare lati e angoli. Dalle quattro forme di base fino a pentagono ed esagono. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Forme e spazio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/forme.html",
+    "anteprima": "mente-in-gioco-forme.png",
+    "tag": [
+      "infanzia",
+      "primaria",
+      "geometria",
+      "forme",
+      "figure piane"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Simmetria",
+    "descrizione": "Gioco di geometria: completare un disegno su una griglia dall'altra parte dell'asse di simmetria, verticale o orizzontale, con uno o più colori. Griglie da 4×4 a 10×10. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "arte e immagine"
+    ],
+    "ordine": "Forme e spazio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/simmetria.html",
+    "anteprima": "mente-in-gioco-simmetria.png",
+    "tag": [
+      "primaria",
+      "geometria",
+      "simmetria",
+      "reticolo"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Errori fonologici: schede",
+    "descrizione": "Generatore di schede A4 con i simboli ADELIA sugli errori fonologici: le lettere dal suono simile che si scambiano (P/B, T/D, F/V, C/G, S/Z, M/N, L/R, E/I, O/U), scrivere la lettera che manca, cerchiare la parola giusta, ascoltare e scegliere, scrivere il nome; lettere in disordine e mancanti. Con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/fonologia.html",
+    "anteprima": "mente-in-gioco-fonologia.png",
+    "tag": [
+      "schede da stampare",
+      "errori fonologici",
+      "disortografia",
+      "DSA",
+      "ortografia",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Errori non fonologici: schede",
+    "descrizione": "Generatore di schede A4 sugli errori non fonologici: doppie, accento, H del verbo avere, apostrofo con l'articolo, parole unite o separate e frasi da dividere. Con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/nonfono.html",
+    "anteprima": "mente-in-gioco-nonfono.png",
+    "tag": [
+      "schede da stampare",
+      "errori non fonologici",
+      "doppie",
+      "accento",
+      "disortografia",
+      "DSA",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Sillabe complesse: schede",
+    "descrizione": "Generatore di schede A4 con i simboli ADELIA sulle sillabe complesse: GN e GLI, C e G dure e dolci, SC e SCI, QU e CU. Lettere da scrivere, parola giusta da cerchiare, ascolto, scrittura; con soluzioni e regole.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/complesse.html",
+    "anteprima": "mente-in-gioco-complesse.png",
+    "tag": [
+      "schede da stampare",
+      "sillabe complesse",
+      "digrammi",
+      "trigrammi",
+      "ortografia",
+      "DSA",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Strumenti compensativi",
+    "descrizione": "Tabelle A4 da stampare e tenere sul banco, da indicare nel PDP: alfabetiere con i simboli, quattro caratteri, suoni difficili, regole ortografiche, tavola pitagorica, tabella del 100 e linea dei numeri, valore delle cifre, misure, euro, giorni, mesi e stagioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "matematica"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/strumenti.html",
+    "anteprima": "mente-in-gioco-strumenti.png",
+    "tag": [
+      "strumenti compensativi",
+      "DSA",
+      "PDP",
+      "tabelle",
+      "alfabetiere",
+      "tavola pitagorica",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Metafonologia: schede",
+    "descrizione": "Schede A4 di metafonologia con i disegni ADELIA, senza bisogno di leggere: contare le sillabe, sillaba iniziale, rime da cerchiare e collegare, primo suono. Con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/metaschede.html",
+    "anteprima": "mente-in-gioco-metaschede.png",
+    "tag": [
+      "metafonologia",
+      "consapevolezza fonologica",
+      "infanzia",
+      "prima primaria",
+      "rime",
+      "sillabe"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Matematica da stampare",
+    "descrizione": "Generatore di schede A4 di matematica: casette dei numeri, calcoli veloci, operazioni in colonna, problemi, orologio ed euro, entro 10, 20, 100 o 1000, con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/matschede.html",
+    "anteprima": "mente-in-gioco-matschede.png",
+    "tag": [
+      "schede da stampare",
+      "calcolo",
+      "colonna",
+      "problemi",
+      "orologio",
+      "euro",
+      "primaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Capire il testo",
+    "descrizione": "Dodici brevi testi su tre livelli con domande di comprensione (chi, che cosa, dove, quando, perché, vero o falso); dopo un errore si evidenzia la frase dove cercare. Ogni testo si stampa come scheda con le soluzioni. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/comprensione.html",
+    "anteprima": "mente-in-gioco-comprensione.png",
+    "tag": [
+      "comprensione del testo",
+      "lettura",
+      "primaria",
+      "DSA",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Schede per la classe",
+    "descrizione": "Generatore di schede A4 con i simboli ADELIA: tessere delle sillabe da ritagliare, routine da appendere, carte e termometro delle emozioni, orario con le materie da incollare, lista dello zaino e tavola pitagorica da completare.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "matematica",
+      "educazione civica"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/schedeclasse.html",
+    "anteprima": "mente-in-gioco-schedeclasse.png",
+    "tag": [
+      "schede da stampare",
+      "CAA",
+      "routine",
+      "emozioni",
+      "sillabe"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
