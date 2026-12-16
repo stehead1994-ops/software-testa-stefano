@@ -31,6 +31,7 @@
     "#sn-gt{position:absolute;left:-9999px;top:0;width:1px;height:1px;overflow:hidden}" +
     "body{top:0!important}.skiptranslate iframe,.goog-te-banner-frame{display:none!important}#goog-gt-tt,.goog-te-balloon-frame{display:none!important}" +
     ".goog-text-highlight{background:none!important;box-shadow:none!important}" +
+    "@media (max-width:600px){.sn-lang{right:10px;bottom:10px}.sn-lang select{font-size:13px;padding:8px 12px;border-width:1.5px}}" +
     "@media print{.sn-lang{display:none!important}}body.present .sn-lang{display:none}";
   document.head.appendChild(css);
 
@@ -41,7 +42,7 @@
   sel.setAttribute("aria-label", "Lingua / Language");
   sel.title = "Traduzione automatica (Google Traduttore)";
   if (cur === "it") {
-    var ph = document.createElement("option"); ph.value = ""; ph.textContent = "🌐 Lingua / Language"; ph.selected = true; sel.appendChild(ph);
+    var ph = document.createElement("option"); ph.value = ""; ph.textContent = (window.matchMedia && matchMedia("(max-width:600px)").matches) ? "🌐 Lingua" : "🌐 Lingua / Language"; /* snCompact */ ph.selected = true; sel.appendChild(ph);
     wrap.className += " sn-pulse";
   }
   LANGS.forEach(function (x) {
