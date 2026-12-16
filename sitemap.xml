@@ -54,6 +54,21 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://maestrotesta.com/inclusione/news/pdp-trasparenza-copia-famiglia-coprogettazione.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://maestrotesta.com/inclusione/news/trattenuta-malattia-docenti-bicchier-acqua.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://maestrotesta.com/inclusione/news/parita-salariale-docenti-al-rialzo.html</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://maestrotesta.com/inclusione/news/ore-glo.html</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
