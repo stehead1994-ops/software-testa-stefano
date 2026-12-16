@@ -2205,7 +2205,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "Capire il testo",
-    "descrizione": "Dodici brevi testi su tre livelli con domande di comprensione (chi, che cosa, dove, quando, perché, vero o falso); dopo un errore si evidenzia la frase dove cercare. Ogni testo si stampa come scheda con le soluzioni. Si può anche scaricare e usare offline.",
+    "descrizione": "Venti brevi testi su tre livelli (racconti, storia, scienze, geografia) con domande di comprensione (chi, che cosa, dove, quando, perché, vero o falso); dopo un errore si evidenzia la frase dove cercare. Ogni testo si stampa come scheda con le soluzioni. Si può anche scaricare e usare offline.",
     "categoria": "giochi",
     "discipline": [
       "italiano"
@@ -2242,6 +2242,70 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "routine",
       "emozioni",
       "sillabe"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Guida per insegnanti",
+    "descrizione": "Guida a tutti i giochi e le schede di Mente in gioco: obiettivo di lavoro, dimensioni del PEI, ambiti del PDP e un'idea d'uso in classe, con filtri, ricerca e una riga pronta da copiare nel PDP o nel PEI.",
+    "categoria": "giochi",
+    "discipline": [
+      "sostegno",
+      "inclusione"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/guida.html",
+    "anteprima": "mente-in-gioco-guida.png",
+    "tag": [
+      "PEI",
+      "PDP",
+      "inclusione",
+      "obiettivi",
+      "guida",
+      "DSA",
+      "BES"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "English with ADELIA",
+    "descrizione": "Cento parole di base in inglese con i simboli ADELIA e la voce: ascoltare e toccare il disegno, leggere, scegliere la parola, memory. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "inglese"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/inglese.html",
+    "anteprima": "mente-in-gioco-inglese.png",
+    "tag": [
+      "inglese",
+      "lessico",
+      "CAA",
+      "primaria",
+      "infanzia"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Dizionario per immagini",
+    "descrizione": "Le cento parole della scuola con il simbolo ADELIA in italiano e in inglese, francese, spagnolo, romeno, albanese, arabo, ucraino o cinese, da stampare come carte o elenco. Traduzioni di base da far verificare.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano L2"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/dizionario.html",
+    "anteprima": "mente-in-gioco-dizionario.png",
+    "tag": [
+      "NAI",
+      "accoglienza",
+      "italiano L2",
+      "plurilinguismo",
+      "famiglie",
+      "CAA"
     ],
     "data": "2026-12"
   }
