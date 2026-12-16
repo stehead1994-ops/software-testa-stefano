@@ -331,6 +331,13 @@ body { font-family: 'DM Sans', sans-serif; background: var(--grigio-bg); color: 
   .area-editing { padding: 16px 12px; }
 }
 
+/* PDP chiusi: i campi sono bloccati. Su iPhone (Safari) i campi bloccati hanno il testo quasi trasparente
+   e il PDP sembra vuoto: qui il testo resta scuro e leggibile come negli altri campi. */
+#area-editing input:disabled, #area-editing textarea:disabled, #area-editing select:disabled {
+  color: var(--testo); -webkit-text-fill-color: var(--testo); opacity: 1;
+}
+#area-editing input[type="checkbox"]:disabled, #area-editing input[type="radio"]:disabled { opacity: 1; }
+
 /* ── CSS PDP integrato ── */
 
   :root {
