@@ -2371,5 +2371,158 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "feste"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Incolonnatore",
+    "descrizione": "Strumento compensativo per le operazioni in colonna: si scrive l'operazione (anche con la virgola) e compare incolonnata sui quadretti, con le colonne colorate, il riporto, le righe della moltiplicazione e lo schema della divisione. Si compila, si controlla, un passo alla volta con la spiegazione; fogli da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/incolonna.html",
+    "anteprima": "mente-in-gioco-incolonna.png",
+    "tag": [
+      "strumenti compensativi",
+      "operazioni in colonna",
+      "DSA",
+      "discalculia",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tabella delle equivalenze",
+    "descrizione": "Tabella delle unità di misura di lunghezza, massa e capacità con la virgola che si sposta colonna per colonna e la spiegazione; allenamento e tabella A4 da tenere sul banco.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/equivalenze.html",
+    "anteprima": "mente-in-gioco-equivalenze.png",
+    "tag": [
+      "strumenti compensativi",
+      "equivalenze",
+      "misure",
+      "DSA",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Formulario di geometria",
+    "descrizione": "Le figure piane con il disegno e le misure colorate, perimetro e area con le formule dirette e inverse e il calcolo guidato; formulario da stampare in due fogli A4.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/formulario.html",
+    "anteprima": "mente-in-gioco-formulario.png",
+    "tag": [
+      "strumenti compensativi",
+      "geometria",
+      "formulario",
+      "DSA",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le proprietà delle operazioni",
+    "descrizione": "Le cinque proprietà delle operazioni da scoprire con schieramenti, gruppi, cornice del 10 e linea dei numeri, un gioco per riconoscerle e usarle nel calcolo e le schede A4 con le soluzioni. Si può anche scaricare e usare offline.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/proprieta.html",
+    "anteprima": "mente-in-gioco-proprieta.png",
+    "tag": [
+      "proprietà delle operazioni",
+      "calcolo mentale",
+      "schede"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tanti quanti",
+    "descrizione": "Dal gioco del trenino dei posti in palestra allo schermo: confrontare bambini e sedie con la corrispondenza uno a uno, senza contare, e verificare contando solo alla fine. Con le domande per la conversazione e il disegno.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Matematica in movimento",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tantiquanti.html",
+    "anteprima": "mente-in-gioco-tantiquanti.png",
+    "tag": [
+      "matematica in movimento",
+      "corrispondenza",
+      "numero",
+      "infanzia"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Che cosa resta uguale?",
+    "descrizione": "Dalla fila che si trasforma in palestra allo schermo: la fila si allarga, si stringe, diventa un cerchio; riconoscere che cosa cambia e che cosa resta uguale (quantità e ordine). Con le domande per la conversazione e il disegno.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Matematica in movimento",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/restauguale.html",
+    "anteprima": "mente-in-gioco-restauguale.png",
+    "tag": [
+      "matematica in movimento",
+      "invarianti",
+      "logica"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La campana",
+    "descrizione": "Il gioco della campana sullo schermo: lanciare il sasso con la forza giusta, saltare in ordine fino al cielo e tornare indietro senza pestare la casella del sasso. Prima si gioca col gesso in cortile.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Matematica in movimento",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/campana.html",
+    "anteprima": "mente-in-gioco-campana.png",
+    "tag": [
+      "matematica in movimento",
+      "successione dei numeri",
+      "giochi di cortile"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Percorsi dal corpo al numero",
+    "descrizione": "Sei percorsi di matematica in cinque gradini, dal gioco con il corpo agli oggetti, alla conversazione, al disegno e alla regola, con il diario di bordo da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Matematica in movimento",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/percorsi.html",
+    "anteprima": "mente-in-gioco-percorsi.png",
+    "tag": [
+      "matematica in movimento",
+      "progettazione",
+      "documentazione",
+      "infanzia",
+      "primaria"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
