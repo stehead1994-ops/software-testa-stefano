@@ -45,4 +45,35 @@
       window.goatcounter.count({ path: "download/" + nome, title: "Download: " + (titolo || nome), event: true });
     }
   }, true);
+  // invia un evento appena il contatore e' pronto (lo script di GoatCounter si carica in modo asincrono)
+  function evento(path, title, tentativi) {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: path, title: title, event: true });
+    } else if ((tentativi || 0) < 20) {
+      setTimeout(function () { evento(path, title, (tentativi || 0) + 1); }, 500);
+    }
+  }
+  function titoloPagina() { return pulisci((document.title || "").split(/ [·—–|-] /)[0]); }
+
+  // Mente in gioco: "gioco iniziato" alla prima interazione vera dentro il gioco (una volta per apertura)
+  var gioco = location.pathname.match(/\/mente-in-gioco\/([^\/]+)\.html$/);
+  if (gioco && gioco[1] !== "index") {
+    var avviato = false;
+    var avvia = function (e) {
+      if (avviato) return;
+      if (e && e.target && e.target.closest && e.target.closest("a[href]")) return; // un link per uscire non conta
+      avviato = true;
+      ["pointerdown", "keydown"].forEach(function (t) { document.removeEventListener(t, avvia, true); });
+      evento("gioco/" + gioco[1], "Gioco iniziato: " + (titoloPagina() || gioco[1]));
+    };
+    ["pointerdown", "keydown"].forEach(function (t) { document.addEventListener(t, avvia, true); });
+  }
+
+  // Stampa: quando si stampa una pagina (schede, guide, strumenti); si registra solo la pagina
+  var ultimaStampa = 0;
+  window.addEventListener("beforeprint", function () {
+    var ora = Date.now(); if (ora - ultimaStampa < 5000) return; ultimaStampa = ora;
+    var pagina = location.pathname.replace(/^\//, "") || "home";
+    evento("stampa/" + pagina, "Stampa: " + (titoloPagina() || pagina));
+  });
 })();
