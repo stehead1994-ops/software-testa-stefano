@@ -3067,7 +3067,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "Lavagna di classe",
-    "descrizione": "Strumenti per gestire la classe alla LIM, da spostare e ridimensionare: timer, cronometro, orologio, calendario, estrai un nome, gruppi casuali, ordine dei turni, dadi, semaforo, livello del rumore, come si lavora e adesso e dopo con i simboli ADELIA, routine della giornata, testo, disegno e scrittura a mano (matita, biro, evidenziatore, pennello, gomma, righello che si ruota), sondaggio, codice QR, la ricerca di immagini con licenza libera, i miei link (libri digitali, video, siti preferiti) e la finestra web che li apre dentro la lavagna, affiancata al foglio per scrivere a mano o con la tastiera. Il pinguino ADELIA passeggia sulla lavagna, incoraggia e reagisce al timer, al rumore, ai nomi estratti. Più classi, sfondi a scelta, impostazioni salvate sul dispositivo e copia di sicurezza da portare sulla LIM.",
+    "descrizione": "La lavagna per gestire la lezione alla LIM, anche con le dita: timer e timer visivo a disco, orologio, calendario, orario della settimana, conto alla rovescia, estrai un nome, ruota della fortuna, gruppi casuali, turni, punteggio squadre, dadi, numeri e lettere a caso, semaforo, livello del rumore, suoni ed effetti, cose da fare, simboli di lavoro e adesso e dopo con i simboli ADELIA, routine, tabella CAA rapida, come mi sento oggi, storia sociale, testo e testo scorrevole, scrittura a mano con matita, biro, evidenziatore, pennello e righello, sondaggio, codice QR, i miei link, ricerca di immagini libere, finestra web per libro digitale e YouTube affiancata alla scrittura, webcam e visualizzatore, immagini e PDF da annotare, tendina e riflettore. Più classi e più schermate per lezione, il pinguino ADELIA che passeggia e incoraggia, tutto salvato sul dispositivo con copia di sicurezza.",
     "categoria": "giochi",
     "discipline": [
       "trasversale"
@@ -3082,10 +3082,9 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "timer",
       "CAA",
       "routine",
-      "link",
-      "immagini",
-      "libro digitale",
-      "YouTube"
+      "storie sociali",
+      "webcam",
+      "PDF"
     ],
     "data": "2026-12"
   }
