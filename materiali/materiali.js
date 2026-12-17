@@ -2524,5 +2524,545 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "primaria"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Acqua e materia",
+    "descrizione": "Quattro esperimenti in quattro tappe (prevedo, provo, osservo, spiego): che cosa galleggia, i tre stati dell'acqua, il ciclo dell'acqua, i vasi comunicanti. Con le schede A4 per rifarli in classe.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/acqua.html",
+    "anteprima": "mente-in-gioco-acqua.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "acqua",
+      "stati della materia"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Luce, colori e suono",
+    "descrizione": "Mescolare i colori a tempera e con la luce, le ombre con la torcia e con il Sole, i bicchieri d'acqua che suonano: si prevede, si prova, si osserva e si spiega. Con le schede A4 degli esperimenti.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/luce.html",
+    "anteprima": "mente-in-gioco-luce.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "luce",
+      "colori",
+      "suono"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Forze ed energia",
+    "descrizione": "Il circuito elettrico, le calamite, la leva e il piano inclinato con l'attrito, da provare nella simulazione e poi in classe con la scheda dell'esperimento.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/forze.html",
+    "anteprima": "mente-in-gioco-forze.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "elettricità",
+      "magneti",
+      "forze"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Terra, cielo e piante",
+    "descrizione": "Il giorno e la notte, le stagioni, il Sistema solare in scala e che cosa serve a una pianta per crescere: simulazioni e schede degli esperimenti da fare in classe.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/terra.html",
+    "anteprima": "mente-in-gioco-terra.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "astronomia",
+      "piante"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Giochi di strategia",
+    "descrizione": "Tris, forza 4, mancala e il gioco della barra contro il computer (facile o difficile) o in due sullo stesso schermo, con le regole e un trucco per ogni gioco.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e strategia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/giochistrategia.html",
+    "anteprima": "mente-in-gioco-giochistrategia.png",
+    "tag": [
+      "logica",
+      "strategia",
+      "giochi da tavolo",
+      "funzioni esecutive"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Rompicapo",
+    "descrizione": "Tangram da comporre, gioco del 15, luci da spegnere, codice segreto con gli indizi e disegno da copiare nella griglia.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e strategia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/rompicapo.html",
+    "anteprima": "mente-in-gioco-rompicapo.png",
+    "tag": [
+      "logica",
+      "rompicapo",
+      "tangram",
+      "spazio"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le frazioni",
+    "descrizione": "Colorare, riconoscere e confrontare le frazioni con la pizza e la barretta, con la spiegazione di numeratore e denominatore e due schede A4 con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/frazioni.html",
+    "anteprima": "mente-in-gioco-frazioni.png",
+    "tag": [
+      "frazioni",
+      "numeri",
+      "schede"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La bilancia",
+    "descrizione": "Il segno uguale come equilibrio: mettere i pesi per pareggiare la bilancia e trovare il peso del sacchetto misterioso, con la scrittura <, >, =.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/bilancia.html",
+    "anteprima": "mente-in-gioco-bilancia.png",
+    "tag": [
+      "uguaglianza",
+      "calcolo",
+      "pre-algebra"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "I numeri romani",
+    "descrizione": "La tabella delle regole da tenere sul banco, leggere e scrivere i numeri romani fino a 3999 con la spiegazione per migliaia, centinaia, decine e unità.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "storia"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/romani.html",
+    "anteprima": "mente-in-gioco-romani.png",
+    "tag": [
+      "numeri romani",
+      "numeri",
+      "storia"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La linea del tempo",
+    "descrizione": "Ordinare i fatti dalla Preistoria a oggi e vederli sulla linea con le date, trovare il secolo, capire le date avanti Cristo; la mia linea del tempo da stampare con l'anno di nascita.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/cronologia.html",
+    "anteprima": "mente-in-gioco-cronologia.png",
+    "tag": [
+      "linea del tempo",
+      "secoli",
+      "cronologia",
+      "storia personale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le parentele",
+    "descrizione": "L'albero della famiglia con tre generazioni: chi è chi e i nomi delle parentele, da papà e nonna a cugini, cognati e suoceri. Con il mio albero genealogico da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia",
+      "italiano"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/parentele.html",
+    "anteprima": "mente-in-gioco-parentele.png",
+    "tag": [
+      "parentele",
+      "famiglia",
+      "albero genealogico",
+      "storia personale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La carta geografica",
+    "descrizione": "Continenti, oceani, stati d'Europa e capitali da trovare sulla carta, da riconoscere e da esplorare ascoltando i nomi. Carte mute del mondo e dell'Europa da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/carta.html",
+    "anteprima": "mente-in-gioco-carta.png",
+    "tag": [
+      "carta geografica",
+      "continenti",
+      "Europa",
+      "capitali"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le note musicali",
+    "descrizione": "Il pianoforte che scrive le note sul pentagramma, il gioco per leggere le note, per suonare la nota scritta e per ripetere una melodia; schede A4 per scrivere e disegnare le note.",
+    "categoria": "giochi",
+    "discipline": [
+      "musica"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/note.html",
+    "anteprima": "mente-in-gioco-note.png",
+    "tag": [
+      "note",
+      "pentagramma",
+      "pianoforte",
+      "musica"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il corpo umano",
+    "descrizione": "Il battito del cuore prima e dopo il movimento, i polmoni e il diaframma, il tatto che sente due punte, i muscoli del braccio: si prevede, si prova, si osserva e si spiega. Con le schede A4 degli esperimenti.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/corpo.html",
+    "anteprima": "mente-in-gioco-corpo.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "corpo umano"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Aria e calore",
+    "descrizione": "L'aria occupa spazio, l'aria calda si espande, il termometro e i materiali che conducono il calore: simulazioni in quattro tappe e schede A4 per rifare gli esperimenti in classe.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/aria.html",
+    "anteprima": "mente-in-gioco-aria.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "aria",
+      "calore"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Miscugli e trasformazioni",
+    "descrizione": "Che cosa si scioglie nell'acqua, come separare un miscuglio, il caldo che scioglie e le trasformazioni che non tornano indietro. Con le schede degli esperimenti.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/miscugli.html",
+    "anteprima": "mente-in-gioco-miscugli.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "miscugli",
+      "trasformazioni"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Animali e ambienti",
+    "descrizione": "La catena alimentare, vertebrati e invertebrati, il grasso che protegge dal freddo, i cicli di vita della rana e della farfalla. Con le schede degli esperimenti.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/animali.html",
+    "anteprima": "mente-in-gioco-animali.png",
+    "tag": [
+      "esperimenti",
+      "scienze",
+      "animali",
+      "ecosistemi"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tavola pitagorica interattiva",
+    "descrizione": "Si tocca una casella e si accendono riga e colonna, con lo schieramento e la casella gemella della proprietà commutativa; risultati da nascondere, tavola da completare e due versioni da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/pitagorica.html",
+    "anteprima": "mente-in-gioco-pitagorica.png",
+    "tag": [
+      "strumenti compensativi",
+      "tabelline",
+      "tavola pitagorica",
+      "DSA",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Lettore facilitato",
+    "descrizione": "Si incolla un testo e si legge con le facilitazioni: carattere grande, sillabe colorate, righello, una frase alla volta, sfondi, spaziatura, maiuscolo e voce che evidenzia le parole.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/lettore.html",
+    "anteprima": "mente-in-gioco-lettore.png",
+    "tag": [
+      "strumenti compensativi",
+      "lettura",
+      "dislessia",
+      "sintesi vocale",
+      "DSA",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Mappe con i simboli",
+    "descrizione": "Costruire mappe concettuali con l'argomento al centro, le idee e i dettagli, i simboli ADELIA e i colori; si salvano sul dispositivo, si leggono ad alta voce e si stampano.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "storia",
+      "geografia",
+      "scienze"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/mappe.html",
+    "anteprima": "mente-in-gioco-mappe.png",
+    "tag": [
+      "strumenti compensativi",
+      "mappe concettuali",
+      "metodo di studio",
+      "CAA",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Formulari di italiano e misure",
+    "descrizione": "Parti del discorso, articoli e preposizioni, analisi logica con le domande, tempi del verbo, coniugazioni e misure: tabelle da consultare e sei fogli A4 da tenere sul banco.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "matematica"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/formulari.html",
+    "anteprima": "mente-in-gioco-formulari.png",
+    "tag": [
+      "strumenti compensativi",
+      "grammatica",
+      "verbi",
+      "misure",
+      "DSA",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Il verbo",
+    "descrizione": "Persone, tempi e coniugazioni: riconoscere chi fa l'azione e quando, coniugare i verbi in are, ere, ire con avere ed essere, completare le frasi, su due livelli.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/verbi.html",
+    "anteprima": "mente-in-gioco-verbi.png",
+    "tag": [
+      "grammatica",
+      "verbi",
+      "coniugazioni"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Analisi logica",
+    "descrizione": "Soggetto, predicato e complementi con le loro domande e i colori del formulario: trovare la parte richiesta oppure analizzare tutta la frase, su tre livelli.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/analisi.html",
+    "anteprima": "mente-in-gioco-analisi.png",
+    "tag": [
+      "grammatica",
+      "analisi logica",
+      "complementi"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Capire oltre le parole",
+    "descrizione": "Brevi testi con domande di inferenza (dove, quando, come si sente, perché, che cosa succederà): dopo la risposta si accende la frase con l'indizio. Anche con i simboli CAA.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/inferenze.html",
+    "anteprima": "mente-in-gioco-inferenze.png",
+    "tag": [
+      "comprensione del testo",
+      "inferenze",
+      "lettura",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Scrivere una storia",
+    "descrizione": "Riordinare le sequenze, costruire una storia con la scaletta a simboli (chi, quando, dove, problema, soluzione, finale) e continuare un inizio con le domande guida; foglio con le righe da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/scrittura.html",
+    "anteprima": "mente-in-gioco-scrittura.png",
+    "tag": [
+      "scrittura",
+      "produzione del testo",
+      "sequenze",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "English games",
+    "descrizione": "Nove temi nuovi in inglese con i simboli e quattro giochi: Listen and touch, Simon says, What's missing? e il Bingo con le cartelle da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "inglese"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/englishgames.html",
+    "anteprima": "mente-in-gioco-englishgames.png",
+    "tag": [
+      "inglese",
+      "giochi",
+      "lessico",
+      "TPR"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Classroom English",
+    "descrizione": "Le frasi di classe in inglese con i simboli: saluti, richieste, comandi dell'insegnante, come sto. Tabella CAA parlante, gioco di ascolto e tabella da appendere in classe.",
+    "categoria": "giochi",
+    "discipline": [
+      "inglese"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/classroom.html",
+    "anteprima": "mente-in-gioco-classroom.png",
+    "tag": [
+      "inglese",
+      "CAA",
+      "frasi di classe",
+      "inclusione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "English stories",
+    "descrizione": "Sei brevi storie in inglese lette frase per frase, con i simboli sulle parole chiave, la traduzione italiana e tre domande con le risposte a figure.",
+    "categoria": "giochi",
+    "discipline": [
+      "inglese"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/storieen.html",
+    "anteprima": "mente-in-gioco-storieen.png",
+    "tag": [
+      "inglese",
+      "storie",
+      "comprensione",
+      "CAA"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
