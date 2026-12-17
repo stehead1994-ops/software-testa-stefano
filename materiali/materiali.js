@@ -3067,7 +3067,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
   },
   {
     "titolo": "Lavagna di classe",
-    "descrizione": "Strumenti per gestire la classe alla LIM, da spostare e ridimensionare: timer, cronometro, orologio, calendario, estrai un nome, gruppi casuali, ordine dei turni, dadi, semaforo, livello del rumore, come si lavora e adesso e dopo con i simboli ADELIA, routine della giornata, testo, disegno, sondaggio, codice QR, la ricerca di immagini con licenza libera, i miei link (libri digitali, video, siti preferiti) e la finestra web che li apre dentro la lavagna, affiancata al foglio per scrivere a mano o con la tastiera. Il pinguino ADELIA passeggia sulla lavagna, incoraggia e reagisce al timer, al rumore, ai nomi estratti. Più classi, sfondi a scelta, impostazioni salvate sul dispositivo e copia di sicurezza da portare sulla LIM.",
+    "descrizione": "Strumenti per gestire la classe alla LIM, da spostare e ridimensionare: timer, cronometro, orologio, calendario, estrai un nome, gruppi casuali, ordine dei turni, dadi, semaforo, livello del rumore, come si lavora e adesso e dopo con i simboli ADELIA, routine della giornata, testo, disegno e scrittura a mano (matita, biro, evidenziatore, pennello, gomma, righello che si ruota), sondaggio, codice QR, la ricerca di immagini con licenza libera, i miei link (libri digitali, video, siti preferiti) e la finestra web che li apre dentro la lavagna, affiancata al foglio per scrivere a mano o con la tastiera. Il pinguino ADELIA passeggia sulla lavagna, incoraggia e reagisce al timer, al rumore, ai nomi estratti. Più classi, sfondi a scelta, impostazioni salvate sul dispositivo e copia di sicurezza da portare sulla LIM.",
     "categoria": "giochi",
     "discipline": [
       "trasversale"
