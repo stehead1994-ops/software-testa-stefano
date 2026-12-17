@@ -3064,5 +3064,25 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "CAA"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Lavagna di classe",
+    "descrizione": "Strumenti per gestire la classe alla LIM, da spostare e ridimensionare: timer, cronometro, orologio, calendario, estrai un nome, gruppi casuali, ordine dei turni, dadi, semaforo, livello del rumore, come si lavora e adesso e dopo con i simboli ADELIA, routine della giornata, testo, disegno, sondaggio e codice QR. Più classi, sfondi a scelta, impostazioni salvate sul dispositivo e copia di sicurezza da portare sulla LIM.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/lavagna.html",
+    "anteprima": "mente-in-gioco-lavagna.png",
+    "tag": [
+      "LIM",
+      "gestione della classe",
+      "timer",
+      "CAA",
+      "routine"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
