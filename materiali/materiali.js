@@ -3087,5 +3087,1903 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "PDF"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Memoria della vita quotidiana",
+    "descrizione": "Associare i nomi ai volti, ricordarsi di fare una cosa al momento giusto mentre si fa altro (la campanella quando compare l'ombrello), tenere a mente i dettagli di un messaggio: quando, dove, che cosa portare.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/memvita.html",
+    "anteprima": "mente-in-gioco-memvita.png",
+    "tag": [
+      "memoria",
+      "memoria prospettica",
+      "volti e nomi",
+      "training cognitivo"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Linguaggio",
+    "descrizione": "Dire ad alta voce il nome delle cose, con l'aiuto della prima sillaba quando non viene; le categorie, da animali e frutta fino a «cose che volano» e «cose fredde»; indovinare la cosa dalla definizione ascoltata.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/linguaggio.html",
+    "anteprima": "mente-in-gioco-linguaggio.png",
+    "tag": [
+      "denominazione",
+      "categorie",
+      "definizioni",
+      "lessico"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Calcolo veloce e stima",
+    "descrizione": "Quanti sono a colpo d'occhio, senza contare; il calcolo a mente con il tempo che si accorcia salendo di livello; stimare tanti puntini e la posizione di un numero sulla linea fino a 1000.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/calcolo.html",
+    "anteprima": "mente-in-gioco-calcolo.png",
+    "tag": [
+      "calcolo mentale",
+      "stima",
+      "subitizing",
+      "linea dei numeri"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Piano e memoria di lavoro",
+    "descrizione": "Le commissioni da fare in ordine rispettando le regole («vai al parco per ultimo»), l'ultimo visto di ogni gruppo da tenere aggiornato, il gioco «uguale a prima?» a uno, due o tre passi.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/esecutive2.html",
+    "anteprima": "mente-in-gioco-esecutive2.png",
+    "tag": [
+      "pianificazione",
+      "memoria di lavoro",
+      "n-back",
+      "funzioni esecutive"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Diario dei progressi",
+    "descrizione": "I profili per alunno (con un soprannome): ogni alunno ha i suoi livelli in tutti i giochi di training. Il grafico dei livelli e delle risposte giuste nel tempo, il riepilogo da stampare per il PDP e la copia di sicurezza.",
+    "categoria": "giochi",
+    "discipline": [
+      "sostegno",
+      "trasversale"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/diario.html",
+    "anteprima": "mente-in-gioco-diario.png",
+    "tag": [
+      "diario dei progressi",
+      "profili",
+      "PDP",
+      "documentazione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Lettura funzionale",
+    "descrizione": "Cartelli dei negozi, orari del pullman, il menù della mensa, scontrini, etichette, istruzioni e avvisi della scuola, ogni volta diversi. Domande letterali, di lessico e inferenziali, e schede da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "autonomie"
+    ],
+    "ordine": "Lettura e linguaggio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/letturafunz.html",
+    "anteprima": "mente-in-gioco-letturafunz.png",
+    "tag": [
+      "lettura funzionale",
+      "comprensione",
+      "vita quotidiana",
+      "schede"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Scrivere frasi",
+    "descrizione": "Guardare la scena con i simboli e costruire la frase con la banca di parole (attenti a quelle in più), allungarla con dove e quando, scegliere la forma giusta perché le parole vadano d'accordo. Schede con le scene da descrivere.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/frasiscrivo.html",
+    "anteprima": "mente-in-gioco-frasiscrivo.png",
+    "tag": [
+      "scrittura",
+      "frasi",
+      "concordanza",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Dialoghi per chi arriva",
+    "descrizione": "Dieci brevi dialoghi della giornata a scuola (presentarsi, non ho capito, posso andare in bagno, in mensa, mi fa male…) con la voce e i simboli: ascoltare, rispondere al posto giusto, rimettere in ordine, cartoncini per il gioco dei ruoli.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano L2"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/dialoghi.html",
+    "anteprima": "mente-in-gioco-dialoghi.png",
+    "tag": [
+      "NAI",
+      "italiano L2",
+      "dialoghi",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Generatore di carte",
+    "descrizione": "Flashcard con il simbolo e la parola (anche fronte e retro), memory da stampare o da giocare sullo schermo, domino parola-simbolo che si chiude in cerchio. Dodici temi, anche in stampato maiuscolo.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "trasversale"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/carte.html",
+    "anteprima": "mente-in-gioco-carte.png",
+    "tag": [
+      "flashcard",
+      "memory",
+      "domino",
+      "simboli"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Playlist di giochi",
+    "descrizione": "Si sceglie una sequenza di giochi con un'indicazione per ognuno e si crea un link o un codice QR da dare agli alunni o alle famiglie: chi lo apre trova il percorso e spunta i giochi fatti. Niente registrazione.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/playlist.html",
+    "anteprima": "mente-in-gioco-playlist.png",
+    "tag": [
+      "playlist",
+      "percorsi personalizzati",
+      "link",
+      "codice QR"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Allenamento del giorno",
+    "descrizione": "Ogni giorno pochi giochi brevi presi da aree diverse, che cambiano da un giorno all'altro. Prima di ogni gioco si prova a prevedere come andrà, alla fine il riassunto con i livelli saliti. Si riprende da dove si era rimasti.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "sostegno"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/allenamento.html",
+    "anteprima": "mente-in-gioco-allenamento.png",
+    "tag": [
+      "training cognitivo",
+      "memoria",
+      "attenzione",
+      "metacognizione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Memoria visuo-spaziale",
+    "descrizione": "La griglia da ricordare, dov'era il simbolo, che cosa è cambiato. Il livello si adatta: più caselle, più simboli, meno tempo per guardare.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/spaziale.html",
+    "anteprima": "mente-in-gioco-spaziale.png",
+    "tag": [
+      "memoria visuo-spaziale",
+      "training cognitivo"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Attenzione e ricerca visiva",
+    "descrizione": "Cancellare tutti i bersagli, trovare la figura diversa tra tante, trovare la differenza tra due griglie. Con il generatore di schede di cancellazione da stampare (lettere simili, numeri, simboli, forme).",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "italiano"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ricerca.html",
+    "anteprima": "mente-in-gioco-ricerca.png",
+    "tag": [
+      "attenzione",
+      "ricerca visiva",
+      "cancellazione",
+      "schede"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Velocità e denominazione",
+    "descrizione": "La denominazione rapida di colori, oggetti, numeri e lettere con il cronometro, il gioco «vai o fermo» per frenare la risposta e «uguale o diverso» per la velocità nel confrontare.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "italiano"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/rapidita.html",
+    "anteprima": "mente-in-gioco-rapidita.png",
+    "tag": [
+      "denominazione rapida",
+      "RAN",
+      "velocità",
+      "inibizione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Ragionamento visivo",
+    "descrizione": "Completare le tabelle di figure trovando la regola, riconoscere la stessa figura girata e non allo specchio, le analogie «come… così…». Senza bisogno di leggere.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "trasversale"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ragionamento.html",
+    "anteprima": "mente-in-gioco-ragionamento.png",
+    "tag": [
+      "matrici",
+      "rotazione mentale",
+      "analogie",
+      "ragionamento"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "I suoni delle parole",
+    "descrizione": "Il primo e l'ultimo suono, quanti suoni ci sono in una parola, che parola nasce cambiando o togliendo un suono. Si ascolta con la voce e si risponde con i simboli, anche senza leggere.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/fonemi.html",
+    "anteprima": "mente-in-gioco-fonemi.png",
+    "tag": [
+      "consapevolezza fonologica",
+      "fonemi",
+      "prerequisiti lettura"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Memoria uditiva",
+    "descrizione": "Ascoltare una lista di parole e toccarle nello stesso ordine, eseguire le consegne in più passi, ricordare i numeri anche al contrario.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "trasversale"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ascolto.html",
+    "anteprima": "mente-in-gioco-ascolto.png",
+    "tag": [
+      "memoria uditiva",
+      "consegne",
+      "span di cifre"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Occhio e mano",
+    "descrizione": "Copiare una figura unendo i puntini, portare la pallina lungo il percorso senza toccare i bordi, inseguire il pinguino con il dito o con il mouse. Anche sulla LIM e sul tablet.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Training cognitivo",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/occhiomano.html",
+    "anteprima": "mente-in-gioco-occhiomano.png",
+    "tag": [
+      "coordinazione occhio-mano",
+      "motricità fine",
+      "grafismo"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Grafici e statistica",
+    "descrizione": "Leggere istogrammi e ideogrammi, costruire il grafico da una tabella, trovare moda, media e mediana. Tre livelli e le schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/grafici.html",
+    "anteprima": "mente-in-gioco-grafici.png",
+    "tag": [
+      "statistica",
+      "grafici",
+      "media",
+      "moda"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Certo, possibile, impossibile",
+    "descrizione": "Sacchetti di palline, ruote e dadi: dire se un evento è certo, possibile o impossibile, confrontare le probabilità e provare con tante estrazioni per vedere che cosa succede davvero.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/probabilita.html",
+    "anteprima": "mente-in-gioco-probabilita.png",
+    "tag": [
+      "probabilità",
+      "certo possibile impossibile"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Numeri decimali e angoli",
+    "descrizione": "Decimi e centesimi sulla linea dei numeri, confronti, valore delle cifre, euro e centesimi; gli angoli da misurare con il goniometro e da costruire. Con le schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/decimali.html",
+    "anteprima": "mente-in-gioco-decimali.png",
+    "tag": [
+      "numeri decimali",
+      "euro",
+      "angoli",
+      "goniometro"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Coordinate e battaglia navale",
+    "descrizione": "Trovare caselle e punti nel piano cartesiano, colorare i disegni a pixel seguendo le coordinate e giocare a battaglia navale contro il computer.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "geografia"
+    ],
+    "ordine": "Forme e spazio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/coordinate.html",
+    "anteprima": "mente-in-gioco-coordinate.png",
+    "tag": [
+      "coordinate",
+      "piano cartesiano",
+      "battaglia navale",
+      "pixel art"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le parole",
+    "descrizione": "Contrari con i simboli, sinonimi, la parola intrusa, l'ordine alfabetico e la ricerca nel dizionario. Anche senza simboli e con le schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/parole.html",
+    "anteprima": "mente-in-gioco-parole.png",
+    "tag": [
+      "lessico",
+      "contrari",
+      "sinonimi",
+      "dizionario",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La punteggiatura",
+    "descrizione": "Punto, punto di domanda ed esclamativo, le virgole negli elenchi, il discorso diretto con i due punti e le virgolette, le maiuscole dopo il punto e nei nomi.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/punteggiatura.html",
+    "anteprima": "mente-in-gioco-punteggiatura.png",
+    "tag": [
+      "punteggiatura",
+      "discorso diretto",
+      "maiuscole"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "L'Italia",
+    "descrizione": "La carta delle regioni da esplorare, trovare le regioni e i capoluoghi, riconoscere Nord, Centro, Sud e Isole. Con la carta muta e le schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/italia.html",
+    "anteprima": "mente-in-gioco-italia.png",
+    "tag": [
+      "regioni",
+      "capoluoghi",
+      "carta muta"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Educazione civica",
+    "descrizione": "La raccolta differenziata (in quale bidone?), i segnali stradali, il pedone che attraversa in sicurezza e i diritti dei bambini, con i simboli e le schede.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/civica.html",
+    "anteprima": "mente-in-gioco-civica.png",
+    "tag": [
+      "raccolta differenziata",
+      "segnali stradali",
+      "diritti dei bambini"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Pregrafismo e tracciati",
+    "descrizione": "Motivi di pregrafismo, lettere in stampato e in corsivo con le righe guida, numeri e parole o nomi da ripassare. Si può anche tracciare con il dito sulla LIM o sul tablet.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "trasversale"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tracciati.html",
+    "anteprima": "mente-in-gioco-tracciati.png",
+    "tag": [
+      "pregrafismo",
+      "corsivo",
+      "stampato",
+      "schede"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Cruciverba e crucipuzzle",
+    "descrizione": "Schemi sempre nuovi con i simboli come indizi, su otto temi o con le proprie parole. Si giocano sullo schermo o si stampano con la pagina delle soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/cruciverba.html",
+    "anteprima": "mente-in-gioco-cruciverba.png",
+    "tag": [
+      "cruciverba",
+      "crucipuzzle",
+      "simboli",
+      "schede"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tombola dei simboli",
+    "descrizione": "Cartelle numerate da stampare su dodici temi, estrazione sullo schermo con la voce e controllo delle vincite con il numero della cartella. Utile anche per l'italiano come seconda lingua.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "italiano L2"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tombola.html",
+    "anteprima": "mente-in-gioco-tombola.png",
+    "tag": [
+      "tombola",
+      "simboli",
+      "lessico",
+      "gioco di classe"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Compiti di realtà",
+    "descrizione": "La spesa con il volantino, la gita con il programma, la festa con la ricetta e l'invito: leggere un documento e fare i conti. Sullo schermo o su schede con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "italiano"
+    ],
+    "ordine": "Da stampare",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/realta.html",
+    "anteprima": "mente-in-gioco-realta.png",
+    "tag": [
+      "compiti di realtà",
+      "problemi",
+      "euro",
+      "comprensione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tabella dei rinforzi",
+    "descrizione": "Si sceglie l'obiettivo, il premio e il gettone con i simboli; a ogni passo si aggiunge un gettone sullo schermo. Più tabelle salvate sul dispositivo e la versione da stampare con i gettoni.",
+    "categoria": "giochi",
+    "discipline": [
+      "inclusione",
+      "sostegno"
+    ],
+    "ordine": "Strumenti per l'inclusione",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/rinforzi.html",
+    "anteprima": "mente-in-gioco-rinforzi.png",
+    "tag": [
+      "token economy",
+      "rinforzi",
+      "comportamento",
+      "simboli"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Agenda visiva personale",
+    "descrizione": "La sequenza della giornata con i simboli: che cosa c'è adesso, che cosa viene dopo, che cosa è già fatto. In riga, in colonna o solo adesso e dopo; più agende salvate, striscia e cartellini da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "inclusione",
+      "sostegno"
+    ],
+    "ordine": "Strumenti per l'inclusione",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/agenda.html",
+    "anteprima": "mente-in-gioco-agenda.png",
+    "tag": [
+      "agenda visiva",
+      "routine",
+      "CAA",
+      "autonomia"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tabelle CAA a tema",
+    "descrizione": "Mensa, gioco, bagno, emozioni, aula e uscita: le parole di base sempre nello stesso posto, i colori per tipo di parola, la frase letta dalla voce. Da 12, 20 o 30 caselle, anche da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "inclusione",
+      "sostegno"
+    ],
+    "ordine": "Strumenti per l'inclusione",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tabellecaa.html",
+    "anteprima": "mente-in-gioco-tabellecaa.png",
+    "tag": [
+      "CAA",
+      "tabelle di comunicazione",
+      "mensa",
+      "emozioni"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Cosa faccio se…",
+    "descrizione": "Diciotto situazioni di scuola con tre scelte: qualunque scelta si tocchi, si legge che cosa succede dopo. Schede per parlarne in gruppo e il foglio «Il mio piano».",
+    "categoria": "giochi",
+    "discipline": [
+      "inclusione",
+      "educazione civica"
+    ],
+    "ordine": "Strumenti per l'inclusione",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/sociali.html",
+    "anteprima": "mente-in-gioco-sociali.png",
+    "tag": [
+      "abilità sociali",
+      "conseguenze",
+      "circle time"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Bandiere e capitali del mondo",
+    "descrizione": "Cinquanta stati: riconoscere le bandiere, abbinare le capitali, trovare il continente, oppure esplorarle una per una. Schede con le bandiere da colorare e le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/bandiere.html",
+    "anteprima": "mente-in-gioco-bandiere.png",
+    "tag": [
+      "bandiere",
+      "capitali",
+      "continenti",
+      "schede da colorare"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Giochi per i piccoli",
+    "descrizione": "Sei giochi da fare insieme all'adulto: i colori, le forme, grande e piccolo, quanti sono, che cosa viene dopo, uguale e diverso. Pochi elementi grandi, voce che guida e nessuna fretta.",
+    "categoria": "giochi",
+    "discipline": [
+      "infanzia"
+    ],
+    "ordine": "Il computer all'infanzia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/piccoli.html",
+    "anteprima": "mente-in-gioco-piccoli.png",
+    "tag": [
+      "scuola dell'infanzia",
+      "colori",
+      "forme",
+      "quantità"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Equazioni e proporzioni",
+    "descrizione": "Le equazioni come una bilancia in equilibrio, il passo giusto da fare, le proporzioni e i problemi di proporzionalità e percentuali. Dopo ogni risposta si vedono i passaggi; schede con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/equazioni.html",
+    "anteprima": "mente-in-gioco-equazioni.png",
+    "tag": [
+      "equazioni",
+      "proporzioni",
+      "percentuali",
+      "secondaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Analisi del periodo",
+    "descrizione": "Contare le proposizioni, trovare la principale e riconoscere le subordinate (temporale, causale, finale, relativa, oggettiva…) con i colori. Venticinque periodi e la scheda da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/periodo.html",
+    "anteprima": "mente-in-gioco-periodo.png",
+    "tag": [
+      "analisi del periodo",
+      "subordinate",
+      "principale",
+      "secondaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "English: listening and reading",
+    "descrizione": "Ascoltare una frase e scegliere la scena, ascoltare ed eseguire con colori e forme, leggere brevi storie e rispondere. Con la voce inglese del dispositivo e la traduzione italiana da mostrare o nascondere.",
+    "categoria": "giochi",
+    "discipline": [
+      "inglese"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/englishread.html",
+    "anteprima": "mente-in-gioco-englishread.png",
+    "tag": [
+      "listening",
+      "reading",
+      "inglese",
+      "comprensione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Robotica: programma il robot",
+    "descrizione": "Carte di programmazione originali «avanti e gira» oppure a frecce: prevedere dove arriva il robot, comporre il programma fino alla bandierina, trovare la carta sbagliata. Carte da ritagliare e sfide con le soluzioni, per le attività con i robot e i kit della scuola.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia",
+      "matematica"
+    ],
+    "ordine": "Coding",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/robotica.html",
+    "anteprima": "mente-in-gioco-robotica.png",
+    "tag": [
+      "robotica",
+      "coding",
+      "carte di programmazione",
+      "debug"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Verifiche facilitate",
+    "descrizione": "Si scrive la verifica una volta sola (scelta multipla, vero o falso, completamento, domande aperte) e si ottengono la versione standard, quella facilitata con carattere grande, meno risposte, parole da inserire e inizio della risposta, e le soluzioni. Oppure si svolge a schermo con la lettura ad alta voce.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "sostegno"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/verifiche.html",
+    "anteprima": "mente-in-gioco-verifiche.png",
+    "tag": [
+      "verifiche facilitate",
+      "DSA",
+      "BES",
+      "PDP"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Angolo della calma",
+    "descrizione": "Quattro respiri guidati (fiore e candelina, pancia palloncino, quadrato, onda), il barattolo della calma, il 5 4 3 2 1 con i sensi, il timer della pausa, il termometro prima e dopo e il piano personale della calma da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "inclusione",
+      "sostegno"
+    ],
+    "ordine": "Strumenti per l'inclusione",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/calma.html",
+    "anteprima": "mente-in-gioco-calma.png",
+    "tag": [
+      "angolo della calma",
+      "respirazione",
+      "regolazione emotiva",
+      "piano della calma"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Percorsi consigliati",
+    "descrizione": "Quattordici percorsi già pronti per un bisogno o un'età: alunni neoarrivati, lettura e DSA, numeri, attenzione, routine e CAA, emozioni, infanzia, coding, secondaria, inglese, geografia, educazione finanziaria, salute e benessere. Si aprono come playlist o si stampano.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/consigliati.html",
+    "anteprima": "mente-in-gioco-consigliati.png",
+    "tag": [
+      "percorsi",
+      "da dove cominciare",
+      "playlist",
+      "inclusione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Quanto tempo ci vuole?",
+    "descrizione": "Quanto durano le attività di tutti i giorni, che cosa dura di più, sentire i secondi senza guardare l'orologio e pianificare a che ora cominciare per arrivare in tempo. Scheda «Stimo e misuro» da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "matematica"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/stimatempo.html",
+    "anteprima": "mente-in-gioco-stimatempo.png",
+    "tag": [
+      "gestione del tempo",
+      "stima",
+      "pianificazione",
+      "funzioni esecutive"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Controllo il mio lavoro",
+    "descrizione": "Correggere i compiti di ADELIA: il calcolo sbagliato tra quattro, la parola sbagliata nella frase, una pagina intera da controllare con l'operazione inversa. Lista di controllo personale e schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "matematica",
+      "italiano"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/controllo.html",
+    "anteprima": "mente-in-gioco-controllo.png",
+    "tag": [
+      "autocorrezione",
+      "lista di controllo",
+      "metacognizione",
+      "operazione inversa"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Metto in ordine",
+    "descrizione": "Scegliere che cosa serve per un'attività, decidere dove va ogni cosa (astuccio, zaino, cartellina, cestino) e mettere in fila i passi per cominciare i compiti, la verifica, lo studio. Liste da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "autonomie"
+    ],
+    "ordine": "Funzioni esecutive",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/ordine.html",
+    "anteprima": "mente-in-gioco-ordine.png",
+    "tag": [
+      "organizzazione",
+      "avvio del compito",
+      "routine",
+      "materiale scolastico"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Attenzione che dura",
+    "descrizione": "Gli animali compaiono uno alla volta per 1-5 minuti e si tocca solo al segnale giusto, con tre regole diverse. I risultati per tratti di tempo mostrano quando l'attenzione cala; lo storico si stampa per il team.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "sostegno"
+    ],
+    "ordine": "Attenzione e memoria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/vigilanza.html",
+    "anteprima": "mente-in-gioco-vigilanza.png",
+    "tag": [
+      "attenzione sostenuta",
+      "inibizione",
+      "osservazione",
+      "ADHD"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Paesaggi e ambienti",
+    "descrizione": "Riconoscere montagna, collina, pianura, mare, lago, fiume e gli altri paesaggi; naturale o fatto dall'uomo; chi vive in ogni ambiente; le parole della geografia (vetta, valle, foce, golfo…). Con le schede.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/paesaggi.html",
+    "anteprima": "mente-in-gioco-paesaggi.png",
+    "tag": [
+      "paesaggi",
+      "elementi antropici",
+      "ambienti",
+      "lessico geografico"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Orientarsi",
+    "descrizione": "La pianta di un paese con la rosa dei venti: dove si trova un luogo rispetto a un altro, i percorsi con i passi, la scala per misurare le distanze, il sole e la bussola. Scheda con la pianta da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/orientarsi.html",
+    "anteprima": "mente-in-gioco-orientarsi.png",
+    "tag": [
+      "punti cardinali",
+      "rosa dei venti",
+      "scala",
+      "percorsi"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "L'Italia fisica",
+    "descrizione": "Monti, vulcani, fiumi, laghi, mari, isole e pianure sulla carta d'Italia: trovare, dare il nome, esplorare ascoltando. Carta muta numerata da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/italiafisica.html",
+    "anteprima": "mente-in-gioco-italiafisica.png",
+    "tag": [
+      "Italia fisica",
+      "fiumi",
+      "monti",
+      "carta muta"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Clima e settori",
+    "descrizione": "I climi d'Italia e del mondo con piante e animali, i lavori nei settori primario, secondario e terziario, le filiere dal campo alla tavola. Scheda da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia",
+      "educazione civica"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/climasettori.html",
+    "anteprima": "mente-in-gioco-climasettori.png",
+    "tag": [
+      "clima",
+      "settori economici",
+      "filiera",
+      "lavori"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Bisogni e desideri",
+    "descrizione": "Distinguere quello che serve da quello che si vorrebbe, scegliere la spesa con un budget limitato, capire che cosa ci si può permettere. Schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica",
+      "matematica"
+    ],
+    "ordine": "Educazione finanziaria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/bisogni.html",
+    "anteprima": "mente-in-gioco-bisogni.png",
+    "tag": [
+      "educazione finanziaria",
+      "bisogni e desideri",
+      "budget"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Salvadanaio e budget",
+    "descrizione": "Quante settimane servono per un obiettivo, quanto resta della paghetta, entrate e uscite. «Il mio salvadanaio»: il piano di risparmio personale con i soldi messi da parte e la scheda da colorare.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica",
+      "matematica"
+    ],
+    "ordine": "Educazione finanziaria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/salvadanaio.html",
+    "anteprima": "mente-in-gioco-salvadanaio.png",
+    "tag": [
+      "educazione finanziaria",
+      "risparmio",
+      "paghetta",
+      "entrate e uscite"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Fare la spesa bene",
+    "descrizione": "Quale confezione conviene con il prezzo al chilo, sconti in percentuale, offerte 3×2 e metà prezzo, leggere e controllare lo scontrino. Volantino e problemi da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica",
+      "matematica"
+    ],
+    "ordine": "Educazione finanziaria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/spesabene.html",
+    "anteprima": "mente-in-gioco-spesabene.png",
+    "tag": [
+      "educazione finanziaria",
+      "prezzo al chilo",
+      "sconti",
+      "scontrino"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Soldi digitali e pubblicità",
+    "descrizione": "Carta, bancomat, conto, pagamenti con il telefono, monete dei giochi e abbonamenti; riconoscere i trucchi della pubblicità; che cosa fare quando un gioco chiede soldi. Le regole da firmare.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica",
+      "tecnologia"
+    ],
+    "ordine": "Educazione finanziaria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/soldidigitali.html",
+    "anteprima": "mente-in-gioco-soldidigitali.png",
+    "tag": [
+      "educazione finanziaria",
+      "pagamenti digitali",
+      "pubblicità",
+      "acquisti nei giochi"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Le civiltà antiche",
+    "descrizione": "Dalla Preistoria al Medioevo: ventisette civiltà, anche d'America e d'Asia, con lo stesso quadro (dove, quando, come vivevano, scrittura, religione, che cosa ci hanno lasciato). Indovina la civiltà, trovala sulla carta del mondo, mettile in ordine, completa il quadro, vero o falso. Quadri da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/civilta.html",
+    "anteprima": "mente-in-gioco-civilta.png",
+    "tag": [
+      "civiltà antiche",
+      "quadro di civiltà",
+      "Egizi",
+      "Romani"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Perimetro, area e misure",
+    "descrizione": "Perimetro e area delle figure sulla griglia, le equivalenze di lunghezza, massa e capacità come gioco, problemi con le misure. Schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/misure.html",
+    "anteprima": "mente-in-gioco-misure.png",
+    "tag": [
+      "perimetro",
+      "area",
+      "equivalenze",
+      "misure"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Moltiplicazioni, divisioni e problemi",
+    "descrizione": "Moltiplicazioni e divisioni in colonna con tutti i passaggi e la prova, problemi in più passaggi con la domanda nascosta, quale operazione serve. Schede a quadretti.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/divisioni.html",
+    "anteprima": "mente-in-gioco-divisioni.png",
+    "tag": [
+      "divisioni",
+      "moltiplicazioni in colonna",
+      "problemi",
+      "domanda nascosta"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Arte e immagine",
+    "descrizione": "Mescolare i colori primari, primari e secondari, colori caldi e freddi, i complementari e i tipi di linea. Cerchio dei colori da colorare e linee da ricalcare.",
+    "categoria": "giochi",
+    "discipline": [
+      "arte e immagine"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/arte.html",
+    "anteprima": "mente-in-gioco-arte.png",
+    "tag": [
+      "colori primari",
+      "colori secondari",
+      "complementari",
+      "linee"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Pause attive",
+    "descrizione": "Brevi pause di movimento per la LIM, in piedi o seduti, con il timer, la voce e i simboli; il dado del movimento; cartellini da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione fisica",
+      "trasversale"
+    ],
+    "ordine": "Salute e benessere",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/pauseattive.html",
+    "anteprima": "mente-in-gioco-pauseattive.png",
+    "tag": [
+      "pause attive",
+      "movimento",
+      "brain break",
+      "LIM"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Mangiare bene",
+    "descrizione": "I gruppi di alimenti, il piatto equilibrato, la merenda, leggere l'etichetta, vero o falso. Senza diete e senza giudizi, con varietà ed equilibrio.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze",
+      "educazione civica"
+    ],
+    "ordine": "Salute e benessere",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/mangiarebene.html",
+    "anteprima": "mente-in-gioco-mangiarebene.png",
+    "tag": [
+      "educazione alimentare",
+      "gruppi di alimenti",
+      "merenda"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Sicurezza e 112",
+    "descrizione": "Pericoli in casa, a scuola e in strada, quando chiamare il 112 e che cosa dire, la prova di evacuazione e il terremoto. Scheda della sicurezza da compilare con un adulto.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Salute e benessere",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/sicurezza.html",
+    "anteprima": "mente-in-gioco-sicurezza.png",
+    "tag": [
+      "sicurezza",
+      "112",
+      "evacuazione",
+      "terremoto"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Gentilezza e bullismo",
+    "descrizione": "Scherzo, litigio o bullismo? Che cosa fare da vittima o da testimone, le parole gentili, le regole per stare bene online. Il patto della classe da firmare.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica"
+    ],
+    "ordine": "Salute e benessere",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/gentilezza.html",
+    "anteprima": "mente-in-gioco-gentilezza.png",
+    "tag": [
+      "bullismo",
+      "cyberbullismo",
+      "gentilezza",
+      "patto di classe"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Comunicatore CAA",
+    "descrizione": "Una tabella che parla a tutto schermo: la frase si compone in alto e la voce la legge. Pagine per categoria, caselle modificabili con i simboli ADELIA o le foto, copia di sicurezza da spostare su un altro dispositivo.",
+    "categoria": "giochi",
+    "discipline": [
+      "inclusione",
+      "sostegno"
+    ],
+    "ordine": "Strumenti per l'inclusione",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/comunicatore.html",
+    "anteprima": "mente-in-gioco-comunicatore.png",
+    "tag": [
+      "CAA",
+      "comunicatore",
+      "tabella che parla",
+      "simboli"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Avvisi per le famiglie",
+    "descrizione": "Dieci avvisi pronti (uscita, colloquio, materiale, scuola chiusa, riunione…) con i simboli, in italiano e in inglese, francese, spagnolo, rumeno, albanese, arabo o cinese, con il tagliando «ho letto». Traduzioni da far verificare a un mediatore.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano L2",
+      "inclusione"
+    ],
+    "ordine": "Strumenti per l'inclusione",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/avvisi.html",
+    "anteprima": "mente-in-gioco-avvisi.png",
+    "tag": [
+      "NAI",
+      "famiglie",
+      "avvisi tradotti",
+      "intercultura"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Lettura a voce evidenziata",
+    "descrizione": "Si incolla un testo e la voce lo legge colorando la parola o la frase: velocità regolabile, carattere grande, si riparte toccando una parola.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "sostegno"
+    ],
+    "ordine": "Strumenti compensativi",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/letturavoce.html",
+    "anteprima": "mente-in-gioco-letturavoce.png",
+    "tag": [
+      "sintesi vocale",
+      "lettura",
+      "DSA",
+      "strumento compensativo"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Spagnolo e francese",
+    "descrizione": "Le prime parole con i simboli, l'ascolto con la voce del dispositivo, le frasi della classe e i numeri, in spagnolo o in francese. Dizionario illustrato da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "spagnolo",
+      "francese"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/lingue2.html",
+    "anteprima": "mente-in-gioco-lingue2.png",
+    "tag": [
+      "spagnolo",
+      "francese",
+      "seconda lingua",
+      "lessico"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Griglie di osservazione",
+    "descrizione": "Otto aree (attenzione, funzioni esecutive, autonomia, comunicazione, relazione, lettura e scrittura, calcolo, motricità) con indicatori e frequenza, note, salvataggio sul dispositivo e stampa. Collegate ai giochi.",
+    "categoria": "giochi",
+    "discipline": [
+      "sostegno",
+      "trasversale"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/osservazione.html",
+    "anteprima": "mente-in-gioco-osservazione.png",
+    "tag": [
+      "griglie di osservazione",
+      "PDP",
+      "PEI",
+      "documentazione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Per le famiglie",
+    "descrizione": "Come usare Mente in gioco a casa in parole semplici: consigli, percorsi per età, pulsanti di accessibilità, domande frequenti e un volantino con il codice QR da dare alle famiglie.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/famiglie.html",
+    "anteprima": "mente-in-gioco-famiglie.png",
+    "tag": [
+      "famiglie",
+      "uso a casa",
+      "volantino",
+      "QR"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Geometria: Pitagora, aree e cerchio",
+    "descrizione": "Il teorema di Pitagora con le terne, le aree dei poligoni con il disegno, circonferenza e area del cerchio, le formule. Problemi da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica"
+    ],
+    "ordine": "Logica e numeri",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/geosec.html",
+    "anteprima": "mente-in-gioco-geosec.png",
+    "tag": [
+      "Pitagora",
+      "aree",
+      "cerchio",
+      "secondaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Scienze: cellula, corpo, materia, spazio",
+    "descrizione": "La cellula animale e vegetale, gli apparati del corpo umano, i passaggi di stato con esempi, il Sistema solare e i moti della Terra. Schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/scienzesec.html",
+    "anteprima": "mente-in-gioco-scienzesec.png",
+    "tag": [
+      "cellula",
+      "apparati",
+      "passaggi di stato",
+      "Sistema solare"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Storia: dal Medioevo al Novecento",
+    "descrizione": "Gli eventi dal 476 al 1989: in quale epoca, in quale anno o secolo, in ordine cronologico, e i personaggi. Linea del tempo da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/storiasec.html",
+    "anteprima": "mente-in-gioco-storiasec.png",
+    "tag": [
+      "Medioevo",
+      "età moderna",
+      "linea del tempo",
+      "secondaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Galleggia o affonda?",
+    "descrizione": "Prevedi se un oggetto galleggia nell'acqua dolce o in quella molto salata, poi guardalo cadere: la densità spiegata con quindici oggetti di casa. Laboratorio con i liquidi e tabella delle previsioni da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/galleggia.html",
+    "anteprima": "mente-in-gioco-galleggia.png",
+    "tag": [
+      "galleggiamento",
+      "densità",
+      "esperimento",
+      "previsione"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Circuiti elettrici",
+    "descrizione": "Si accende o no? Conduttori e isolanti, interruttore aperto e chiuso, lampadine in serie e in parallelo. Laboratorio per provare il circuito e scheda dell'esperimento con pila e lampadina.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze",
+      "tecnologia"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/circuiti.html",
+    "anteprima": "mente-in-gioco-circuiti.png",
+    "tag": [
+      "circuito elettrico",
+      "conduttori e isolanti",
+      "serie e parallelo",
+      "esperimento"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Leve e piano inclinato",
+    "descrizione": "La leva in equilibrio con pesi e distanze, i tre generi di leva negli oggetti di tutti i giorni, il piano inclinato e l'attrito. Laboratorio della leva e scheda con righello e monete.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze",
+      "tecnologia"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/leve.html",
+    "anteprima": "mente-in-gioco-leve.png",
+    "tag": [
+      "leve",
+      "equilibrio",
+      "piano inclinato",
+      "attrito"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Pendolo, ombre e suono",
+    "descrizione": "Dove cade l'ombra e quanto è lunga, il ritmo del pendolo, suoni acuti e gravi, quanto è lontano il temporale. Laboratorio del pendolo e scheda con tre esperimenti da fare in classe.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/pendolo.html",
+    "anteprima": "mente-in-gioco-pendolo.png",
+    "tag": [
+      "pendolo",
+      "ombre",
+      "suono",
+      "metodo sperimentale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La tavola periodica",
+    "descrizione": "Nomi e simboli degli elementi, com'è fatto l'atomo, le famiglie di elementi, trova l'elemento nella tavola. Tavola da esplorare con la scheda di ogni elemento e foglio da completare.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tavola.html",
+    "anteprima": "mente-in-gioco-tavola.png",
+    "tag": [
+      "tavola periodica",
+      "elementi chimici",
+      "atomo",
+      "secondaria"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Atomi e molecole",
+    "descrizione": "Costruisci acqua, anidride carbonica, metano e altre molecole con gli atomi, riconosci la formula, conta gli atomi con pedici e coefficienti, distingui elemento, composto e miscuglio. Scheda da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/molecole.html",
+    "anteprima": "mente-in-gioco-molecole.png",
+    "tag": [
+      "molecole",
+      "formule chimiche",
+      "composti",
+      "miscugli"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Acidi, basi e trasformazioni",
+    "descrizione": "La scala del pH con le sostanze di casa, l'indicatore di cavolo rosso nel laboratorio, trasformazioni fisiche e chimiche, passaggi di stato. Scheda dell'esperimento da fare in classe.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/acidibasi.html",
+    "anteprima": "mente-in-gioco-acidibasi.png",
+    "tag": [
+      "pH",
+      "acidi e basi",
+      "cavolo rosso",
+      "trasformazioni chimiche"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Moto, forze ed energia",
+    "descrizione": "Velocità con v = s/t, grafici spazio-tempo, peso e forze risultanti, forme di energia e fonti rinnovabili. Laboratorio con due auto e il loro grafico, verifica da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "scienze",
+      "matematica"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/fisica.html",
+    "anteprima": "mente-in-gioco-fisica.png",
+    "tag": [
+      "velocità",
+      "grafici spazio-tempo",
+      "forze",
+      "energia"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "I geroglifici",
+    "descrizione": "I segni dei suoni degli Egizi, ridisegnati in modo semplice: scrivi il tuo nome nel cartiglio e stampalo, leggi le parole, i numeri egizi. Tabella dei segni ed esercizi da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/geroglifici.html",
+    "anteprima": "mente-in-gioco-geroglifici.png",
+    "tag": [
+      "geroglifici",
+      "Egizi",
+      "cartiglio",
+      "scrittura"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "I numeri cuneiformi",
+    "descrizione": "Chiodi e cunei dei Babilonesi: i numeri da 1 a 59, la base 60 con le posizioni, scrivi sulla tavoletta d'argilla, il 60 nelle ore e negli angoli. Scheda da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia",
+      "matematica"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/cuneiformi.html",
+    "anteprima": "mente-in-gioco-cuneiformi.png",
+    "tag": [
+      "cuneiforme",
+      "Babilonesi",
+      "base 60",
+      "valore posizionale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Dall'alfabeto fenicio al nostro",
+    "descrizione": "Dalle 22 lettere dei Fenici all'alfabeto greco, agli Etruschi e ai Romani: che cosa voleva dire ogni lettera, il viaggio della A, il tuo nome in greco. Tabella degli alfabeti da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia",
+      "italiano"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/alfabeti.html",
+    "anteprima": "mente-in-gioco-alfabeti.png",
+    "tag": [
+      "alfabeto",
+      "Fenici",
+      "alfabeto greco",
+      "Etruschi"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Numeri antichi a confronto",
+    "descrizione": "Romani, Greci, Egizi e Babilonesi a confronto: quanto vale, di quale popolo è, come funziona ogni sistema, convertitore da 1 a 3999 e tabella da completare.",
+    "categoria": "giochi",
+    "discipline": [
+      "storia",
+      "matematica"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/numeriantichi.html",
+    "anteprima": "mente-in-gioco-numeriantichi.png",
+    "tag": [
+      "numeri romani",
+      "numeri egizi",
+      "sistemi di numerazione",
+      "convertitore"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Gli scacchi",
+    "descrizione": "Contro il computer a tre livelli o con un compagno, con tutte le regole: arrocco, en passant, promozione, scacco matto, stallo e patte. Guida in 17 lezioni, partite famose commentate mossa per mossa (l'Immortale, la partita dell'Opera), problemi di matto in una. Guida e formulario da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "trasversale"
+    ],
+    "ordine": "Logica e strategia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/scacchi.html",
+    "anteprima": "mente-in-gioco-scacchi.png",
+    "tag": [
+      "scacchi",
+      "strategia",
+      "partite famose",
+      "problemi di scacchi"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "La dama italiana",
+    "descrizione": "Presa obbligatoria, la pedina che non mangia la dama e le quattro regole di precedenza: contro il computer a tre livelli o in due. Guida in 12 lezioni, partite dimostrative mossa per mossa, problemi sulla presa giusta. Guida da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "trasversale"
+    ],
+    "ordine": "Logica e strategia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/dama.html",
+    "anteprima": "mente-in-gioco-dama.png",
+    "tag": [
+      "dama italiana",
+      "strategia",
+      "presa obbligatoria",
+      "regole"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "L'Europa",
+    "descrizione": "Quarantadue Paesi sulla carta muta: trova lo Stato, riconosci il nome, abbina la capitale, chi fa parte dell'Unione europea e chi usa l'euro. Lingue e curiosità per ogni Paese, carte mute da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/europa.html",
+    "anteprima": "mente-in-gioco-europa.png",
+    "tag": [
+      "Europa",
+      "capitali",
+      "Unione europea",
+      "carta muta"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Laboratorio musicale",
+    "descrizione": "Compositore a griglia con melodia, percussioni e ritmi del mondo, disegna una linea e ascoltala, accordi e arpeggi sul pianoforte, le onde del suono con il microfono facoltativo. Tutto sintetizzato nel browser, griglia da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "musica"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/musicalab.html",
+    "anteprima": "mente-in-gioco-musicalab.png",
+    "tag": [
+      "compositore",
+      "ritmi del mondo",
+      "accordi",
+      "suono"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Musica: ritmo e strumenti",
+    "descrizione": "Le durate delle note e delle pause, completa la battuta in quattro quarti, il dettato ritmico da ascoltare, ventidue strumenti divisi in cinque famiglie. Schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "musica"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/musica.html",
+    "anteprima": "mente-in-gioco-musica.png",
+    "tag": [
+      "durate",
+      "battuta",
+      "dettato ritmico",
+      "strumenti musicali"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Laboratorio d'arte",
+    "descrizione": "Pixel art, mandala con lo specchio radiale, puntinismo, prospettiva con il punto di fuga, punto, linea e superficie con le consegne. Il disegno si stampa, con le schede da colorare e completare.",
+    "categoria": "giochi",
+    "discipline": [
+      "arte e immagine"
+    ],
+    "ordine": "Storia, geografia e musica",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/artelab.html",
+    "anteprima": "mente-in-gioco-artelab.png",
+    "tag": [
+      "pixel art",
+      "mandala",
+      "prospettiva",
+      "punto linea superficie"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Tecnologia",
+    "descrizione": "Proiezioni ortogonali di solidi fatti di cubetti, materiali e loro proprietà, da dove vengono le materie prime, la scala di riduzione, gli strumenti del disegno tecnico. Schede con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "tecnologia"
+    ],
+    "ordine": "Scienze",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/tecnologia.html",
+    "anteprima": "mente-in-gioco-tecnologia.png",
+    "tag": [
+      "proiezioni ortogonali",
+      "materiali",
+      "scale di riduzione",
+      "disegno tecnico"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "English grammar",
+    "descrizione": "To be, have got, present simple e continuous, past simple: frasi sempre nuove da completare, con la regola a portata di mano. Esercizi da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "inglese"
+    ],
+    "ordine": "Lingue",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/englishgrammar.html",
+    "anteprima": "mente-in-gioco-englishgrammar.png",
+    "tag": [
+      "grammatica inglese",
+      "to be",
+      "present simple",
+      "past simple"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Metodo di studio",
+    "descrizione": "Otto testi originali per allenarsi: sottolinea le parole chiave, scegli il titolo, completa la mappa, trova il riassunto migliore e le strategie per studiare. Schede da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano",
+      "trasversale"
+    ],
+    "ordine": "Metodo di studio",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/metodostudio.html",
+    "anteprima": "mente-in-gioco-metodostudio.png",
+    "tag": [
+      "metodo di studio",
+      "parole chiave",
+      "mappe",
+      "riassunto"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Cittadini digitali",
+    "descrizione": "Notizie vere e false, che cosa resta privato, casi di vita online da risolvere, i segnali di pericolo e l'intelligenza artificiale usata bene. Schede per la discussione in classe.",
+    "categoria": "giochi",
+    "discipline": [
+      "educazione civica",
+      "tecnologia"
+    ],
+    "ordine": "Internet e sicurezza",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/digitalesec.html",
+    "anteprima": "mente-in-gioco-digitalesec.png",
+    "tag": [
+      "educazione digitale",
+      "fake news",
+      "privacy",
+      "intelligenza artificiale"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Emozioni e abilità sociali",
+    "descrizione": "Riconoscere le emozioni, che cosa provo in una situazione, mettersi nei panni degli altri, le abilità sociali di ogni giorno e il termometro delle emozioni. Carte e termometro da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale",
+      "sostegno"
+    ],
+    "ordine": "Salute e benessere",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/emozionisoc.html",
+    "anteprima": "mente-in-gioco-emozionisoc.png",
+    "tag": [
+      "emozioni",
+      "abilità sociali",
+      "empatia",
+      "termometro delle emozioni"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Orientamento",
+    "descrizione": "Un questionario sugli interessi con il profilo in sei aree, i mestieri e che cosa serve per farli, come funziona la scuola superiore in Italia, i percorsi possibili. Profilo da stampare per il colloquio.",
+    "categoria": "giochi",
+    "discipline": [
+      "trasversale"
+    ],
+    "ordine": "Per gli insegnanti",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/orientamento.html",
+    "anteprima": "mente-in-gioco-orientamento.png",
+    "tag": [
+      "orientamento",
+      "interessi",
+      "mestieri",
+      "scuola superiore"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Altri giochi da tavolo",
+    "descrizione": "Otello, il mulino, punti e quadratini e il gioco del Nim, contro il computer a tre livelli o in due, con le regole e un trucco per ognuno. Regole e tavolieri da stampare.",
+    "categoria": "giochi",
+    "discipline": [
+      "matematica",
+      "trasversale"
+    ],
+    "ordine": "Logica e strategia",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/giochitavolo.html",
+    "anteprima": "mente-in-gioco-giochitavolo.png",
+    "tag": [
+      "Otello",
+      "mulino",
+      "Nim",
+      "strategia"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Enigmistica",
+    "descrizione": "Rebus con le iniziali dei simboli, anagrammi, la parola nascosta nella parola e la catena di parole, con i simboli ADELIA. Schede da stampare con le soluzioni.",
+    "categoria": "giochi",
+    "discipline": [
+      "italiano"
+    ],
+    "ordine": "Italiano",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/enigmistica.html",
+    "anteprima": "mente-in-gioco-enigmistica.png",
+    "tag": [
+      "rebus",
+      "anagrammi",
+      "giochi di parole",
+      "simboli"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;

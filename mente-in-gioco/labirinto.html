@@ -48,7 +48,7 @@ main{max-width:1060px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-le
 .seg{display:flex;flex-wrap:wrap;gap:8px}
 .seg input{position:absolute;opacity:0;pointer-events:none}
 .seg label{min-height:48px;display:inline-flex;align-items:center;padding:8px 16px;border:2px solid var(--line);border-radius:12px;cursor:pointer;background:#F7FBF4;font-weight:700}
-.seg input:checked+label{background:var(--siepe);color:#fff;border-color:var(--siepe)}
+.seg input:checked+label{background:var(--siepe);background:color-mix(in srgb,var(--siepe) 76%,#000);color:#fff;border-color:var(--siepe)}
 .seg input:focus-visible+label{outline:3px solid var(--giallo);outline-offset:2px}
 .anteprima svg{width:100%;height:auto;display:block;border-radius:18px}
 .come{color:var(--sub);max-width:60ch;margin:0 0 18px}
@@ -144,6 +144,7 @@ body.calma .coriandoli{display:none}
   <button class="pill" id="t-calma" type="button" aria-pressed="false">Modalità calma</button>
   <button class="pill" id="t-caa" type="button" aria-pressed="false" title="Consegne in CAA con i simboli ADELIA">CAA</button>
   <button class="pill" id="t-caaf" type="button" hidden>Figure: maschili</button>
+  <button class="pill" id="t-scan" type="button" aria-pressed="false" title="Accesso a scansione: gli elementi si illuminano uno alla volta; la barra spaziatrice, Invio o un tocco ovunque sceglie quello illuminato. Esc per uscire.">Scansione</button>
   <a class="pill" id="scarica" href="labirinto.html" download="labirinto.html">Scarica per usarlo offline</a>
 </header>
 <main id="app"></main>
@@ -596,5 +597,26 @@ mostraCaa(); if (PREF.caa) setTimeout(caaTutto, 0);
 }
 </script>
 <script src="../statistiche.js" defer></script>
+<script>
+/* accesso a scansione: un solo sensore (barra spaziatrice, Invio, un clic o un tocco ovunque) sceglie l'elemento evidenziato */
+(() => {
+  const app = document.getElementById('app');
+  const bt = document.getElementById('t-scan'); if (!bt) return;
+  const VEL = [0, 2200, 1300], NOMI = ['Scansione', 'Scansione: lenta', 'Scansione: veloce'];
+  let liv = +(JSON.parse(localStorage.getItem('pc-scan') || '0')) || 0, el = [], i = -1, tm = null;
+  const st = document.createElement('style'); st.textContent = '.scan-att{outline:6px solid #F8B81F!important;outline-offset:3px!important;box-shadow:0 0 0 10px rgba(0,48,135,.35)!important;position:relative;z-index:5}body.scan-on #app{cursor:pointer}'; document.head.append(st);
+  const visibile = e => { if (e.disabled || e.closest('[hidden],[inert]')) return false; const r = e.getBoundingClientRect(); if (!r.width || !r.height) return false; const s = getComputedStyle(e); return s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity !== 0; };
+  const raccogli = () => [...app.querySelectorAll('button,a[href],input:not([type=hidden]),select,textarea,[tabindex]:not([tabindex="-1"])')].map(e => e.type === 'radio' || e.type === 'checkbox' ? (e.closest('label') || (e.id && app.querySelector('label[for="' + e.id + '"]')) || e) : e).filter((e, k, a) => a.indexOf(e) === k && visibile(e));
+  const togli = () => { const v = app.querySelector('.scan-att'); if (v) v.classList.remove('scan-att'); };
+  const avanti = () => { el = raccogli(); togli(); if (!el.length) { i = -1; return; } i = (i + 1) % el.length; el[i].classList.add('scan-att'); try { el[i].scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {} };
+  const parti = () => { clearInterval(tm); tm = null; togli(); i = -1; document.body.classList.toggle('scan-on', liv > 0); bt.textContent = NOMI[liv]; bt.setAttribute('aria-pressed', liv > 0); if (liv) { avanti(); tm = setInterval(avanti, document.body.classList.contains('calma') ? VEL[liv] * 1.4 : VEL[liv]); } };
+  const scegli = () => { const e = app.querySelector('.scan-att'); if (!e) return; togli(); const t = e.matches('label') ? (e.querySelector('input') || e) : e; if (t.matches('input[type=text],input[type=number],textarea,select')) t.focus(); else t.click(); i = -1; clearInterval(tm); setTimeout(() => { if (liv) { avanti(); tm = setInterval(avanti, VEL[liv]); } }, 450); };
+  bt.onclick = e => { e.stopPropagation(); liv = (liv + 1) % 3; localStorage.setItem('pc-scan', JSON.stringify(liv)); parti(); };
+  document.addEventListener('keydown', e => { if (!liv) return; if (e.key === 'Escape') { liv = 0; localStorage.setItem('pc-scan', '0'); parti(); return; } if ((e.key === ' ' || e.key === 'Enter') && !e.target.matches('input[type=text],input[type=number],textarea')) { e.preventDefault(); e.stopPropagation(); if (!e.repeat) scegli(); } }, true);
+  document.addEventListener('click', e => { if (!liv || !e.isTrusted || e.target.closest('header,.barra')) return; e.preventDefault(); e.stopPropagation(); scegli(); }, true);
+  parti();
+})();
+
+</script>
 </body>
 </html>
