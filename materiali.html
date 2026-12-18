@@ -101,7 +101,7 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f4f8;color:#222;min-h
     <input type="text" id="login-user" placeholder="Nome utente" autocomplete="username">
     <input type="password" id="login-pass" placeholder="Password">
     <button class="login-btn" onclick="doLogin()">Accedi</button>
-    <div class="login-err" id="login-err">Credenziali non valide</div>
+    <div class="login-err" id="login-err">Nome utente o password non validi (o connessione assente)</div>
   </div>
 </div>
 
@@ -262,7 +262,29 @@ body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f4f8;color:#222;min-h
 <script>
 const SUPA_URL = 'https://aoyagflgtclemnpucgay.supabase.co';
 const SUPA_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFveWFnZmxndGNsZW1ucHVjZ2F5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk3NzY0OTEsImV4cCI6MjA5NTM1MjQ5MX0.Pzq4t8pK9S2AmpsI08X2EbfHgC8n4kYCl0AyOcoihz8';
-const CRED = {user:'MaterialeInclusione', pass:'Inclusione26!'};
+// Accesso: il database verifica nome utente e password (nessuna password nel codice)
+const AUTH_DOM = '@utenti.maestrotesta.com';
+const SESS_KEY = 'mat_sess';
+function sess(){ try { return JSON.parse(sessionStorage.getItem(SESS_KEY) || 'null'); } catch(e){ return null; } }
+async function authReq(body, grant){
+  const r = await fetch(SUPA_URL+'/auth/v1/token?grant_type='+grant, {method:'POST', headers:{apikey:SUPA_KEY, 'Content-Type':'application/json'}, body:JSON.stringify(body)});
+  if(!r.ok) throw new Error('auth '+r.status);
+  const j = await r.json();
+  sessionStorage.setItem(SESS_KEY, JSON.stringify({a:j.access_token, r:j.refresh_token, e:Date.now()+((j.expires_in||3600)-60)*1000}));
+  return j;
+}
+let _rinnovo = null;
+async function tok(){
+  let s = sess();
+  if(!s){ doLogout(); throw new Error('Accesso scaduto'); }
+  if(Date.now() > s.e){
+    if(!_rinnovo) _rinnovo = authReq({refresh_token:s.r}, 'refresh_token').finally(()=>{ _rinnovo = null; });
+    try { await _rinnovo; s = sess(); }
+    catch(e){ doLogout(); throw new Error('Accesso scaduto, rientra con nome utente e password'); }
+  }
+  return s.a;
+}
+async function H(extra){ const t = await tok(); return Object.assign({apikey:SUPA_KEY, Authorization:'Bearer '+t}, extra||{}); }
 
 const db = {
   async get(table, query='') {
@@ -270,7 +292,7 @@ const db = {
     const PAGE=1000;
     while(true){
       const r=await fetch(SUPA_URL+'/rest/v1/'+table+'?select=*'+(query?'&'+query:'')+'&order=id.asc',{
-        headers:{apikey:SUPA_KEY,Authorization:'Bearer '+SUPA_KEY,'Content-Type':'application/json','Range-Unit':'items','Range':from+'-'+(from+PAGE-1)}
+        headers:await H({'Content-Type':'application/json','Range-Unit':'items','Range':from+'-'+(from+PAGE-1)})
       });
       if(!r.ok) throw new Error('HTTP '+r.status);
       const data=await r.json();
@@ -282,17 +304,17 @@ const db = {
     return all;
   },
   async insert(table, data){
-    const r=await fetch(SUPA_URL+'/rest/v1/'+table,{method:'POST',headers:{apikey:SUPA_KEY,Authorization:'Bearer '+SUPA_KEY,'Content-Type':'application/json',Prefer:'return=representation'},body:JSON.stringify(data)});
+    const r=await fetch(SUPA_URL+'/rest/v1/'+table,{method:'POST',headers:await H({'Content-Type':'application/json',Prefer:'return=representation'}),body:JSON.stringify(data)});
     if(!r.ok) throw new Error('HTTP '+r.status);
     return r.json();
   },
   async update(table, id, data){
-    const r=await fetch(SUPA_URL+'/rest/v1/'+table+'?id=eq.'+id,{method:'PATCH',headers:{apikey:SUPA_KEY,Authorization:'Bearer '+SUPA_KEY,'Content-Type':'application/json',Prefer:'return=representation'},body:JSON.stringify(data)});
+    const r=await fetch(SUPA_URL+'/rest/v1/'+table+'?id=eq.'+id,{method:'PATCH',headers:await H({'Content-Type':'application/json',Prefer:'return=representation'}),body:JSON.stringify(data)});
     if(!r.ok) throw new Error('HTTP '+r.status);
     return r.json();
   },
   async del(table, id){
-    await fetch(SUPA_URL+'/rest/v1/'+table+'?id=eq.'+id,{method:'DELETE',headers:{apikey:SUPA_KEY,Authorization:'Bearer '+SUPA_KEY}});
+    await fetch(SUPA_URL+'/rest/v1/'+table+'?id=eq.'+id,{method:'DELETE',headers:await H({})});
   }
 };
 
@@ -316,19 +338,24 @@ function activeLoans(){return loans.filter(l=>!l.returned);}
 function matActiveLoans(matId){return loans.filter(l=>l.material_id==matId&&!l.returned);}
 
 // ── AUTH ─────────────────────────────────────────────────────
-function doLogin(){
+async function doLogin(){
   const u=document.getElementById('login-user').value.trim();
   const p=document.getElementById('login-pass').value;
-  if(u===CRED.user&&p===CRED.pass){
-    sessionStorage.setItem('mat_auth','1');
+  const err=document.getElementById('login-err');
+  err.style.display='none';
+  if(!u||!p){err.style.display='block';return;}
+  try{
+    await authReq({email:u.toLowerCase()+AUTH_DOM, password:p}, 'password');
+    document.getElementById('login-pass').value='';
     document.getElementById('login-screen').style.display='none';
     document.getElementById('app').style.display='block';
     loadAll();
-  } else {
-    document.getElementById('login-err').style.display='block';
+  }catch(e){
+    err.style.display='block';
   }
 }
 function doLogout(){
+  sessionStorage.removeItem(SESS_KEY);
   sessionStorage.removeItem('mat_auth');
   document.getElementById('login-screen').style.display='flex';
   document.getElementById('app').style.display='none';
@@ -574,7 +601,7 @@ function openReturn(loanId){
   document.getElementById('modal-return').classList.add('open');
 }
 
-if(sessionStorage.getItem('mat_auth')==='1'){
+if(sess()){
   document.getElementById('login-screen').style.display='none';
   document.getElementById('app').style.display='block';
   loadAll();
