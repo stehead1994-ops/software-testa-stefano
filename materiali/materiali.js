@@ -4985,5 +4985,62 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "simboli"
     ],
     "data": "2026-12"
+  },
+  {
+    "titolo": "Chi fa questo verso?",
+    "descrizione": "Si ascolta il verso e si tocca l'animale, si guarda l'animale e si sceglie come fa, si tocca l'animale nominato. Con la voce, i simboli ADELIA e la CAA già attiva; scheda da collegare e colorare.",
+    "categoria": "giochi",
+    "discipline": [
+      "infanzia"
+    ],
+    "ordine": "Infanzia e primaria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/versi.html",
+    "anteprima": "mente-in-gioco-versi.png",
+    "tag": [
+      "animali",
+      "versi",
+      "ascolto",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Sopra, sotto, dentro, fuori",
+    "descrizione": "Le posizioni nello spazio con la scena disegnata: sopra e sotto, dentro e fuori, vicino e lontano. Si tocca la scena giusta o si dice dov'è l'oggetto. Scheda da colorare e disegnare.",
+    "categoria": "giochi",
+    "discipline": [
+      "infanzia"
+    ],
+    "ordine": "Infanzia e primaria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/posizioni.html",
+    "anteprima": "mente-in-gioco-posizioni.png",
+    "tag": [
+      "concetti topologici",
+      "sopra sotto",
+      "dentro fuori",
+      "CAA"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Che cosa va insieme?",
+    "descrizione": "Lo spazzolino con il dentifricio, la porta con la chiave: abbinare gli oggetti che si usano insieme, a che cosa serve, memory delle coppie. Scheda da collegare.",
+    "categoria": "giochi",
+    "discipline": [
+      "infanzia"
+    ],
+    "ordine": "Infanzia e primaria",
+    "formato": "pagina",
+    "pagina": "../mente-in-gioco/coppie.html",
+    "anteprima": "mente-in-gioco-coppie.png",
+    "tag": [
+      "oggetti quotidiani",
+      "abbinamenti",
+      "memory",
+      "CAA"
+    ],
+    "data": "2026-12"
   }
 ]/*FINE-ELENCO*/;
