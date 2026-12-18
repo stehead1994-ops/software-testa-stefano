@@ -29,6 +29,19 @@
     '.mt-aa{font-family:var(--tnr)!important;position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:2050;min-height:46px;padding:8px 16px;border-radius:999px;border:2px solid #c8a84b;background:#00205c;color:#fff;font:700 14px/1 var(--fnt);letter-spacing:.02em;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)}' +
     '.mt-aa:focus-visible{outline:3px solid #c8a84b;outline-offset:2px}' +
     '@media (max-width:1600px){html.mt-lett .navbar-links,html.mt-lett .sn-links{display:none!important}html.mt-lett .mm-btn{display:inline-flex!important;margin-left:auto}html.mt-lett .mm-panel:not([hidden]){display:grid!important}}' +
+    /* barra in alto uguale in tutte le pagine: stesso ordine, stessi colori, stesse misure */
+    '.navbar-links,.sn-links{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important}' +
+    '.navbar-link,.sn-link{display:inline-flex!important;align-items:center!important;gap:5px!important;height:32px!important;padding:0 11px!important;margin:0!important;border-radius:8px!important;border:1.5px solid transparent!important;font-family:var(--tnr)!important;font-size:13.5px!important;font-weight:700!important;line-height:1!important;letter-spacing:0!important;text-transform:none!important;white-space:nowrap!important;text-decoration:none!important;color:#fff!important;box-shadow:none!important;opacity:1!important;transform:none!important;transition:filter .15s!important}' +
+    '.navbar-link:hover,.sn-link:hover{filter:brightness(1.12)}' +
+    '.nav-home{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.35)!important}' +
+    '.nav-mig{background:#E07A1F!important}.nav-mat{background:#1D9E75!important}.nav-for{background:#003087!important;border-color:#C8A84B!important}' +
+    '.nav-zaino{background:#7B4FA0!important}.nav-inc{background:#0F766E!important}.nav-blog{background:#1D4ED8!important}.nav-bib{background:#6D28D9!important}' +
+    '.nav-pod{background:#C8A84B!important;color:#1F1A05!important}' +
+    '.navbar-link.active,.sn-link.active,.navbar-link[aria-current],.sn-link[aria-current]{box-shadow:0 0 0 2px #fff,0 0 0 4px #C8A84B!important}' +
+    '.navbar-brand,.sn-brand{flex:0 0 250px!important;width:250px!important;max-width:250px!important;display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;font-family:var(--tnr)!important;font-size:15px!important;font-weight:700!important;line-height:1.2!important;color:#fff!important;text-decoration:none!important}' +
+    '.navbar-brand span,.sn-brand span{color:#C8A84B!important}' +
+    '.navbar-inner,.sn-nav-in{max-width:1440px!important;width:100%!important;margin:0 auto!important;padding-left:24px!important;padding-right:24px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:16px!important}' +
+    'html.mt-mai .navbar-link,html.mt-mai .sn-link{text-transform:uppercase!important;font-family:var(--fnt)!important;font-size:12px!important}' +
     '@media print{.mt-aa{display:none!important}}';
   (document.head || doc).appendChild(css);
   var applica = function () { var fac = !!pref.facile; doc.classList.toggle('mt-lett', fac); doc.classList.toggle('mt-tnr', !fac); doc.classList.toggle('mt-mai', fac && !soloFont); if (btn) { btn.textContent = fac ? 'Lettura facilitata: sì' : 'Lettura facilitata'; btn.setAttribute('aria-pressed', String(fac)); } }
@@ -52,6 +65,13 @@
   var appl0 = applica; applica = function () { appl0(); presto(); };
   addEventListener('resize', presto); addEventListener('load', presto); if (document.fonts) document.fonts.ready.then(presto);
   document.addEventListener('DOMContentLoaded', function () { new MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) if (ms[i].target.closest && ms[i].target.closest('.mt-aa')) return; presto(); }).observe(document.body, { childList: true, subtree: true }); });
+  /* la voce della sezione in cui ci si trova resta evidenziata */
+  function evidenzia() { var qui = location.pathname.replace(/index\.html$/, ''), dir = qui.replace(/[^\/]*$/, ''); var ls = document.querySelectorAll('.navbar-link,.sn-link'), meglio = null, lung = -1;
+    for (var i = 0; i < ls.length; i++) { var p = new URL(ls[i].href, location.href).pathname.replace(/index\.html$/, ''); var d = p.replace(/[^\/]*$/, '');
+      var ok = p === qui || (d.length > 1 && dir.indexOf(d) === 0 && d !== '/' && !/\/[^\/]+\.html$/.test(p.replace(/\/$/, '') + '/') ); var peso = p === qui ? 9999 : d.length; if (ok && peso > lung) { meglio = ls[i]; lung = peso; } }
+    for (var j = 0; j < ls.length; j++) { ls[j].classList.remove('active'); ls[j].removeAttribute('aria-current'); }
+    if (meglio) meglio.setAttribute('aria-current', 'page'); }
+  document.addEventListener('DOMContentLoaded', evidenzia); if (document.readyState !== 'loading') evidenzia();
   applica();
   if (document.body) metti(); else document.addEventListener('DOMContentLoaded', metti);
 })();
