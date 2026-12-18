@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<link rel="canonical" href="https://maestrotesta.com/privacy.html">
+<meta name="description" content="Come funziona L'Archivio del Maestro Stefano Testa per la privacy: nessun account, nessun cookie, statistiche anonime con GoatCounter, preferenze salvate solo sul tuo dispositivo.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy e statistiche — L'Archivio del Maestro Stefano Testa</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --blu:    #003087;
+    --blu2:   #00205c;
+    --verde:  #1D9E75;
+    --verde2: #085041;
+    --oro:    #c8a84b;
+    --bianco: #ffffff;
+    --grigio: #f4f6f9;
+    --testo:  #1a1a2e;
+    --sub:    #5a6a85;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--grigio);
+    color: var(--testo);
+    min-height: 100vh;
+  }
+
+  /* ── NAVBAR ── */
+  .navbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(0,32,92,.97);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    height: 52px;
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .navbar-brand span { color: var(--oro); }
+
+  .navbar-links { display: flex; align-items: center; gap: .25rem; }
+
+  .navbar-link {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255,255,255,.75);
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    transition: background .15s, color .15s;
+  }
+
+  .navbar-link:hover { background: rgba(255,255,255,.1); color: #fff; }
+
+  .navbar-link-blog {
+    background: var(--oro);
+    color: var(--blu2) !important;
+    font-weight: 700 !important;
+    padding: 6px 16px;
+    border-radius: 8px;
+  }
+
+  body { padding-top: 52px; }
+
+  /* ── HERO ── */
+  header {
+    background: linear-gradient(135deg, var(--blu2) 0%, var(--blu) 60%, #004ab3 100%);
+    color: var(--bianco);
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 110% 120%, rgba(29,158,117,.25) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 50% at -10% -10%, rgba(200,168,75,.15) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3.5rem 2rem 3rem;
+  }
+
+  .breadcrumb {
+    font-size: 13px;
+    margin-bottom: 1.4rem;
+  }
+  .breadcrumb a { color: rgba(255,255,255,.75); text-decoration: none; }
+  .breadcrumb a:hover { color: #fff; }
+  .breadcrumb span { color: rgba(255,255,255,.4); margin: 0 6px; }
+  .breadcrumb strong { color: var(--oro); }
+
+  .article-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--oro);
+    margin-bottom: 1.2rem;
+  }
+
+  .article-meta .dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,.4); }
+  .article-meta .date { color: rgba(255,255,255,.65); letter-spacing: normal; text-transform: none; font-weight: 500; }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4.2vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    letter-spacing: -.5px;
+  }
+
+  .hero-sub {
+    font-size: 16px;
+    font-weight: 300;
+    color: rgba(255,255,255,.75);
+    line-height: 1.7;
+  }
+
+  .wave {
+    display: block;
+    width: 100%;
+    height: 60px;
+    background: var(--grigio);
+    clip-path: ellipse(55% 100% at 50% 100%);
+    margin-top: -2px;
+  }
+
+  /* ── CONTENUTO ── */
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 5rem;
+  }
+
+  .article-body {
+    background: var(--bianco);
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    padding: 2.5rem;
+  }
+
+  .article-body h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: var(--blu2);
+    margin: 2rem 0 .8rem;
+    line-height: 1.3;
+  }
+
+  .article-body h2:first-child { margin-top: 0; }
+
+  .article-body p {
+    font-size: 15px;
+    line-height: 1.85;
+    color: var(--testo);
+    margin-bottom: 1rem;
+  }
+
+  .article-body ul, .article-body ol {
+    margin: 0 0 1rem 1.4rem;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--testo);
+  }
+
+  .article-body li { margin-bottom: .5rem; }
+
+  .article-body strong { color: var(--blu2); }
+
+  .article-body a { color: var(--blu); text-decoration: underline; text-decoration-color: #dce8ff; }
+
+  /* ── CALLOUT ── */
+  .callout {
+    border-radius: 10px;
+    padding: 1.1rem 1.3rem;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 1.5rem 0;
+  }
+
+  .callout-verde {
+    background: #e1f5ee;
+    border-left: 3px solid var(--verde);
+    color: var(--verde2);
+  }
+
+  .callout-blu {
+    background: #eef2ff;
+    border-left: 3px solid var(--blu);
+    color: var(--blu2);
+  }
+
+  .callout-oro {
+    background: #fdf6e3;
+    border-left: 3px solid var(--oro);
+    color: #7a5c00;
+  }
+
+  /* ── TABELLA RUOLI ── */
+  .ruoli-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .8rem;
+    margin: 1.5rem 0;
+  }
+
+  .ruolo-card {
+    background: var(--grigio);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    border: 1px solid #e2e8f0;
+  }
+
+  .ruolo-card .ruolo-titolo {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--blu);
+    margin-bottom: .5rem;
+  }
+
+  .ruolo-card p {
+    font-size: 13px;
+    color: var(--sub);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* ── BADGE ── */
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: .5rem;
+  }
+
+  .badge-verde { background: #d1fae5; color: #065f46; }
+  .badge-rosso { background: #fee2e2; color: #991b1b; }
+  .badge-oro { background: #fef3c7; color: #92400e; }
+
+  /* ── TAGS ── */
+  .article-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  .tag {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background: #f0f4ff;
+    color: var(--blu);
+    font-weight: 500;
+    border: 1px solid #dce8ff;
+  }
+
+  /* ── NAVIGAZIONE ── */
+  .article-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+    gap: 1rem;
+  }
+
+  .nav-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blu);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: var(--bianco);
+    border: 1px solid #dce8ff;
+    transition: opacity .15s, transform .1s;
+  }
+
+  .nav-link:hover { opacity: .85; transform: translateY(-1px); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--blu2);
+    color: rgba(255,255,255,.55);
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  footer strong { color: rgba(255,255,255,.85); }
+  footer a { color: rgba(255,255,255,.75); text-decoration: none; }
+  footer a:hover { color: #fff; }
+
+  @media (max-width: 600px) {
+    .hero-inner { padding: 2.5rem 1.25rem 2rem; }
+    .article-body { padding: 1.8rem 1.4rem; }
+    .ruoli-grid { grid-template-columns: 1fr; }
+  }
+  
+  
+  
+  
+  
+  .navbar-link-ai  { background:rgba(0,68,200,.85);  color:#fff !important; font-weight:600 !important; border-radius:8px; }
+  .navbar-link-inc { background:rgba(29,158,117,.85); color:#fff !important; font-weight:600 !important; border-radius:8px; }
+  .navbar-link-bib { background:rgba(124,58,237,.85);  color:#fff !important; font-weight:600 !important; border-radius:8px; }
+  .navbar-link-pod { background:rgba(200,168,75,.85);  color:#00205c !important; font-weight:600 !important; border-radius:8px; }
+  .navbar-link-podcast { background:rgba(200,168,75,.85); color:#00205c !important; font-weight:600 !important; border-radius:8px; }
+</style>
+<script src="lettura.js"></script>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-brand">L'Archivio del <span>Maestro Stefano Testa</span></a>
+    <div class="navbar-links">
+      <a href="index.html" class="navbar-link"><span aria-hidden="true">🏠</span> Home</a>
+      <a href="mente-in-gioco/index.html" class="navbar-link navbar-link-mig" style="background:#E07A1F;color:#fff;font-weight:700"><span aria-hidden="true">🧠</span> Mente in gioco</a>
+      <a href="materiali/index.html" class="navbar-link navbar-link-mat" style="background:#1D9E75;color:#fff;font-weight:700"><span aria-hidden="true">🧩</span> Materiali</a>
+      <a href="formazione/index.html" class="navbar-link navbar-link-for" style="background:#003087;color:#fff;font-weight:700;border-color:#C8A84B"><span aria-hidden="true">🎓</span> Formazione</a>
+      <a href="zaino/index.html" class="navbar-link navbar-link-zaino" style="background:#7B4FA0;color:#fff;font-weight:700"><span aria-hidden="true">🎒</span> Zaino smart</a>
+      <a href="blog/index.html" class="navbar-link navbar-link-blog"><span aria-hidden="true">🤖</span> Blog AI</a>
+      <a href="podcast.html" class="navbar-link navbar-link-pod"><span aria-hidden="true">🎙️</span> Podcast</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="index.html">L'Archivio del Maestro Stefano Testa</a>
+      <span>/</span>
+      <strong>Privacy e statistiche</strong>
+    </div>
+    <h1 class="hero-title">Privacy e statistiche</h1>
+    <p class="hero-sub">Che cosa succede ai tuoi dati quando usi questo sito: in breve, quasi niente, e qui sotto c'è tutto nel dettaglio.</p>
+  </div>
+  <div class="wave"></div>
+</header>
+
+<main>
+  <div class="article-body">
+    <p>L'Archivio del Maestro Stefano Testa è un sito personale e gratuito. Per usarlo non serve creare un account, non c'è nessuna iscrizione e non viene mostrata pubblicità. Le pagine sono file statici pubblicati con GitHub Pages: il sito non ha un database dei visitatori e non chiede mai nome, email o altri dati personali.</p>
+    <h2>Statistiche anonime</h2>
+    <p>Per capire quali materiali servono davvero uso GoatCounter, un servizio di statistiche che non usa cookie e non traccia le persone da un sito all'altro. Conta le pagine visitate e i file scaricati, e registra informazioni generali come il sito da cui si arriva, il tipo di browser e di dispositivo, la lingua e il Paese. Non salva l'indirizzo IP e non permette di sapere chi ha visitato una pagina. Le pagine pensate per l'istituto in cui lavoro sono contate in un contatore separato, così restano distinte da quelle pubbliche.</p>
+    <h2>Preferenze salvate sul tuo dispositivo</h2>
+    <p>Alcune scelte, come la lettura facilitata, la modalità calma, la CAA o le impostazioni di un gioco, vengono ricordate nella memoria del browser del dispositivo che stai usando. Restano lì, non arrivano a me e non sono collegate alla tua persona. Si cancellano svuotando i dati del sito dalle impostazioni del browser. Allo stesso modo i progressi e i diari dei giochi di Mente in gioco restano solo sul dispositivo su cui li hai salvati.</p>
+    <h2>Servizi esterni</h2>
+    <p>Alcune pagine caricano caratteri tipografici da Google Fonts e il selettore delle lingue usa Google Traduttore: in questi casi il browser si collega ai server di Google, che ricevono l'indirizzo IP come accade per qualsiasi risorsa scaricata dalla rete. La pagina del podcast mostra i lettori di Spotify e Amazon Music, che seguono le regole di quei servizi. Il sito è ospitato da GitHub, che per motivi di sicurezza può registrare i dati tecnici delle connessioni secondo la propria informativa.</p>
+    <h2>Strumenti per la scuola</h2>
+    <p>Alcuni strumenti, come il gestionale dei PDP, sono riservati al personale dell'istituto, richiedono l'accesso con l'account istituzionale e trattano i dati secondo le regole e l'informativa della scuola. Queste pagine non sono indicizzate dai motori di ricerca.</p>
+    <h2>Licenza dei contenuti</h2>
+    <p>I materiali, i giochi e i testi del sito sono distribuiti con licenza <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it" rel="license">Creative Commons Attribuzione, Non commerciale, Condividi allo stesso modo 4.0</a>: puoi usarli, copiarli e adattarli per scopi non commerciali, citando l'autore e condividendo le modifiche con la stessa licenza. I simboli ADELIA seguono la stessa licenza.</p>
+    <h2>Contatti</h2>
+    <p>Per qualsiasi domanda sulla privacy o per segnalare un problema puoi scrivere a <a href="mailto:stefano@maestrotesta.com">stefano@maestrotesta.com</a>.</p>
+    <p><em>Ultimo aggiornamento: dicembre 2026.</em></p>
+  </div>
+</main>
+
+<footer>
+  <strong>L'Archivio del Maestro Stefano Testa</strong> &mdash; Blog &amp; Aggiornamenti<br>
+  <a href="index.html">&larr; Torna al Blog</a> &mdash; &copy; <span id="anno"></span> Stefano Testa &mdash; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it" rel="license">Licenza CC BY-NC-SA 4.0</a>
+</footer>
+
+<script>
+  document.getElementById("anno").textContent = new Date().getFullYear();
+</script>
+<script src="lingua.js" defer></script>
+<script src="statistiche.js" defer></script>
+<script src="menu-mobile.js" defer></script>
+</body>
+</html>
