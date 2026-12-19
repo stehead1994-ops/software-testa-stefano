@@ -3,6 +3,11 @@
    Le pagine con <html data-minuscolo> (moduli e documenti ufficiali) con la lettura facilitata cambiano solo il font. */
 (function () {
   if (window.__mtLettura) return; window.__mtLettura = true;
+  /* nei software della scuola (gestionale, verbali, PDP, griglie, biblioteca, firma) il carattere resta quello originale */
+  var SOFTWARE = ['gestionale_pdp.html','allegato_firme_pdp.html','motivazione_non_stesura_pdp.html','VerbaleGLO.html','PDP_BES_digitale.html',
+                  'valutazione_disabilita.html','griglia_icf_cy.html','biblioteca.html','scuola.html','firma/index.html','firma/'];
+  var percorso = location.pathname.replace(/^\//, '');
+  for (var si = 0; si < SOFTWARE.length; si++) if (percorso === SOFTWARE[si] || percorso.slice(-SOFTWARE[si].length - 1) === '/' + SOFTWARE[si]) return;
   var me = document.currentScript, base = me ? me.src.replace(/lettura\.js(\?.*)?$/, '') : '/';
   var pref = {}; try { pref = JSON.parse(localStorage.getItem('pc-pref') || '{}') || {}; } catch (e) {}
   var doc = document.documentElement, soloFont = doc.hasAttribute('data-minuscolo');
@@ -28,6 +33,9 @@
     'html.mt-mai :is(code,pre,kbd,.no-maiusc,[lang]:not([lang=it]):not(html)){text-transform:none}' +
     '.mt-aa{font-family:var(--tnr)!important;position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:2050;min-height:46px;padding:8px 16px;border-radius:999px;border:2px solid #c8a84b;background:#00205c;color:#fff;font:700 14px/1 var(--fnt);letter-spacing:.02em;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)}' +
     '.mt-aa:focus-visible{outline:3px solid #c8a84b;outline-offset:2px}' +
+    '.mt-aa[aria-pressed=true]{background:#c8a84b;color:#00205c;border-color:#00205c}' +
+    '.mt-aa .mt-aa-c{display:none}' +
+    '@media (max-width:600px){.mt-aa{min-height:40px;min-width:40px;padding:6px 12px;font-size:13px}.mt-aa .mt-aa-l{display:none}.mt-aa .mt-aa-c{display:inline}}' +
     '@media (max-width:1600px){html.mt-lett .navbar-links,html.mt-lett .sn-links{display:none!important}html.mt-lett .mm-btn{display:inline-flex!important;margin-left:auto}html.mt-lett .mm-panel:not([hidden]){display:grid!important}}' +
     /* barra in alto uguale in tutte le pagine: stesso ordine, stessi colori, stesse misure */
     '.navbar-links,.sn-links{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important}' +
@@ -44,7 +52,7 @@
     'html.mt-mai .navbar-link,html.mt-mai .sn-link{text-transform:uppercase!important;font-family:var(--fnt)!important;font-size:12px!important}' +
     '@media print{.mt-aa{display:none!important}}';
   (document.head || doc).appendChild(css);
-  var applica = function () { var fac = !!pref.facile; doc.classList.toggle('mt-lett', fac); doc.classList.toggle('mt-tnr', !fac); doc.classList.toggle('mt-mai', fac && !soloFont); if (btn) { btn.textContent = fac ? 'Lettura facilitata: sì' : 'Lettura facilitata'; btn.setAttribute('aria-pressed', String(fac)); } }
+  var applica = function () { var fac = !!pref.facile; doc.classList.toggle('mt-lett', fac); doc.classList.toggle('mt-tnr', !fac); doc.classList.toggle('mt-mai', fac && !soloFont); if (btn) { btn.innerHTML = fac ? '<span class="mt-aa-l">✕ Togli lettura facilitata</span><span class="mt-aa-c" aria-hidden="true">Aa ✕</span>' : '<span class="mt-aa-l">Aa Lettura facilitata</span><span class="mt-aa-c" aria-hidden="true">Aa</span>'; btn.setAttribute('aria-pressed', String(fac)); btn.setAttribute('aria-label', fac ? 'Togli la lettura facilitata' : 'Attiva la lettura facilitata'); btn.title = fac ? 'Torna al testo normale' : 'Font OpenDyslexic e stampato maiuscolo, per chi legge con fatica'; } }
   var btn = null;
   function metti() {
     {
@@ -57,7 +65,7 @@
   }
   /* le parole lunghe che non entrano nel loro riquadro si rimpiccioliscono un po' invece di uscire o essere tagliate */
   var SEL = 'main h2, main h3, main h4, h3, h4, button, label, .card *, [class*=card] *, [class*=tile] *, [class*=btn], a[class]';
-  function adatta() { var els = document.querySelectorAll(SEL); for (var i = 0; i < els.length; i++) { var el = els[i]; if (el.closest('nav,.navbar,.mm-panel,.mt-aa,header .brand') || !el.offsetParent) continue; var cs = getComputedStyle(el); if (cs.textOverflow === 'ellipsis' || cs.display === 'inline') continue;
+  function adatta() { var els = document.querySelectorAll(SEL); for (var i = 0; i < els.length; i++) { var el = els[i]; if (el.closest('nav,.navbar,.mm-panel,.mt-aa,.mt-aa *,header .brand') || !el.offsetParent) continue; var cs = getComputedStyle(el); if (cs.textOverflow === 'ellipsis' || cs.display === 'inline') continue;
       if (el.__fs0 !== undefined) { el.style.fontSize = el.__fs0; el.style.letterSpacing = ''; } if (el.scrollWidth <= el.clientWidth + 1) continue; if (el.__fs0 === undefined) el.__fs0 = el.style.fontSize;
       var fs = parseFloat(cs.fontSize), w0 = el.scrollWidth; el.style.fontSize = (fs * .5) + 'px'; var colpa = el.scrollWidth < w0 - 2; el.style.fontSize = el.__fs0; if (!colpa) continue;
       var n = 0; while (el.scrollWidth > el.clientWidth + 1 && fs > 10 && n++ < 14) { fs *= .92; el.style.fontSize = fs + 'px'; } if (el.scrollWidth > el.clientWidth + 1) el.style.letterSpacing = '-.08em'; } }

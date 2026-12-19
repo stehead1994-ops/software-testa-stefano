@@ -15,6 +15,10 @@
     "font-size:17px;font-weight:600;line-height:1.3;text-decoration:none}" +
     ".mm-link:hover,.mm-link:focus-visible{background:rgba(255,255,255,.16);outline:none}" +
     ".mm-link.mm-active{box-shadow:inset 0 0 0 2px #c8a84b}" +
+    "@media (min-width:" + (BP + 1) + "px) and (max-width:1439px){.navbar-brand,.sn-brand{flex:0 0 190px!important;width:190px!important;max-width:190px!important}.navbar-inner,.sn-nav-in{gap:10px!important;padding-left:16px!important;padding-right:16px!important}.navbar-links,.sn-links{gap:4px!important}.navbar-link,.sn-link{padding:0 8px!important;font-size:13px!important}}" +
+    "html.mm-compatto .navbar-links,html.mm-compatto .sn-links{display:none!important}" +
+    "html.mm-compatto .mm-btn{display:inline-flex!important}" +
+    "html.mm-compatto .mm-panel:not([hidden]){display:grid!important}" +
     "@media (max-width:" + BP + "px){" +
     ".navbar-links,.sn-links{display:none!important}" +
     ".navbar-brand{flex:1 1 auto!important;min-width:0!important;max-width:none!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}" +
@@ -26,7 +30,7 @@
     ".ore-table,.avoid-table,.table-form{display:block;max-width:100%;overflow-x:auto}" +
     "}" +
     "@media (max-width:820px){.page-layout{grid-template-columns:minmax(0,1fr)!important}.page-layout>*{min-width:0}}" +
-    "@media (min-width:" + (BP + 1) + "px){.mm-panel{display:none!important}}" +
+    "@media (min-width:" + (BP + 1) + "px){html:not(.mm-compatto) .mm-panel{display:none!important}}" +
     "@media print{.mm-btn,.mm-panel{display:none!important}}";
 
   function init() {
@@ -59,6 +63,21 @@
       document.body.classList.toggle("mm-open", open);
       if (open) place();
     }
+    function misura() {
+      var h = document.documentElement; h.classList.remove("mm-compatto");
+      if (window.innerWidth <= BP) return;
+      var as = links.querySelectorAll("a"), ultimo = as[as.length - 1];
+      if (!ultimo) return;
+      var limite = Math.min(window.innerWidth, document.documentElement.clientWidth) - 8;
+      if (ultimo.getBoundingClientRect().right > limite || links.scrollWidth > links.clientWidth + 1) h.classList.add("mm-compatto");
+      if (!h.classList.contains("mm-compatto") && !panel.hidden) setOpen(false);
+    }
+    var tm = null; function presto() { clearTimeout(tm); tm = setTimeout(misura, 60); }
+    window.addEventListener("resize", presto); window.addEventListener("load", presto);
+    if (document.fonts) document.fonts.ready.then(presto);
+    var senza = function (c) { return String(c || "").replace(/\bmm-compatto\b/g, "").replace(/\s+/g, " ").trim(); };
+    new MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) if (senza(ms[i].oldValue) !== senza(document.documentElement.className)) { presto(); return; } }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"], attributeOldValue: true });
+    misura();
     label(false);
     btn.addEventListener("click", function (e) { e.stopPropagation(); setOpen(panel.hidden); });
     panel.addEventListener("click", function (e) { if (e.target.closest("a")) setOpen(false); });
