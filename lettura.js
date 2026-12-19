@@ -28,6 +28,10 @@
     'html.mt-mai body{text-transform:uppercase}' +
     'html.mt-mai body *{letter-spacing:-.045em!important}' +
     'html.mt-lett :is(h1,h2){white-space:normal!important;overflow-wrap:break-word}' +
+    /* con il carattere piu largo nessuna parola deve uscire dal suo riquadro */
+    'html.mt-lett body :is(p,li,a,span,b,strong,em,i,h1,h2,h3,h4,h5,h6,td,th,div,small,label,button,blockquote,figcaption,dt,dd,summary){overflow-wrap:anywhere}' +
+    'html.mt-lett body :is(img,svg,video,iframe,table,pre,canvas){max-width:100%}' +
+
     'html.mt-lett .navbar-links a,html.mt-lett .sn-links a{font-size:13px!important;padding-left:9px!important;padding-right:9px!important}' +
     'html.mt-mai :is(input,textarea,select,button){text-transform:uppercase}' +
     'html.mt-mai :is(code,pre,kbd,.no-maiusc,[lang]:not([lang=it]):not(html)){text-transform:none}' +
@@ -36,7 +40,10 @@
     '.mt-aa[aria-pressed=true]{background:#c8a84b;color:#00205c;border-color:#00205c}' +
     '.mt-aa .mt-aa-c{display:none}' +
     '@media (max-width:600px){.mt-aa{min-height:40px;min-width:40px;padding:6px 12px;font-size:13px}.mt-aa .mt-aa-l{display:none}.mt-aa .mt-aa-c{display:inline}}' +
-    '@media (max-width:1600px){html.mt-lett .navbar-links,html.mt-lett .sn-links{display:none!important}html.mt-lett .mm-btn{display:inline-flex!important;margin-left:auto}html.mt-lett .mm-panel:not([hidden]){display:grid!important}}' +
+    /* con la lettura facilitata la barra resta visibile finché le voci ci stanno; quando non ci stanno passa al pulsante Menu (menu-mobile.js) */
+    'html.mt-lett .navbar-brand,html.mt-lett .sn-brand{flex:0 0 150px!important;width:150px!important;max-width:150px!important;min-width:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+    'html.mt-lett .navbar-links,html.mt-lett .sn-links{gap:4px!important}' +
+    'html.mt-lett :is(.navbar-link,.sn-link)>span[aria-hidden=true]:first-child{display:none!important}' +
     /* barra in alto uguale in tutte le pagine: stesso ordine, stessi colori, stesse misure */
     '.navbar-links,.sn-links{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important}' +
     '.navbar-link,.sn-link{display:inline-flex!important;align-items:center!important;gap:5px!important;height:32px!important;padding:0 11px!important;margin:0!important;border-radius:8px!important;border:1.5px solid transparent!important;font-family:var(--tnr)!important;font-size:13.5px!important;font-weight:700!important;line-height:1!important;letter-spacing:0!important;text-transform:none!important;white-space:nowrap!important;text-decoration:none!important;color:#fff!important;box-shadow:none!important;opacity:1!important;transform:none!important;transition:filter .15s!important}' +
@@ -49,7 +56,7 @@
     '.navbar-brand,.sn-brand{flex:0 0 250px!important;width:250px!important;max-width:250px!important;display:block!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;font-family:var(--tnr)!important;font-size:15px!important;font-weight:700!important;line-height:1.2!important;color:#fff!important;text-decoration:none!important}' +
     '.navbar-brand span,.sn-brand span{color:#C8A84B!important}' +
     '.navbar-inner,.sn-nav-in{max-width:1440px!important;width:100%!important;margin:0 auto!important;padding-left:24px!important;padding-right:24px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:16px!important}' +
-    'html.mt-mai .navbar-link,html.mt-mai .sn-link{text-transform:uppercase!important;font-family:var(--fnt)!important;font-size:12px!important}' +
+    'html.mt-mai .navbar-link,html.mt-mai .sn-link{text-transform:none!important;font-family:var(--fnt)!important;font-size:12px!important;letter-spacing:-.03em!important;padding:0 7px!important}' +
     '@media print{.mt-aa{display:none!important}}';
   (document.head || doc).appendChild(css);
   var applica = function () { var fac = !!pref.facile; doc.classList.toggle('mt-lett', fac); doc.classList.toggle('mt-tnr', !fac); doc.classList.toggle('mt-mai', fac && !soloFont); if (btn) { btn.innerHTML = fac ? '<span class="mt-aa-l">✕ Togli lettura facilitata</span><span class="mt-aa-c" aria-hidden="true">Aa ✕</span>' : '<span class="mt-aa-l">Aa Lettura facilitata</span><span class="mt-aa-c" aria-hidden="true">Aa</span>'; btn.setAttribute('aria-pressed', String(fac)); btn.setAttribute('aria-label', fac ? 'Togli la lettura facilitata' : 'Attiva la lettura facilitata'); btn.title = fac ? 'Torna al testo normale' : 'Font OpenDyslexic e stampato maiuscolo, per chi legge con fatica'; } }
