@@ -15,7 +15,8 @@
     "font-size:17px;font-weight:600;line-height:1.3;text-decoration:none}" +
     ".mm-link:hover,.mm-link:focus-visible{background:rgba(255,255,255,.16);outline:none}" +
     ".mm-link.mm-active{box-shadow:inset 0 0 0 2px #c8a84b}" +
-    "@media (min-width:" + (BP + 1) + "px) and (max-width:1439px){.navbar-brand,.sn-brand{flex:0 0 190px!important;width:190px!important;max-width:190px!important}.navbar-inner,.sn-nav-in{gap:10px!important;padding-left:16px!important;padding-right:16px!important}.navbar-links,.sn-links{gap:4px!important}.navbar-link,.sn-link{padding:0 8px!important;font-size:13px!important}}" +
+    "@media (min-width:" + (BP + 1) + "px) and (max-width:1439px){.navbar-brand,.sn-brand{flex:0 0 auto!important;width:auto!important;max-width:none!important}.navbar-inner,.sn-nav-in{gap:10px!important;padding-left:16px!important;padding-right:16px!important}.navbar-links,.sn-links{gap:4px!important}.navbar-link,.sn-link{padding:0 8px!important;font-size:13px!important}}" +
+    "html body .navbar-brand.mm-corto,html body .sn-brand.mm-corto{flex:0 0 auto!important;width:auto!important;max-width:none!important;overflow:visible!important;text-overflow:clip!important}" +
     "html.mm-compatto .navbar-links,html.mm-compatto .sn-links{display:none!important}" +
     "html.mm-compatto .mm-btn{display:inline-flex!important;margin-left:auto}" +
     "html.mm-compatto .mm-panel:not([hidden]){display:grid!important}" +
@@ -63,13 +64,25 @@
       document.body.classList.toggle("mm-open", open);
       if (open) place();
     }
+    var marchio = document.querySelector(".navbar-brand, .sn-brand");
+    if (marchio) {
+      marchio.__pieno = marchio.innerHTML;
+      var em = (marchio.textContent.match(/^\s*(\uD83D\uDC27)/) || [])[1];
+      marchio.__corto = (em ? em + " " : "") + "Maestro <span>Stefano Testa</span>";
+      if (!marchio.getAttribute("aria-label")) marchio.setAttribute("aria-label", "L'Archivio del Maestro Stefano Testa, pagina iniziale");
+      marchio.classList.add("notranslate");
+    }
+    function pieno() { if (marchio && marchio.classList.contains("mm-corto")) { marchio.innerHTML = marchio.__pieno; marchio.classList.remove("mm-corto"); } }
+    function corto() { if (marchio && !marchio.classList.contains("mm-corto")) { marchio.innerHTML = marchio.__corto; marchio.classList.add("mm-corto"); } }
+    function tagliato() { return marchio && marchio.scrollWidth > marchio.clientWidth + 1; }
     function misura() {
-      var h = document.documentElement; h.classList.remove("mm-compatto");
-      if (window.innerWidth <= BP) return;
+      var h = document.documentElement; h.classList.remove("mm-compatto"); pieno();
+      if (window.innerWidth <= BP) { if (tagliato()) corto(); return; }
       var as = links.querySelectorAll("a"), ultimo = as[as.length - 1];
       if (!ultimo) return;
       var limite = Math.min(window.innerWidth, document.documentElement.clientWidth) - 8;
-      if (ultimo.getBoundingClientRect().right > limite || links.scrollWidth > links.clientWidth + 1) h.classList.add("mm-compatto");
+      function stretto() { return ultimo.getBoundingClientRect().right > limite || links.scrollWidth > links.clientWidth + 1 || tagliato(); }
+      if (stretto()) { corto(); if (stretto()) { h.classList.add("mm-compatto"); pieno(); if (tagliato()) corto(); } }
       if (!h.classList.contains("mm-compatto") && !panel.hidden) setOpen(false);
     }
     var tm = null; function presto() { clearTimeout(tm); tm = setTimeout(misura, 60); }

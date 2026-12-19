@@ -4,15 +4,19 @@
 <meta name="google-site-verification" content="zLx6404JqlL7W_5S6XAlcRW7z7f4uR8uk6-11wkU7_k" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>L'Archivio del Maestro Stefano Testa</title>
+<title>Maestro Stefano Testa, insegnante di sostegno · L'Archivio</title>
 <meta name="description" content="Il sito del Maestro Stefano Testa, docente di sostegno e formatore: giochi per la classe, schede in CAA, corsi per docenti, strumenti gratuiti per la scuola, articoli su inclusione e intelligenza artificiale, podcast.">
 <meta name="author" content="Stefano Testa">
-<meta property="og:title" content="L'Archivio del Maestro Stefano Testa">
+<meta property="og:title" content="Maestro Stefano Testa, insegnante di sostegno">
 <meta property="og:description" content="Giochi per la classe, schede in CAA, corsi per docenti e strumenti gratuiti per una scuola inclusiva.">
 <meta property="og:url" content="https://maestrotesta.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
-<meta property="og:image" content="https://maestrotesta.com/img/adelia.png">
+<meta property="og:image" content="https://maestrotesta.com/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stefano Testa, maestro di sostegno: L'Archivio del Maestro">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://maestrotesta.com/" />
 <link rel="icon" href="img/adelia.png">
 <script type="application/ld+json">
@@ -39,6 +43,7 @@
       "@id": "https://maestrotesta.com/#stefano-testa",
       "name": "Stefano Testa",
       "alternateName": "Maestro Stefano Testa",
+      "image": "https://maestrotesta.com/img/stefano.jpg",
       "email": "mailto:stefano@maestrotesta.com",
       "url": "https://maestrotesta.com/",
       "jobTitle": "Docente di sostegno e Funzione Strumentale Inclusione",
@@ -132,7 +137,7 @@ img{max-width:100%;display:block}
 .sez .ico{font-size:26px;line-height:1}
 .sez h3{margin:2px 0 0;font-size:21px;color:var(--blu)}
 .sez p{margin:0;color:#3d4559;font-size:16px;flex:1}
-.sez .quanti{margin-top:8px;font-size:14px;font-weight:700;color:var(--c)}
+.sez .quanti{margin-top:8px;font-size:14px;font-weight:700;color:var(--c);color:color-mix(in srgb,var(--c) 62%,#000)}
 .sez.grande{grid-column:span 2;background:linear-gradient(135deg,#fff 0%,#fff 60%,#fff7ec 100%)}
 .sez.grande h3{font-size:24px}
 .sez.largo{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:18px}
@@ -145,7 +150,7 @@ img{max-width:100%;display:block}
 .uscita{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;padding:16px 22px;border-top:1px solid var(--bordo)}
 .uscita:first-child{border-top:0}
 .uscita .quando{color:var(--grigio);font-size:15px;padding-top:2px}
-.uscita .dove{display:inline-block;font-size:13px;font-weight:700;color:var(--c,var(--blu2));margin-bottom:2px}
+.uscita .dove{display:inline-block;font-size:13px;font-weight:700;color:var(--c,var(--blu2));color:color-mix(in srgb,var(--c,var(--blu2)) 62%,#000);margin-bottom:2px}
 .uscita a{font-size:18px;font-weight:700;color:var(--blu);text-decoration:none}
 .uscita a:hover{text-decoration:underline}
 .uscita p{margin:2px 0 0;color:#3d4559;font-size:16px}
@@ -196,7 +201,25 @@ footer strong{color:#fff}
   .blocco{padding-top:42px}
   .sez.largo{grid-column:auto}
 }
-@media print{.navbar,.intro::after,.azioni{display:none}body{padding-top:0;background:#fff}.intro{background:#fff;color:#000}.sez,.uscite,.chisono{break-inside:avoid}}
+.rapidi{display:none}
+@media (max-width:600px){
+  .intro{padding:22px 0 46px}
+  .intro-grid{gap:14px}
+  .ritratto{justify-self:start}
+  .ritratto .cerchio{width:96px;box-shadow:0 0 0 5px rgba(200,168,75,.35),0 12px 24px rgba(0,0,0,.3)}
+  .intro .saluto,.intro .chi,.azioni{display:none}
+  .intro h1{font-size:30px;margin:0 0 10px}
+  .intro .cosa{margin:0 0 16px;font-size:16px}
+  .rapidi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .rapidi a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:64px;padding:8px 4px;border-radius:14px;background:#fff;color:var(--blu);font-weight:700;font-size:15px;text-decoration:none;text-align:center;border-top:4px solid var(--c)}
+  .rapidi a span{font-size:22px;line-height:1}
+  .rapidi .rp-chi{grid-column:1/-1;min-height:44px;flex-direction:row;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+  .rapidi a:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+  .sez.largo{align-items:stretch}
+  html.mt-lett .rapidi{grid-template-columns:1fr}
+  html.mt-lett .rapidi a{flex-direction:row;min-height:52px;justify-content:flex-start;padding:8px 14px}
+}
+@media print{.navbar,.intro::after,.azioni,.rapidi{display:none}body{padding-top:0;background:#fff}.intro{background:#fff;color:#000}.sez,.uscite,.chisono{break-inside:avoid}}
 </style>
 <script src="lettura.js"></script>
 </head>
@@ -229,6 +252,12 @@ footer strong{color:#fff}
         <a class="bt bt-oro" href="#sezioni">Scopri le sezioni</a>
         <a class="bt bt-vuoto" href="#chi-sono">Chi sono e contatti</a>
       </div>
+      <nav class="rapidi" aria-label="Vai subito a">
+        <a href="mente-in-gioco/index.html" style="--c:var(--mig)"><span aria-hidden="true">🎲</span> Giochi</a>
+        <a href="materiali/index.html" style="--c:var(--mat)"><span aria-hidden="true">🧩</span> Schede CAA</a>
+        <a href="formazione/index.html" style="--c:var(--for)"><span aria-hidden="true">🎓</span> Corsi</a>
+        <a href="#chi-sono" class="rp-chi">Chi sono</a>
+      </nav>
     </div>
     <div class="ritratto">
       <div class="cerchio">

@@ -36,12 +36,13 @@
     'html.mt-mai :is(input,textarea,select,button){text-transform:uppercase}' +
     'html.mt-mai :is(code,pre,kbd,.no-maiusc,[lang]:not([lang=it]):not(html)){text-transform:none}' +
     '.mt-aa{font-family:var(--tnr)!important;position:fixed;left:max(14px,env(safe-area-inset-left,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:2050;min-height:46px;padding:8px 16px;border-radius:999px;border:2px solid #c8a84b;background:#00205c;color:#fff;font:700 14px/1 var(--fnt);letter-spacing:.02em;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)}' +
+    '@media (max-width:900px){body::after{content:"";display:block;height:76px}/*mt-spazio*/}' +
     '.mt-aa:focus-visible{outline:3px solid #c8a84b;outline-offset:2px}' +
     '.mt-aa[aria-pressed=true]{background:#c8a84b;color:#00205c;border-color:#00205c}' +
     '.mt-aa .mt-aa-c{display:none}' +
     '@media (max-width:600px){.mt-aa{min-height:40px;min-width:40px;padding:6px 12px;font-size:13px}.mt-aa .mt-aa-l{display:none}.mt-aa .mt-aa-c{display:inline}}' +
     /* con la lettura facilitata la barra resta visibile finché le voci ci stanno; quando non ci stanno passa al pulsante Menu (menu-mobile.js) */
-    'html.mt-lett .navbar-brand,html.mt-lett .sn-brand{flex:0 0 150px!important;width:150px!important;max-width:150px!important;min-width:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+    'html.mt-lett .navbar-brand,html.mt-lett .sn-brand{flex:0 1 auto!important;width:auto!important;max-width:none!important;min-width:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}html.mt-lett .navbar-brand,html.mt-lett .sn-brand{text-transform:none!important;letter-spacing:0!important}@media (max-width:1100px){html.mt-lett .navbar-brand,html.mt-lett .sn-brand{font-size:14px!important}}@media (max-width:600px){html.mt-lett .navbar-brand,html.mt-lett .sn-brand{font-size:12.5px!important}}' +
     'html.mt-lett .navbar-links,html.mt-lett .sn-links{gap:4px!important}' +
     'html.mt-lett :is(.navbar-link,.sn-link)>span[aria-hidden=true]:first-child{display:none!important}' +
     /* barra in alto uguale in tutte le pagine: stesso ordine, stessi colori, stesse misure */
