@@ -113,7 +113,10 @@ img{max-width:100%;display:block}
 .bt:focus-visible,.sez:focus-visible,.uscita a:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
 .ritratto{justify-self:center;text-align:center}
 .ritratto .cerchio{width:min(250px,60vw);aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(200,168,75,.35),0 24px 50px rgba(0,0,0,.35)}
-.ritratto img{width:52%;height:auto}
+.ritratto .cerchio{position:relative;overflow:visible}
+.foto-io{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 30%;display:block}
+.timbro{position:absolute;right:-4px;bottom:6px;width:31%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.3);border:3px solid var(--oro)}
+.timbro img{width:58%;height:auto}
 .ritratto p{margin:16px auto 0;max-width:30ch;font-size:15px;color:#c9d3ea;font-style:italic}
 
 /* titoli di sezione */
@@ -153,6 +156,19 @@ img{max-width:100%;display:block}
 .etichette{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 0;padding:0;list-style:none}
 .etichette li{font-size:14px;padding:5px 12px;border-radius:999px;background:#eef1f8;color:var(--blu2)}
 .contatti{border-left:4px solid var(--oro);padding:4px 0 4px 20px}
+.percorso{list-style:none;margin:22px 0 6px;padding:0;border-left:2px solid var(--bordo)}
+.percorso li{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;padding:0 0 16px 20px}
+.percorso li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--oro)}
+.percorso .anno{font-weight:700;color:var(--blu2);font-size:15px;padding-top:1px}
+.percorso p{margin:0}
+.percorso small{display:block;color:var(--grigio);font-size:14px;margin-top:2px}
+.chisono h3.tit{margin:26px 0 4px;color:var(--blu);font-size:20px}
+.foto-lavoro{margin:0 0 24px}
+.foto-lavoro img,.mobilita img{width:100%;height:auto;border-radius:12px;display:block}
+.foto-lavoro figcaption,.mobilita figcaption{margin-top:8px;font-size:14px;color:var(--grigio);font-style:italic}
+.mobilita{display:grid;grid-template-columns:1.78fr 1fr;gap:16px;align-items:start;margin:8px 0 4px}
+.mobilita figure{margin:0}
+@media (max-width:600px){.percorso li{grid-template-columns:1fr;gap:2px}.mobilita{grid-template-columns:1fr}}
 .contatti h3{margin:0 0 10px;color:var(--blu);font-size:20px}
 .contatti p{margin:0 0 12px;color:#3d4559;font-size:16px}
 .contatti .mail{font-weight:700;font-size:18px}
@@ -215,8 +231,11 @@ footer strong{color:#fff}
       </div>
     </div>
     <div class="ritratto">
-      <div class="cerchio"><img src="img/adelia.png" alt="Adelia, il pinguino logo dell'Archivio" width="193" height="267"></div>
-      <p>Adelia, il pinguino nato con la mia tesi su un software di CAA per l'autismo.</p>
+      <div class="cerchio">
+        <img class="foto-io" src="img/stefano.jpg" alt="Stefano Testa" width="500" height="500">
+        <span class="timbro"><img src="img/adelia.png" alt="" width="193" height="267"></span>
+      </div>
+      <p>Adelia, il pinguino nato con la mia tesi sulla CAA, mi accompagna come logo.</p>
     </div>
   </div>
 </header>
@@ -302,13 +321,30 @@ footer strong{color:#fff}
     <p class="sotto">Insegnante, formatore, ricercatore.</p>
     <div class="chisono">
       <div>
-        <p>Sono docente di sostegno e Funzione Strumentale Inclusione presso l'IC di Castelcovati (BS). Mi sono specializzato per il sostegno didattico all'Università Cattolica del Sacro Cuore e mi sono laureato con lode in Scienze della Formazione Primaria, con una tesi sul software <em>Adelia</em> per la Comunicazione Aumentativa e Alternativa nell'ambito dell'autismo. Da lì nasce il pinguino che mi accompagna come logo.</p>
-        <p>Sono docente a contratto all'Università Cattolica, nelle sedi di Milano e Piacenza, per il Laboratorio TIC del CAS, e formatore PNRR su robotica educativa e uso dell'intelligenza artificiale nella didattica. Ho fatto esperienze di mobilità Erasmus+ in Islanda, Grecia e Repubblica Ceca.</p>
+        <p>Sono maestro di sostegno di ruolo all'IC di Castelcovati, in provincia di Brescia, dove sono Funzione Strumentale per l'inclusione, i DSA e i BES e curo la piattaforma Google Workspace della primaria. Insegno anche all'Università Cattolica del Sacro Cuore, dove conduco il Laboratorio TIC nei corsi di specializzazione per il sostegno.</p>
         <p>Gli strumenti di questo sito nascono da un'esigenza concreta: semplificare il lavoro amministrativo e didattico, e mettere la tecnologia al servizio delle persone.</p>
+        <h3 class="tit">Il mio percorso</h3>
+        <ol class="percorso">
+          <li><span class="anno">2026</span><p>Erasmus+ KA121 a Praga<small>Corso "There is an AI for that: AI for education"</small></p></li>
+          <li><span class="anno">dal 2022</span><p>Docente a contratto all'Università Cattolica<small>Laboratorio TIC nei corsi di specializzazione per il sostegno, dal VI all'XI ciclo, nelle sedi di Milano, Piacenza e Brescia</small></p></li>
+          <li><span class="anno">dal 2021</span><p>Maestro di sostegno di ruolo all'IC di Castelcovati<small>Funzione Strumentale Inclusione, DSA e BES; commissioni Inclusione, Digitale, Valutazione ed Erasmus+</small></p></li>
+          <li><span class="anno">2020-2025</span><p>Formatore per i docenti<small>Corsi PNRR su robotica educativa e intelligenza artificiale, formazione per i docenti in anno di prova dell'ambito 9, Google Workspace e PNSD in diversi istituti bresciani</small></p></li>
+          <li><span class="anno">2022 e 2024</span><p>Erasmus+ a Reykjavik e ad Atene<small>Project Based Learning; strumenti digitali per collaborazione, comunicazione, creatività e pensiero critico</small></p></li>
+          <li><span class="anno">2020</span><p>Specializzazione per il sostegno didattico<small>Università Cattolica del Sacro Cuore, con 30/30</small></p></li>
+          <li><span class="anno">2018</span><p>Laurea magistrale in Scienze della Formazione Primaria<small>Università Cattolica, 110 e lode, con una tesi sul software Adelia per la Comunicazione Aumentativa e Alternativa nell'autismo</small></p></li>
+        </ol>
+        <div class="mobilita">
+          <figure><img src="img/stefano-reykjavik.jpg" alt="Stefano Testa con l'attestato del corso Erasmus+ sul Project Based Learning" width="670" height="502" loading="lazy"><figcaption>Reykjavik 2022, corso sul Project Based Learning</figcaption></figure>
+          <figure><img src="img/stefano-atene.jpg" alt="Stefano Testa con l'attestato del corso Erasmus+ di Atene" width="600" height="800" loading="lazy"><figcaption>Atene 2024, strumenti digitali per le 4C</figcaption></figure>
+        </div>
+        <h3 class="tit">Ricerca e divulgazione</h3>
+        <p>Porto avanti una ricerca indipendente sulla digitalizzazione dei documenti per l'inclusione, come PDP e PEI. L'Archivio e il podcast <em>Il sostegno raccontato senza filtri</em> sono depositati su Zenodo con un DOI, quindi si possono citare: <a href="https://doi.org/10.5281/zenodo.20668858">Archivio</a> e <a href="https://doi.org/10.5281/zenodo.21307126">podcast</a>. Con la Biblioteca Gianni Rodari di Castelcovati ho condotto laboratori di CAA e di digital storytelling alla Rassegna della Microeditoria di Chiari.</p>
         <ul class="etichette" aria-label="Temi di lavoro">
           <li>Inclusione e BES</li><li>Sostegno didattico</li><li>CAA e autismo</li><li>Formatore PNRR</li><li>Università Cattolica</li><li>Erasmus+ KA1 e KA121</li><li>Robotica educativa</li><li>IA a scuola</li>
         </ul>
       </div>
+      <div>
+      <figure class="foto-lavoro"><img src="img/stefano-islanda.jpg" alt="Stefano Testa in Islanda" width="600" height="800" loading="lazy"><figcaption>In Islanda, durante la mobilità Erasmus+ del 2022</figcaption></figure>
       <aside class="contatti" aria-label="Contatti">
         <h3>Contatti</h3>
         <p>Per collaborazioni, formazione e informazioni sui materiali:</p>
@@ -321,6 +357,7 @@ footer strong{color:#fff}
           <li><a href="https://orcid.org/0009-0001-6854-6718" rel="me">ORCID</a></li>
         </ul>
       </aside>
+      </div>
     </div>
   </section>
 </main>
