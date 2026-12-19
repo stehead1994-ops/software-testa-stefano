@@ -286,7 +286,7 @@ footer strong{color:#fff}
   <section class="blocco wrap" id="ultime" aria-labelledby="t-ultime">
     <h2 id="t-ultime">Ultime uscite</h2>
     <p class="sotto">Le novità più recenti, dalla più nuova.</p>
-    <ol class="uscite">
+    <ol class="uscite" id="ultime-lista">
       <li class="uscita" style="--c:var(--mig)"><span class="quando">Dicembre 2026</span><div><span class="dove">Mente in gioco</span><br><a href="mente-in-gioco/index.html">98 giochi nuovi</a><p>L'Europa, i laboratori di musica e d'arte, la tecnologia, la grammatica inglese, il metodo di studio e la cittadinanza.</p></div></li>
       <li class="uscita" style="--c:var(--inc)"><span class="quando">Dicembre 2026</span><div><span class="dove">Blog Inclusione</span><br><a href="inclusione/news/parita-salariale-docenti-al-rialzo.html">Stessa dignità, stipendi diversi: perché la parità salariale tra docenti va fatta al rialzo</a></div></li>
       <li class="uscita" style="--c:var(--mat)"><span class="quando">Dicembre 2026</span><div><span class="dove">Materiali</span><br><a href="materiali/index.html">Il DNA (seconda parte) e Umanesimo e Rinascimento</a><p>Due nuove letture facilitate da scaricare.</p></div></li>
@@ -331,6 +331,24 @@ footer strong{color:#fff}
   <a class="footer-mail" href="mailto:stefano@maestrotesta.com">stefano@maestrotesta.com</a> &middot; <a href="strumenti.html">Strumenti per la scuola</a> &middot; <a href="privacy.html">Privacy e statistiche</a>
 </footer>
 <script>document.getElementById("anno").textContent = new Date().getFullYear();</script>
+<script>
+/* Ultime uscite: si aggiornano da sole leggendo ultime.json (lo scrive _script/ultime.py a ogni commit) */
+(function () {
+  var lista = document.getElementById('ultime-lista'); if (!lista || !window.fetch) return;
+  var colori = { 'Mente in gioco': 'var(--mig)', 'Materiali': 'var(--mat)', 'Formazione': 'var(--for)', 'Blog Inclusione': 'var(--inc)',
+                 'Blog AI': 'var(--ai)', 'Letture scientifiche': 'var(--bib)', 'Nuova sezione': 'var(--oro)' };
+  var mesi = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+  function testo(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+  fetch('ultime.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!d || !d.uscite || !d.uscite.length) return;
+    lista.innerHTML = d.uscite.slice(0, 7).map(function (u) {
+      var p = (u.data || '').split('-'), quando = p.length === 3 ? (+p[2]) + ' ' + mesi[+p[1] - 1] + ' ' + p[0] : '';
+      return '<li class="uscita" style="--c:' + (colori[u.sezione] || 'var(--blu2)') + '"><span class="quando">' + quando + '</span><div><span class="dove">' +
+        testo(u.sezione) + '</span><br><a href="' + encodeURI(u.url) + '">' + testo(u.titolo) + '</a>' + (u.nota ? '<p>' + testo(u.nota) + '</p>' : '') + '</div></li>';
+    }).join('');
+  }).catch(function () {});
+})();
+</script>
 <script src="lingua.js" defer></script>
 <script src="statistiche.js" defer></script>
 <script src="menu-mobile.js" defer></script>
