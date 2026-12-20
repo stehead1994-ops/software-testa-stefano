@@ -423,7 +423,7 @@ function impostazioni() {
   gen++;
   const anteprima = $('div', { class: 'anteprime' });
   /* le anteprime sono in millimetri veri: sullo schermo si rimpiccioliscono per starci */
-  const adatta = () => { const w = Math.min(app.clientWidth || innerWidth, innerWidth - 24), z = Math.min(1, w / 1070); anteprima.style.zoom = z; };
+  const adatta = () => { const w = Math.min(app.clientWidth || innerWidth, innerWidth - 24), z = Math.min(1, w / 1110); anteprima.style.zoom = z; };
   const ridisegna = () => { anteprima.replaceChildren(...['colora', 'colora2', 'memory', 'unisci', 'tastiera'].filter(k => cfg[k]).map(foglio)); adatta(); };
   addEventListener('resize', adatta);
   const sp = (k, t) => { const c = $('input', { type: 'checkbox', id: 'o-' + k }); c.checked = cfg[k]; c.onchange = () => { cfg[k] = c.checked; store.set('pc-cfg-schede', cfg); ridisegna(); }; return $('label', { class: 'check', for: 'o-' + k }, c, t); };

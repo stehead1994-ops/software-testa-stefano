@@ -327,7 +327,7 @@ function renderEpisodes(filter = "tutti"){
   const emptyState = document.getElementById('empty-state');
   const countEl = document.getElementById('episode-count');
   const filtered = episodes.filter(ep => !ep.hidden && (filter === "tutti" || ep.type === filter));
-  countEl.textContent = `${filtered.length} episodio${filtered.length === 1 ? '' : 'i'}`;
+  countEl.textContent = `${filtered.length} episod${filtered.length === 1 ? 'io' : 'i'}`;
   if(filtered.length === 0){ grid.style.display='none'; emptyState.style.display='block'; return; }
   emptyState.style.display='none'; grid.style.display='grid';
   grid.innerHTML = filtered.map(ep => `
