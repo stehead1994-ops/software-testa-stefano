@@ -1,0 +1,33 @@
+name: Controllo script
+on: [push, workflow_dispatch]
+jobs:
+  sintassi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Controllo della sintassi degli script nelle pagine
+        run: |
+          python3 - <<'PYEOF'
+          import re, subprocess, sys, pathlib, tempfile
+          errori = 0
+          for f in sorted(pathlib.Path('.').rglob('*.html')):
+              if '.git' in f.parts or 'node_modules' in f.parts:
+                  continue
+              s = f.read_text(encoding='utf-8', errors='replace')
+              for i, m in enumerate(re.finditer(r'<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>', s, re.S | re.I)):
+                  att = m.group(1).lower()
+                  if 'json' in att or 'template' in att or 'module' in att or not m.group(2).strip():
+                      continue
+                  with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False, encoding='utf-8') as t:
+                      t.write(m.group(2))
+                  r = subprocess.run(['node', '--check', t.name], capture_output=True, text=True)
+                  if r.returncode:
+                      errori += 1
+                      print('ERRORE in', f, '(script', i + 1, ')')
+                      print(r.stderr.split('SyntaxError')[-1][:300])
+          print('Errori trovati:', errori)
+          sys.exit(1 if errori else 0)
+          PYEOF
