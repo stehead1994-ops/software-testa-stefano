@@ -94,7 +94,7 @@ var SEZIONI_INCLUSE = ['guide', 'disabilita', 'valutazione', 'gestione'];
 var ESCLUDI_TITOLI = ['Tombola Magica', 'Il Libro delle Favole Magiche'];
 
 function caricaStrumenti() {
-  fetch('index.html')
+  fetch('strumenti.html')
     .then(function(res) { return res.text(); })
     .then(function(text) {
       var parser = new DOMParser();
