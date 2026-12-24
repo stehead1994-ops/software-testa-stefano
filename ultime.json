@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-12-19",
+ "aggiornato": "2026-12-24",
  "uscite": [
+  {
+   "data": "2026-12-24",
+   "sezione": "Blog AI",
+   "url": "blog/google-ftc-ia-ricerche-scuole-dm215.html",
+   "titolo": "Un miliardo di dollari per poter spegnere l'IA: cosa cambia per le scuole, anche in Italia"
+  },
   {
    "data": "2026-12-18",
    "sezione": "Mente in gioco",
@@ -69,12 +75,6 @@
    "sezione": "Formazione",
    "url": "formazione/digital-storytelling-ai/index.html",
    "titolo": "Nuovo corso: Digital storytelling e AI"
-  },
-  {
-   "data": "2026-10-19",
-   "sezione": "Formazione",
-   "url": "formazione/caa/index.html",
-   "titolo": "Nuovo corso: CAA nella pratica"
   }
  ]
 }

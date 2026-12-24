@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<link rel="canonical" href="https://maestrotesta.com/blog/google-ftc-ia-ricerche-scuole-dm215.html">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un miliardo di dollari per poter spegnere l'IA: cosa cambia per le scuole, anche in Italia — L'Archivio del Maestro Stefano Testa</title>
+<meta name="description" content="Google paga un miliardo alla FTC e permette alle scuole di tutto il mondo di spegnere l'IA nelle ricerche. Cosa significa con il DM 215, perché alcune scuole lo avevano già fatto, e perché l'interruttore non basta senza il pensiero critico." />
+<meta property="og:title" content="La Norvegia torna alla carta, l'Italia punta sul digitale. E chi ne ha bisogno?" />
+<meta property="og:description" content="L'accordo Google-FTC, il DM 215 e l'IA come strumento compensativo." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://maestrotesta.com/blog/norvegia-carta-italia-digitale-inclusione.html" />
+<meta name="author" content="Stefano Testa" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --blu:#003087;--blu2:#00205c;--verde:#1D9E75;--verde2:#085041;
+    --oro:#c8a84b;--bianco:#ffffff;--grigio:#f4f6f9;--testo:#1a1a2e;--sub:#5a6a85;
+    --ai:#0044c8;--ai2:#00205c;
+  }
+  html { scroll-behavior:smooth; }
+  body { font-family:'DM Sans',sans-serif; background:var(--grigio); color:var(--testo); min-height:100vh; padding-top:52px; }
+
+  .navbar { position:fixed; top:0; left:0; right:0; z-index:1000; background:rgba(0,32,92,.97); backdrop-filter:blur(12px); border-bottom:1px solid rgba(255,255,255,.08); height:52px; display:flex; align-items:center; }
+  .navbar-inner { max-width:1200px; margin:0 auto; padding:0 1.5rem; width:100%; display:flex; align-items:center; justify-content:space-between; }
+  .navbar-brand { font-family:'Playfair Display',serif; font-size:15px; font-weight:700; color:#fff; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; min-width:0; }
+  .navbar-brand span { color:var(--oro); }
+  .navbar-links { display:flex; align-items:center; gap:.25rem; flex-shrink:0; }
+  .navbar-link { font-size:13px; font-weight:500; color:rgba(255,255,255,.75); text-decoration:none; padding:6px 14px; border-radius:8px; transition:background .15s,color .15s; white-space:nowrap; border:1px solid rgba(255,255,255,.15); }
+  .navbar-link:hover { background:rgba(255,255,255,.1); color:#fff; }
+  .navbar-link-ai  { background:rgba(0,68,200,.85);  color:#fff !important; font-weight:600 !important; }
+  .navbar-link-inc { background:rgba(29,158,117,.85); color:#fff !important; font-weight:600 !important; }
+  .navbar-link-bib { background:rgba(124,58,237,.85); color:#fff !important; font-weight:600 !important; }
+  .navbar-link-pod { background:rgba(200,168,75,.85); color:#00205c !important; font-weight:600 !important; }
+  @media(max-width:700px) { .navbar-brand { font-size:12px; } .navbar-link { font-size:11px; padding:5px 8px; } }
+
+  header { background:linear-gradient(135deg,var(--ai2) 0%,var(--ai) 60%,#1a6bff 100%); color:#fff; position:relative; overflow:hidden; }
+  header::before { content:""; position:absolute; inset:0; background:radial-gradient(ellipse 80% 60% at 110% 120%,rgba(29,158,117,.2) 0%,transparent 60%),radial-gradient(ellipse 50% 50% at -10% -10%,rgba(200,168,75,.15) 0%,transparent 60%); pointer-events:none; }
+  header::after { content:""; position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px); background-size:48px 48px; pointer-events:none; }
+  .hero-inner { position:relative; z-index:1; max-width:800px; margin:0 auto; padding:3.5rem 2rem 3rem; text-align:center; }
+  .breadcrumb { font-size:13px; margin-bottom:1.4rem; text-align:left; }
+  .breadcrumb a { color:rgba(255,255,255,.75); text-decoration:none; }
+  .breadcrumb a:hover { color:#fff; }
+  .breadcrumb span { color:rgba(255,255,255,.4); margin:0 6px; }
+  .breadcrumb strong { color:rgba(255,255,255,.9); }
+  .article-meta { display:flex; align-items:center; justify-content:center; gap:10px; font-size:11px; font-weight:600; letter-spacing:1.8px; text-transform:uppercase; color:rgba(255,255,255,.9); margin-bottom:1.2rem; flex-wrap:wrap; }
+  .article-meta .dot { width:5px; height:5px; border-radius:50%; background:rgba(255,255,255,.4); }
+  .article-meta .date { color:rgba(255,255,255,.65); letter-spacing:normal; text-transform:none; font-weight:500; }
+  .hero-title { font-family:'Playfair Display',serif; font-size:clamp(1.8rem,4.2vw,2.8rem); font-weight:700; line-height:1.2; margin-bottom:1rem; letter-spacing:-.5px; }
+  .hero-sub { font-size:16px; font-weight:300; color:rgba(255,255,255,.8); line-height:1.7; margin:0 auto; max-width:650px; }
+  .wave { display:block; width:100%; height:60px; background:var(--grigio); clip-path:ellipse(55% 100% at 50% 100%); margin-top:-2px; }
+
+  main { max-width:760px; margin:0 auto; padding:2rem 1.5rem 5rem; }
+  .article-body { background:var(--bianco); border-radius:16px; border:1px solid #e2e8f0; padding:2.5rem; }
+  .article-body h2 { font-family:'Playfair Display',serif; font-size:21px; color:var(--ai2); margin:2rem 0 .8rem; line-height:1.3; }
+  .article-body h2:first-child { margin-top:0; }
+  .article-body p { font-size:15px; line-height:1.85; color:var(--testo); margin-bottom:1rem; }
+  .article-body ul { margin:0 0 1rem 1.4rem; font-size:15px; line-height:1.8; color:var(--testo); }
+  .article-body li { margin-bottom:.6rem; }
+  .article-body strong { color:var(--ai2); }
+  .article-body a { color:var(--ai); }
+
+  .callout { border-radius:10px; padding:1.1rem 1.3rem; font-size:14px; line-height:1.7; margin:1.5rem 0; }
+  .callout-blu { background:#e8f0ff; border-left:3px solid var(--ai); color:var(--ai2); }
+  .callout-verde { background:#e1f5ee; border-left:3px solid #1D9E75; color:#085041; }
+  .callout-oro { background:#fdf6e3; border-left:3px solid var(--oro); color:#7a5c00; }
+  .callout-rosso { background:#fef2f2; border-left:3px solid #dc2626; color:#7f1d1d; }
+
+  .parere { background:linear-gradient(135deg,#e8f0ff,#f0f4ff); border:1px solid #bfcfff; border-radius:12px; padding:1.4rem 1.5rem; margin:1.8rem 0; }
+  .parere-label { font-size:10px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--ai); margin-bottom:.6rem; display:flex; align-items:center; gap:6px; }
+  .parere p { font-size:14.5px; line-height:1.8; color:#1e2d6b; margin-bottom:.7rem; }
+  .parere p:last-child { margin-bottom:0; }
+
+  .parere-inc { background:linear-gradient(135deg,#e1f5ee,#f0fdf8); border:1px solid #a7dfc9; }
+  .parere-inc .parere-label { color:#085041; }
+  .parere-inc p { color:#0f3d28; }
+
+  .box-finale { background:linear-gradient(135deg,var(--ai2),#003087); color:#fff; border-radius:12px; padding:2rem; margin:2rem 0; }
+  .box-finale h3 { font-family:'Playfair Display',serif; font-size:1.2rem; color:var(--oro); margin-bottom:1rem; }
+  .box-finale p { font-size:14.5px; line-height:1.8; color:#ffffff; margin-bottom:.8rem; }
+  .box-finale p:last-child { margin-bottom:0; }
+
+  .fonte-box { background:#f8faff; border:1px solid #dce8ff; border-radius:10px; padding:1rem 1.2rem; font-size:13px; color:var(--sub); margin:1.5rem 0; }
+  .fonte-box strong { color:var(--ai2); }
+
+  .article-tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:2rem; padding-top:1.5rem; border-top:1px solid #e2e8f0; }
+  .tag { font-size:11px; padding:3px 10px; border-radius:20px; background:#e8f0ff; color:var(--ai2); font-weight:500; border:1px solid #bfcfff; }
+
+  .article-nav { display:flex; justify-content:space-between; align-items:center; margin-top:2rem; gap:1rem; }
+  .nav-link { font-size:13px; font-weight:600; color:var(--ai); text-decoration:none; display:flex; align-items:center; gap:6px; padding:10px 18px; border-radius:10px; background:var(--bianco); border:1px solid #dce8ff; transition:opacity .15s,transform .1s; }
+  .nav-link:hover { opacity:.85; transform:translateY(-1px); }
+
+  footer { background:var(--ai2); color:rgba(255,255,255,.55); text-align:center; padding:2rem 1rem; font-size:12px; line-height:1.8; }
+  footer strong { color:rgba(255,255,255,.85); }
+  footer a { color:rgba(255,255,255,.75); text-decoration:none; }
+  footer a:hover { color:#fff; }
+
+  @media(max-width:600px) { .hero-inner { padding:2.5rem 1.25rem 2rem; } .article-body { padding:1.8rem 1.4rem; } }
+</style>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="../index.html" class="navbar-brand">L'Archivio del <span>Maestro Stefano Testa</span></a>
+    <div class="navbar-links">
+      <a href="../index.html" class="navbar-link nav-home"><span aria-hidden="true">🏠</span> Home</a>
+      <a href="../mente-in-gioco/index.html" class="navbar-link nav-mig"><span aria-hidden="true">🧠</span> Mente in gioco</a>
+      <a href="../materiali/index.html" class="navbar-link nav-mat"><span aria-hidden="true">🧩</span> Materiali</a>
+      <a href="../formazione/index.html" class="navbar-link nav-for"><span aria-hidden="true">🎓</span> Formazione</a>
+      <a href="../zaino/index.html" class="navbar-link nav-zaino"><span aria-hidden="true">🎒</span> Zaino smart</a>
+      <a href="../inclusione/news/index.html" class="navbar-link nav-inc"><span aria-hidden="true">🤝</span> Inclusione</a>
+      <a href="index.html" class="navbar-link nav-blog"><span aria-hidden="true">🤖</span> Blog AI</a>
+      <a href="../biblioteca/index.html" class="navbar-link nav-bib"><span aria-hidden="true">🔬</span> Letture scientifiche</a>
+      <a href="../podcast.html" class="navbar-link nav-pod"><span aria-hidden="true">🎙️</span> Podcast</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="../index.html">L'Archivio</a>
+      <span>/</span>
+      <a href="index.html">Blog AI</a>
+      <span>/</span>
+      <strong>Articolo</strong>
+    </div>
+    <div class="article-meta">
+      🤖 AI, Normativa &amp; Scuola
+      <span class="dot"></span>
+      <span class="date">24 Dicembre 2026</span>
+    </div>
+    <h1 class="hero-title">Un miliardo di dollari per poter spegnere l'IA: cosa cambia per le scuole, anche in Italia</h1>
+    <p class="hero-sub">
+      Google ha pagato alla FTC la multa più alta di sempre per la privacy dei minori, e ora permetterà alle scuole di
+      tutto il mondo di togliere l'intelligenza artificiale dalle ricerche. In Italia il DM 215 mette questa scelta nelle
+      mani delle scuole. Alcune l'avevano già fatta. Ma l'interruttore, da solo, non basta.
+    </p>
+  </div>
+  <div class="wave"></div>
+</header>
+
+<main>
+  <div class="article-body">
+
+    <p>
+      Una scuola può decidere che i propri alunni facciano una ricerca in rete senza che sia l'intelligenza artificiale a
+      rispondere al posto loro? Detta così sembra una domanda banale. A Google è costata un miliardo di dollari.
+    </p>
+
+    <h2>Cosa è successo negli Stati Uniti</h2>
+
+    <p>
+      Il 16 dicembre la Federal Trade Commission, l'agenzia americana che tutela consumatori e concorrenza, ha annunciato
+      un accordo con Google che prevede il pagamento di un miliardo di dollari. È la sanzione più alta mai prevista dalla
+      legge americana sulla privacy dei minori di 13 anni, il Children's Online Privacy Protection Act.
+    </p>
+
+    <p>
+      Le accuse sono due. La prima riguarda Gemini, il chatbot di Google, che secondo la FTC era stato attivato di default
+      sugli account dei bambini senza informare adeguatamente famiglie e scuole e senza raccogliere il consenso necessario,
+      ignorando anche le perplessità di alcuni dipendenti sull'adeguatezza dello strumento per quella fascia d'età. Nella
+      denuncia si legge che i bambini lo usavano per i compiti, e anche per parlare della loro salute, del loro corpo, dei
+      loro sentimenti e dei loro problemi personali.
+    </p>
+
+    <p>
+      La seconda accusa è quella che riguarda più da vicino la scuola. Google aveva assicurato a genitori e istituti la
+      possibilità di controllare l'accesso dei minori all'intelligenza artificiale. Poi però l'ha integrata dentro il
+      motore di ricerca, con AI Overviews, il riassunto generato che compare in cima prima dell'elenco dei siti. Una scuola
+      poteva quindi disattivare Gemini, per poi ritrovarselo dentro Google Search. Appena un mese prima, l'azienda aveva
+      sostenuto che le funzioni di intelligenza artificiale fossero troppo integrate nella ricerca per poterle spegnere.
+    </p>
+
+    <p>
+      Google ha accettato di pagare senza ammettere né negare le contestazioni, e si è impegnata a offrire alle scuole e
+      alle famiglie una modalità di ricerca chiamata Web Mode, che restituisce collegamenti, brevi estratti e anteprime,
+      senza le funzioni conversazionali. Questi controlli dovranno restare disponibili per cinque anni.
+    </p>
+
+    <div class="callout callout-blu">
+      📌 <strong>Il dato che colpisce di più.</strong> Quando Google è passato al consenso esplicito, chiedendo ai genitori
+      di attivare Gemini invece di trovarlo già acceso, a maggio 2026 oltre il 99% delle famiglie americane con un account
+      supervisionato lo aveva lasciato spento. È la misura più chiara di quanto conti chi decide l'impostazione di partenza.
+    </div>
+
+    <h2>Riguarda anche l'Italia</h2>
+
+    <p>
+      Lo stesso giorno Chris Phillips, responsabile del settore Education di Google, ha pubblicato sul blog dell'azienda
+      un annuncio in cui la parola chiave è globally. Nei prossimi mesi gli amministratori delle scuole di tutto il mondo
+      potranno scegliere una versione di Search priva di AI Overviews, AI Mode e Lens, che conserva le sezioni Web,
+      Immagini, Video, Notizie e Libri. I genitori potranno fare la stessa scelta a casa con Family Link, e Gemini resterà
+      disattivato di default per le scuole.
+    </p>
+
+    <p>
+      Nello stesso annuncio Google sperimenta il Guided Learning, un'intelligenza artificiale che accompagna lo studente
+      dentro il problema un passaggio alla volta, invece di consegnargli la soluzione. Anche questa funzione la potrà
+      attivare la scuola, per gruppi scelti da lei, per esempio per classe. Una controversia nata negli Stati Uniti, su
+      una legge americana, avrà quindi conseguenze anche nelle nostre scuole. Resta da capire quando la nuova impostazione
+      arriverà davvero da noi.
+    </p>
+
+    <h2>Il DM 215 e una domanda giusta</h2>
+
+    <p>
+      Da noi la vicenda cade in un momento preciso. Il decreto ministeriale n. 215 del 6 novembre 2026, in vigore dal 2
+      dicembre, riconduce all'autonomia didattica e organizzativa delle scuole la scelta di usare sistemi di intelligenza
+      artificiale nell'insegnamento, e con il suo allegato tecnico chiede una serie di verifiche sugli strumenti prima di
+      adottarli.
+    </p>
+
+    <p>
+      Aluisi Tosolini, su Tecnica della Scuola, pone la domanda che conta. Come fa una scuola a esercitare questa
+      autonomia, se è il fornitore a inserire funzioni di intelligenza artificiale dentro strumenti che quella scuola usa
+      da dieci o quindici anni? E come può un docente proporre una ricerca senza intelligenza artificiale generativa, se
+      questa si attiva da sola nel momento in cui lo studente scrive la domanda? Tosolini chiama la questione sovranità
+      epistemica: chi decide le condizioni con cui i nostri studenti accedono alla conoscenza e imparano a costruirla.
+    </p>
+
+    <h2>Le scuole che si sono mosse prima</h2>
+
+    <p>
+      C'è un aspetto della vicenda che mi sembra passato in secondo piano. La normativa europea e quella italiana erano già
+      solide su questo punto, dall'AI Act alle tutele per i minori. Quello che ha fatto la differenza, però, è stata la
+      libertà di scelta delle singole scuole, e alcune l'hanno esercitata in anticipo.
+    </p>
+
+    <p>
+      Nel mio istituto, dove curo la piattaforma Google della primaria, le funzioni di intelligenza artificiale sono
+      disattivate per tutti gli account degli alunni da prima dell'accordo americano: l'app Gemini, Gemini nelle app di
+      Workspace e in Classroom, NotebookLM, e le funzioni generative degli altri strumenti in uso. Ci siamo dati un
+      regolamento che prevede un uso dell'intelligenza artificiale sempre mediato dal docente, un elenco chiuso degli
+      strumenti ammessi, credenziali solo istituzionali e nessun dato personale inserito. In un certo senso abbiamo
+      anticipato, tra virgolette, quello che lo Stato americano ha dovuto imporre a un ecosistema come Google. Senza meriti
+      particolari: l'autonomia c'era, e qualcuno l'ha usata.
+    </p>
+
+    <div class="callout callout-oro">
+      ⚠️ <strong>Il limite da dire con onestà.</strong> Spegnere AI Overviews sull'account scolastico è giusto, e quando
+      arriverà il nuovo pannello lo faremo. Ma basta aprire una finestra in incognito, o prendere in mano il telefono a
+      casa, e il riassunto generato compare lo stesso. Anche io, da amministratore, non vedo quello che vedono gli alunni,
+      e da adulto sono ormai così abituato ad AI Overviews da considerarlo parte della ricerca. L'impostazione protegge un
+      perimetro. Fuori da quel perimetro resta solo quello che i ragazzi hanno imparato.
+    </div>
+
+    <h2>Cosa resta da fare in classe</h2>
+
+    <p>
+      Per questo la parte più importante del lavoro non sta nella console di amministrazione. Alla primaria la ricerca si
+      impara con strumenti concreti: il libro, prima di tutto, e poi alcuni siti indicati dall'insegnante su cui cercare le
+      informazioni, da leggere, confrontare e rielaborare con parole proprie. Quest'anno, nelle classi quarte, abbiamo
+      dedicato una parte dei laboratori a gruppi misti proprio al metodo di studio, ai riassunti e alla ricerca delle
+      informazioni, perché è un passaggio fondamentale e vogliamo che siano i bambini a compierlo.
+    </p>
+
+    <p>
+      Il quadro europeo DigComp e il curricolo che stiamo costruendo sulle nuove Indicazioni vanno nella stessa direzione.
+      L'intelligenza artificiale va prima spiegata. Gli alunni devono essere formati al suo utilizzo, devono capirne il
+      potere e insieme le criticità e i rischi. Solo a quel punto può diventare uno strumento che li accompagna, perché il
+      pensiero critico se lo sono già costruito lungo il percorso.
+    </p>
+
+    <div class="parere">
+      <div class="parere-label">✍️ Dalla scuola</div>
+      <p>
+        Il Guided Learning, sulla carta, è la proposta più interessante dell'annuncio. Secondo il nostro regolamento,
+        quando arriverà andrà spento come tutto il resto. Potremo valutarlo in futuro insieme al Consiglio di Istituto, ma
+        solo se si dimostrerà davvero una guida. La mia preoccupazione è che Gemini finisca per fare il lavoro di pensiero
+        critico che spetta agli studenti e consegni la pappa pronta, mentre il nostro mestiere è proprio farli ragionare.
+      </p>
+      <p>
+        Lo dicevo anche nell'<a href="../chi-sono.html#intervista">intervista sul mio modo di fare scuola</a>: con i
+        bambini della primaria, e ancora di più con quelli dell'infanzia, l'intelligenza artificiale non va lasciata nelle
+        loro mani da soli, perché è uno strumento così potente che spesso nemmeno gli adulti sanno usarlo fino in fondo, e
+        il rischio è farsi sostituire. Va usata come uno strumento compensativo, che permette di fare qualcosa che da soli
+        non si saprebbe fare, o che aiuta dove lei è specializzata e noi no. Esattamente come facciamo con gli altri
+        strumenti compensativi: arrivano dopo che la competenza è stata costruita, per sostenerla.
+      </p>
+    </div>
+
+    <div class="box-finale">
+      <h3>La domanda che resta</h3>
+      <p>Google ha pagato un miliardo per restituire alle scuole una scelta che avrebbero dovuto avere fin dall'inizio. Il dato del 99% dice quanto pesi l'impostazione di partenza, e chi la decide.</p>
+      <p>In Italia il DM 215 mette quella scelta nelle mani delle scuole. Alcune l'hanno già fatta, altre lo faranno quando arriverà il nuovo pannello. Ma un interruttore protegge solo finché l'alunno resta dentro la piattaforma della scuola.</p>
+      <p>La protezione che lo segue anche a casa, in incognito e sul telefono, è un'altra: il pensiero critico che gli abbiamo aiutato a costruire, un libro, una fonte e un riassunto alla volta.</p>
+    </div>
+
+    <div class="fonte-box">
+      <strong>Fonti:</strong><br>
+      Google, <em>"Providing schools and parents controls for AI products"</em>, Chris Phillips, 16 dicembre 2026.
+      <a href="https://blog.google/products-and-platforms/products/education/ai-products-controls/" target="_blank" rel="noopener">Leggi →</a><br>
+      Tecnica della Scuola, <em>"Google, un miliardo di dollari per la privacy dei minori. Le scuole potranno disattivare l'IA nelle ricerche. Anche in Italia?"</em>, Aluisi Tosolini, 20 dicembre 2026.
+      <a href="https://www.tecnicadellascuola.it/google-un-miliardo-di-dollari-per-la-privacy-dei-minori-le-scuole-potranno-disattivare-lia-nelle-ricerche-anche-in-italia" target="_blank" rel="noopener">Leggi →</a><br>
+      Federal Trade Commission, <em>"FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law"</em>, 16 dicembre 2026.
+      <a href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law" target="_blank" rel="noopener">Leggi →</a><br>
+      The Guardian, <em>"Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal"</em>, 16 dicembre 2026.
+      <a href="https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools" target="_blank" rel="noopener">Leggi →</a><br>
+      Decreto ministeriale 6 novembre 2026, n. 215, e relativo allegato tecnico.
+      <a href="https://www.mim.gov.it/web/guest/-/decreto-ministeriale-n-215-del-6-novembre-2026" target="_blank" rel="noopener">Leggi →</a>
+    </div>
+
+    <div class="article-tags">
+      <span class="tag">Google</span>
+      <span class="tag">Gemini</span>
+      <span class="tag">AI Overviews</span>
+      <span class="tag">Privacy dei minori</span>
+      <span class="tag">DM 215</span>
+      <span class="tag">Regolamento IA</span>
+      <span class="tag">Pensiero critico</span>
+      <span class="tag">Strumenti compensativi</span>
+      <span class="tag">DigComp</span>
+    </div>
+  </div>
+  <div class="article-nav">
+    <a href="index.html" class="nav-link">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+      Tutti gli articoli
+    </a>
+    <a href="../index.html" class="nav-link">
+      Torna all'Archivio
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</main>
+
+<footer>
+  <strong>L'Archivio del Maestro Stefano Testa</strong> &mdash; Blog AI<br>
+  <a href="index.html">&larr; Torna al Blog AI</a> &mdash; &copy; <span id="anno"></span> Stefano Testa
+<p class="mt-privacy" style="margin-top:6px;font-size:.92em"><a href="../privacy.html">Privacy e statistiche</a></p>
+</footer>
+
+<script>document.getElementById("anno").textContent = new Date().getFullYear();</script>
+<script src="../lingua.js" defer></script>
+<script src="../statistiche.js" defer></script>
+<script src="../menu-mobile.js" defer></script>
+</body>
+</html>
