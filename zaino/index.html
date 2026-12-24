@@ -162,6 +162,8 @@
   .tag { font-size:11px; font-weight:600; letter-spacing:.3px; border-radius:999px; padding:2px 9px; background:var(--grigio); color:var(--sub); }
   .tag.materiale { background:#e3f4ec; color:var(--verde2); }
   .tag.ia { background:#efe9ff; color:#4b3a9a; }
+  .tag.uso.classe { background:#e6f4ea; color:#1e6b34; }
+  .tag.uso.docente { background:#fff3e0; color:#8a4b00; }
   .tag.gratis { background:#fff4d6; color:#7a5c00; }
   .vuoto { color:var(--sub); font-size:14px; padding:2rem 0; text-align:center; }
   .nota { background:#fff; border:1px solid #e3e8f0; border-radius:14px; padding:16px 18px; font-size:13px; color:var(--sub); line-height:1.6; }
@@ -263,7 +265,7 @@
              '<button class="chip share" type="button" data-share="'+c.id+'">🔗 Copia il link</button></div><div class="voci">';
       vv.forEach(function(v){
         var est = !/^\.\.\//.test(v.url);
-        out += '<a class="voce" href="'+esc(v.url)+'"'+(est?' target="_blank" rel="noopener"':'')+'><span class="badge" aria-hidden="true">'+esc(v.nome.charAt(0))+'</span><span><h3>'+esc(v.nome)+(est?' <span aria-hidden="true">↗</span>':'')+'</h3><p>'+esc(v.desc)+'</p><span class="meta">'+(v.ia?'<span class="tag ia">✨ IA integrata</span>':'')+'<span class="tag '+v.tipo+'">'+(LAB[v.tipo]||v.tipo)+'</span><span class="tag'+(v.costo==="gratis"?" gratis":"")+'">'+esc(v.costo)+'</span></span></span></a>';
+        out += '<a class="voce" href="'+esc(v.url)+'"'+(est?' target="_blank" rel="noopener"':'')+'><span class="badge" aria-hidden="true">'+esc(v.nome.charAt(0))+'</span><span><h3>'+esc(v.nome)+(est?' <span aria-hidden="true">↗</span>':'')+'</h3><p>'+esc(v.desc)+'</p><span class="meta">'+(v.ia?'<span class="tag ia">✨ IA integrata</span>':'')+(v.uso?'<span class="tag uso '+v.uso+'">'+(v.uso==="classe"?"🧒 anche con gli alunni":"👩‍🏫 per il docente")+'</span>':'')+'<span class="tag '+v.tipo+'">'+(LAB[v.tipo]||v.tipo)+'</span><span class="tag'+(v.costo==="gratis"?" gratis":"")+'">'+esc(v.costo)+'</span></span></span></a>';
       });
       out += '</div></section>';
     });
