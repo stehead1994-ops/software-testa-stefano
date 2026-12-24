@@ -111,7 +111,18 @@ body.calma .coriandoli{display:none}
   <a class="pill" href="ascensore.html" download="ascensore.html">Scarica per usarlo offline</a>
 </header>
 <main id="app"></main>
+<p class="avviso-val" style="max-width:900px;margin:18px auto 6px;padding:10px 14px;border-left:4px solid #C8A84B;background:#FFF8E6;color:#4A3B12;font-size:15px;line-height:1.45;border-radius:6px"><b>Per l'insegnante e la famiglia.</b> Questi giochi servono ad allenarsi e a osservare come lavora l'alunno. Non sono test: punteggi e tempi non sono una valutazione né una diagnosi e non vanno usati per misurare le capacità di un alunno. Se emergono dubbi, se ne parla con la famiglia e con gli specialisti.</p>
+
 <footer>© 2026 Stefano Testa · L'Archivio del Maestro Stefano Testa · maestrotesta.com · Simboli ADELIA · DOI 10.5281/zenodo.20668858 · Licenza CC BY-NC-SA 4.0</footer>
+<script>/*mig-link*/
+(function(){try{
+  var q=new URLSearchParams(location.search); if(![...q.keys()].length) return;
+  var k='pc-cfg-'+location.pathname.split('/').pop().replace(/\.html?$/,''), c={};
+  try{c=JSON.parse(localStorage.getItem(k)||'{}')||{};}catch(e){}
+  q.forEach(function(v,n){ if(!/^[a-z0-9_]{1,20}$/i.test(n)) return; c[n]= v==='true'?true: v==='false'?false: v; });
+  localStorage.setItem(k, JSON.stringify(c));
+}catch(e){}})();
+</script>
 <script>
 {
 const SQ = "<g stroke=\"#000000\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g stroke=\"#000000\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g stroke=\"#000000\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M318 436 Q456 440 446 296 Q442 190 372 182 Q322 184 326 232 Q376 232 376 292 Q376 360 316 384 Z\" fill=\"#C8642A\"/><path d=\"M410 250 Q424 300 410 350\" fill=\"none\" stroke=\"#8E3F14\" stroke-width=\"8\"/><g fill=\"#C8642A\" stroke=\"#000000\" stroke-width=\"16\"><path d=\"M190 112 L194 50 L232 96 Z\"/><path d=\"M310 112 L306 50 L268 96 Z\"/><circle cx=\"250\" cy=\"165\" r=\"82\"/><ellipse cx=\"250\" cy=\"347\" rx=\"88\" ry=\"108\"/></g><g fill=\"#C8642A\" stroke=\"none\"><path d=\"M190 112 L194 50 L232 96 Z\"/><path d=\"M310 112 L306 50 L268 96 Z\"/><circle cx=\"250\" cy=\"165\" r=\"82\"/><ellipse cx=\"250\" cy=\"347\" rx=\"88\" ry=\"108\"/></g><ellipse cx=\"250\" cy=\"365\" rx=\"50\" ry=\"66\" fill=\"#F7E3C4\" stroke=\"none\"/><path d=\"M250 385 L250 440\" fill=\"none\" stroke=\"#000000\" stroke-width=\"8\"/><ellipse cx=\"213\" cy=\"447\" rx=\"30\" ry=\"16\" fill=\"#C8642A\"/><ellipse cx=\"287\" cy=\"447\" rx=\"30\" ry=\"16\" fill=\"#C8642A\"/><circle cx=\"216\" cy=\"150\" r=\"10\" fill=\"#000000\" stroke=\"none\"/><circle cx=\"284\" cy=\"150\" r=\"10\" fill=\"#000000\" stroke=\"none\"/><ellipse cx=\"250\" cy=\"200\" rx=\"42\" ry=\"28\" fill=\"#F7E3C4\" stroke-width=\"6\"/><ellipse cx=\"250\" cy=\"186\" rx=\"11\" ry=\"8\" fill=\"#000000\" stroke=\"none\"/><rect x=\"241\" y=\"206\" width=\"18\" height=\"16\" rx=\"3\" fill=\"#FFFFFF\" stroke-width=\"5\"/><path d=\"M250 206 L250 222\" fill=\"none\" stroke=\"#000000\" stroke-width=\"4\"/></g></g></g>";
@@ -419,6 +430,30 @@ mostraCaa(); if (PREF.caa) setTimeout(caaTutto, 0);
   parti();
 })();
 
+</script>
+<script>/*mig-link-btn*/
+(function(){
+  function raccogli(f){var p=new URLSearchParams(), liste={};
+    f.querySelectorAll('input').forEach(function(i){
+      if(i.type==='radio'){ if(i.checked&&i.name) p.set(i.name,i.value); }
+      else if(i.type==='checkbox'){ if(i.name){ (liste[i.name]=liste[i.name]||{tot:0,v:[]}).tot++; if(i.checked) liste[i.name].v.push(i.value); } else if(/^o-/.test(i.id)) p.set(i.id.slice(2), i.checked?'true':'false'); }
+      else if((i.type==='number'||i.type==='text')&&/^o-[a-z0-9_]+$/i.test(i.id)) p.set(i.id.slice(2), i.value); });
+    Object.keys(liste).forEach(function(n){var l=liste[n]; p.set(n, l.v.length===l.tot||l.v.length<2 ? '' : l.v.join(','));});
+    return location.origin+location.pathname+'?'+p.toString(); }
+  function aggiungi(){ document.querySelectorAll('#app form').forEach(function(f){
+    if(f.querySelector('.link-imp')||!f.querySelector('[type=submit]')||!f.querySelector('input')) return;
+    var w=document.createElement('div'); w.className='link-imp'; w.style.cssText='margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center';
+    var b=document.createElement('button'); b.type='button'; b.className='btn'; b.textContent='🔗 Link con queste impostazioni';
+    var out=document.createElement('input'); out.type='text'; out.readOnly=true; out.hidden=true; out.setAttribute('aria-label','Link da copiare'); out.style.cssText='flex:1 1 260px;min-width:0;padding:8px;border:1px solid #b9c3cf;border-radius:8px;font-size:14px';
+    var esito=document.createElement('span'); esito.setAttribute('aria-live','polite'); esito.style.fontSize='14px';
+    b.onclick=function(){var u=raccogli(f); out.value=u; out.hidden=false; out.select();
+      var fatto=function(){esito.textContent='Copiato: aprilo alla LIM o mandalo agli alunni.';};
+      try{navigator.clipboard.writeText(u).then(fatto,function(){esito.textContent='Seleziona il link e copialo.';});}catch(e){esito.textContent='Seleziona il link e copialo.';}};
+    w.append(b,out,esito);
+    var sub=f.querySelector('[type=submit]'); (sub.parentNode===f?f:sub.parentNode).append(w); }); }
+  var app=document.getElementById('app'); if(!app) return;
+  new MutationObserver(aggiungi).observe(app,{childList:true,subtree:true}); aggiungi();
+})();
 </script>
 </body>
 </html>

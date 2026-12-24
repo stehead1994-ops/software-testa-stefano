@@ -838,5 +838,42 @@
 <script src="../lingua.js" defer></script>
 <script src="../statistiche.js" defer></script>
 <script src="../menu-mobile.js" defer></script>
+
+<style>
+.allena{margin:0 0 1.6rem;padding:1.1rem 1.2rem;border:2px solid #E8D9A8;border-radius:14px;background:#FFFCF2}
+.allena h2{margin:0 0 .2rem;font-size:1.35rem;color:#00205c}
+.allena>p{margin:.1rem 0 .8rem;color:#3d4a57}
+.allena .cap{display:grid;grid-template-columns:minmax(190px,280px) 1fr;gap:.35rem 1rem;padding:.55rem 0;border-top:1px solid #EEE3C2;align-items:start}
+.allena .cap b{display:block;color:#14202B}.allena .cap small{color:#5b6773}
+.allena .chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.allena .chips a{display:inline-block;padding:.28rem .65rem;border-radius:999px;background:#fff;border:1px solid #D8C68E;color:#00205c;text-decoration:none;font-size:.92rem}
+.allena .chips a:hover,.allena .chips a:focus{background:#00205c;color:#fff}
+.allena .parti{margin-top:.6rem;padding-top:.6rem;border-top:1px solid #EEE3C2;font-size:.95rem}
+@media (max-width:640px){.allena .cap{grid-template-columns:1fr}}
+</style>
+<script>/*mig-allena*/
+(function(){
+  var CAP=[["✋", "Fermarsi prima di rispondere", "inibizione", ["semaforo", "giornonotte", "stroop", "rapidita", "emozioni"]], ["🔄", "Cambiare regola e punto di vista", "flessibilità cognitiva", ["regola", "intruso", "puntini", "navon"]], ["🧠", "Tenere a mente e aggiornare", "memoria di lavoro", ["ascensore", "sequenze", "spesa", "ritmi", "spaziale", "ascolto", "esecutive2"]], ["👀", "Restare attenti e scegliere dove guardare", "attenzione sostenuta, selettiva e divisa", ["vigilanza", "duecose", "ricerca", "navon"]], ["🗺️", "Pianificare e organizzarsi", "pianificazione", ["torre", "labirinto", "piano", "zaino", "primapoi", "ordine", "stimatempo", "esecutive2"]], ["✅", "Controllare il proprio lavoro", "automonitoraggio e metacognizione", ["controllo", "strategia", "allenamento"]], ["⚡", "Velocità, linguaggio, calcolo e coordinazione", "training cognitivo", ["rapidita", "linguaggio", "fonemi", "calcolo", "ragionamento", "occhiomano", "memvita"]]], AREE=['funzioni-esecutive','attenzione-memoria','training'];
+  var aree=document.getElementById('aree'); if(!aree) return;
+  function tit(f){var a=aree.querySelector('article.gioco a.gioca[href="'+f+'.html"]'); var h=a&&a.closest('article').querySelector('h3'); return h?h.textContent:null;}
+  var box=document.createElement('section'); box.className='allena'; box.id='allena'; box.setAttribute('aria-labelledby','allena-t');
+  var h=document.createElement('h2'); h.id='allena-t'; h.textContent='Che cosa vuoi allenare?';
+  var p=document.createElement('p'); p.textContent='Scegli la capacità: accanto trovi i giochi delle tre aree (funzioni esecutive, attenzione e memoria, training cognitivo) che la allenano.';
+  box.append(h,p);
+  CAP.forEach(function(c){var r=document.createElement('div'); r.className='cap';
+    var l=document.createElement('div'); var b=document.createElement('b'); b.textContent=c[0]+' '+c[1]; var s=document.createElement('small'); s.textContent=c[2]; l.append(b,s);
+    var ch=document.createElement('div'); ch.className='chips';
+    c[3].forEach(function(f){var t=tit(f); if(!t) return; var a=document.createElement('a'); a.href=f+'.html'; a.textContent=t; ch.append(a);});
+    r.append(l,ch); box.append(r);});
+  var pa=document.createElement('p'); pa.className='parti';
+  pa.innerHTML='<b>Per cominciare:</b> l\'<a href="allenamento.html">Allenamento del giorno</a> sceglie ogni giorno pochi giochi brevi; il <a href="diario.html">Diario dei progressi</a> raccoglie i livelli per alunno (con un soprannome, solo su questo dispositivo).';
+  box.append(pa);
+  aree.parentNode.insertBefore(box, aree);
+  function agg(){var h=decodeURIComponent(location.hash.slice(1)); box.hidden=AREE.indexOf(h)<0;}
+  window.addEventListener('hashchange',agg); agg();
+  var home=document.getElementById('home'), cons=home&&home.querySelector('a.inizio-i');
+  if(cons){var l=document.createElement('a'); l.className='inizio-i'; l.href='#funzioni-esecutive'; l.innerHTML='<b>🧠 Che cosa vuoi allenare?</b> Fermarsi, tenere a mente, pianificare, controllare: i giochi divisi per capacità →'; cons.parentNode.insertBefore(l, cons);}
+})();
+</script>
 </body>
 </html>
