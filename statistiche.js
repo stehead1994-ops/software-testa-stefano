@@ -1,5 +1,9 @@
 /* Statistiche anonime con GoatCounter: visite alle pagine e download dei file. Nessun cookie. */
 (function () {
+  // finestrella del parere (parere.js, accanto a questo file)
+  try { var me = document.currentScript && document.currentScript.src;
+        if (me && !document.getElementById("pr-js")) { var pj = document.createElement("script"); pj.id = "pr-js"; pj.defer = true;
+          pj.src = me.replace(/statistiche\.js(\?.*)?$/, "parere.js"); document.head.appendChild(pj); } } catch (e) {}
   // Pagine riservate alla scuola: contate a parte, in https://maestrotesta-scuola.goatcounter.com
   var PAGINE_SCUOLA = ["scuola.html", "gestionale_pdp.html", "allegato_firme_pdp.html",
                        "motivazione_non_stesura_pdp.html", "biblioteca.html"];
