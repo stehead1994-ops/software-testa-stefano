@@ -1,0 +1,22 @@
+name: Biblioteca sempre attiva
+
+# Supabase gratuito mette in pausa il database dopo 7 giorni senza attività.
+# Due volte a settimana questa azione fa una piccola lettura, così il gestionale
+# della biblioteca resta acceso. La chiave è quella pubblica già presente nelle pagine.
+
+on:
+  schedule:
+    - cron: '17 6 * * 1,4'
+  workflow_dispatch:
+
+jobs:
+  sveglia:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lettura di controllo sul database della biblioteca
+        run: |
+          for t in books materials loans; do
+            curl -sS -o /dev/null -w "$t %{http_code}\n" \
+              -H "apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFveWFnZmxndGNsZW1ucHVjZ2F5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk3NzY0OTEsImV4cCI6MjA5NTM1MjQ5MX0.Pzq4t8pK9S2AmpsI08X2EbfHgC8n4kYCl0AyOcoihz8" \
+              "https://aoyagflgtclemnpucgay.supabase.co/rest/v1/$t?select=id&limit=1"
+          done
