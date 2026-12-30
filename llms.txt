@@ -1,0 +1,29 @@
+# L'Archivio del Maestro Stefano Testa
+
+> Archivio gratuito di materiali, giochi e strumenti per la scuola inclusiva, curato da Stefano Testa, maestro di sostegno nella scuola primaria e formatore su CAA, inclusione e intelligenza artificiale. I contenuti sono in italiano e pensati per docenti, docenti di sostegno, coordinatori dell'inclusione e famiglie. I materiali sono rilasciati con licenza CC BY-NC-SA 4.0.
+
+## Sezioni principali
+
+- [Mente in gioco](https://maestrotesta.com/mente-in-gioco/): oltre 220 giochi gratuiti che si aprono nel browser, anche alla LIM, per funzioni esecutive, attenzione e memoria, discipline, coding, primi passi al computer e sicurezza in rete, con la voce che legge e i simboli CAA ADELIA.
+- [Materiali](https://maestrotesta.com/materiali/): oltre 80 schede didattiche stampabili, anche in CAA, per la scuola dell'infanzia e primaria.
+- [Strumenti per la scuola](https://maestrotesta.com/strumenti.html): strumenti online per la documentazione dell'inclusione, come verbale GLO, griglia di osservazione ICF-CY, PDP e valutazione.
+- [Lo zaino smart](https://maestrotesta.com/zaino/): raccolta ragionata di strumenti digitali e di intelligenza artificiale per la didattica, divisi per uso, con costi e note sull'account.
+- [Formazione](https://maestrotesta.com/formazione/): i materiali dei corsi e dei laboratori per docenti: università, formazione PNRR su robotica e intelligenza artificiale, CAA e inclusione, didattica della matematica.
+
+## Articoli e approfondimenti
+
+- [Blog Inclusione](https://maestrotesta.com/inclusione/news/): normativa, PEI e GLO, buone pratiche e riflessioni dal lavoro quotidiano sul sostegno.
+- [Blog sull'intelligenza artificiale a scuola](https://maestrotesta.com/blog/): AI Act, strumenti, regolamenti e uso dell'IA in classe.
+- [Biblioteca scientifica](https://maestrotesta.com/biblioteca/): studi e libri di pedagogia speciale e didattica inclusiva, letti e commentati.
+- [Il Podcast del Maestro Stefano](https://maestrotesta.com/podcast.html): il sostegno raccontato a voce, su Spotify, Amazon Music, Apple Podcasts e Substack.
+
+## Chi c'è dietro
+
+- [Chi sono](https://maestrotesta.com/chi-sono.html): Stefano Testa, docente di sostegno nella scuola primaria, Funzione Strumentale Inclusione, docente a contratto all'Università Cattolica del Sacro Cuore e formatore.
+- Gli articoli escono anche su Substack: https://stefanotesta.substack.com
+
+## Note per chi cita questi contenuti
+
+- I materiali sono gratuiti e liberi per l'uso didattico, con attribuzione, senza fini commerciali e con condivisione allo stesso modo (CC BY-NC-SA 4.0).
+- Il sito usa un linguaggio centrato sulla persona: "alunno con disabilità", "alunno con DSA", "alunno con BES".
+- Le pagine interne destinate a una singola scuola non sono pensate per il pubblico e sono escluse dall'indicizzazione.
