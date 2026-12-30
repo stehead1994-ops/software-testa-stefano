@@ -37,7 +37,7 @@
 window.MATERIALI = /*INIZIO-ELENCO*/[
   {
     "titolo": "Europa fisica: fiumi, laghi, pianure, colline e montagne",
-    "descrizione": "Undici schede di studio con parole chiave evidenziate a colori e disegni chiari: i fiumi europei e il bacino idrografico, il Volga e i tre gruppi di fiumi, bacino atlantico, mediterraneo e del Mar Caspio con il confronto tra delta ed estuario, i laghi e le loro origini, pianure, colline e montagne giovani e antiche, la mappa, le domande per il ripasso e un esercizio di classificazione.",
+    "descrizione": "Undici schede di studio con parole chiave evidenziate a colori e disegni chiari, più quattro schede di esercizi da fare in autonomia. Lo studio: i fiumi europei e il bacino idrografico, il Volga e i tre gruppi di fiumi, il confronto tra delta ed estuario, i laghi e le loro origini, pianure, colline e montagne giovani e antiche, la mappa e le domande per il ripasso. Gli esercizi: vero o falso, collegamenti, bacino idrografico da completare, cause e conseguenze, trova l'intruso, montagne giovani o antiche, domande aperte.",
     "categoria": "schede",
     "discipline": [
       "geografia"
@@ -51,6 +51,7 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
       "evidenziatori",
       "mappa",
       "ripasso",
+      "esercizi",
       "fiumi",
       "laghi",
       "montagne",
@@ -59,23 +60,24 @@ window.MATERIALI = /*INIZIO-ELENCO*/[
     "data": "2026-12"
   },
   {
-    "titolo": "Europa fisica: esercizi",
-    "descrizione": "Quattro schede di esercizi da fare in autonomia, ognuna con il rimando alla scheda di studio: due sui fiumi (vero o falso, collegamenti, bacino idrografico da completare, cause e conseguenze, Atlantico o Mediterraneo) e due su laghi, pianure, colline e montagne (origine dei laghi, trova l'intruso, montagne giovani o antiche, domande aperte).",
+    "titolo": "L'abitazione nel territorio",
+    "descrizione": "Dieci schede di studio con parole chiave evidenziate a colori e disegni chiari: gli edifici verdi, il territorio e l'antropizzazione, le regole e il piano regolatore, luci e ombre dell'antropizzazione, le zone della città, l'Italia Paese fragile e la Protezione Civile, il recupero di aree dismesse e borghi, la mappa, le domande per il ripasso e un esercizio di completamento.",
     "categoria": "schede",
     "discipline": [
       "geografia"
     ],
-    "ordine": "Europa fisica",
+    "ordine": "L'abitazione nel territorio",
     "formato": "pdf",
-    "file": "europa-fisica-esercizi.pdf",
-    "anteprima": "europa-fisica-esercizi-anteprima.png",
+    "file": "l-abitazione-nel-territorio.pdf",
+    "anteprima": "l-abitazione-nel-territorio-anteprima.png",
     "tag": [
-      "esercizi",
-      "verifica",
-      "fiumi",
-      "laghi",
-      "montagne",
-      "Europa"
+      "metodo di studio",
+      "evidenziatori",
+      "mappa",
+      "ripasso",
+      "città",
+      "territorio",
+      "rischio idrogeologico"
     ],
     "data": "2026-12"
   },
