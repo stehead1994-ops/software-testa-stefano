@@ -3,6 +3,11 @@
    acc (facoltativo): "nessuno" | "personale" | "scuola" · da compilare solo dopo aver verificato lo strumento */
 window.ZAINO = {
   aggiornata: "dicembre 2026",
+  /* Segnalazioni: strumenti segnalati di recente. Se vengono usati e si rivelano utili passano in una tasca. */
+  novita: [
+    {nome:"Jigsaway", uso:"docente", url:"https://jigsaway.com", tipo:"sito", costo:"gratis", acc:"nessuno", quando:"dicembre 2026", desc:"Puzzle online da 4 a 1.000 pezzi: carichi un tuo disegno e lo ricomponete insieme alla LIM, senza registrarti. Pulsanti per ora in inglese. Nel banner scegli «Essentials only» e, se apri una stanza di gioco, togli la chat."},
+    {nome:"Sassuovo", uso:"classe", url:"https://web.sassuovo.app/", tipo:"sito", costo:"gratis", acc:"nessuno", quando:"dicembre 2026", desc:"Giochi guidati dalla voce per avvicinare i bambini dai 3 agli 8 anni a lettere, parole e numeri. Gratuito e senza pubblicità. Il profilo del bambino resta nel browser: meglio un soprannome, perché con Chrome o Edge le frasi lette passano dal servizio di voce online."}
+  ],
   tasche: [
     { id:"ia", nome:"Assistenti IA", ico:"🤖", colore:"#003087",
       intro:"Assistenti e strumenti di IA generativa per preparare lezioni, materiali e verifiche. Prima di usarli con gli alunni controlla l'età minima e il regolamento IA della tua scuola. «Per il docente»: da usare per preparare. «Anche con gli alunni»: pensato anche per la classe, di solito con l'account della scuola.",
