@@ -6,7 +6,7 @@ window.ZAINO = {
   /* Segnalazioni: strumenti segnalati di recente. Se vengono usati e si rivelano utili passano in una tasca. */
   novita: [
     {nome:"Jigsaway", uso:"docente", url:"https://jigsaway.com", tipo:"sito", costo:"gratis", acc:"nessuno", quando:"dicembre 2026", desc:"Puzzle online da 4 a 1.000 pezzi: carichi un tuo disegno e lo ricomponete insieme alla LIM, senza registrarti. Pulsanti per ora in inglese. Nel banner scegli «Essentials only» e, se apri una stanza di gioco, togli la chat."},
-    {nome:"Sassuovo", uso:"classe", url:"https://web.sassuovo.app/", tipo:"sito", costo:"gratis", acc:"nessuno", quando:"dicembre 2026", desc:"Giochi guidati dalla voce per avvicinare i bambini dai 3 agli 8 anni a lettere, parole e numeri. Gratuito e senza pubblicità. Il profilo del bambino resta nel browser: meglio un soprannome, perché con Chrome o Edge le frasi lette passano dal servizio di voce online."}
+    {nome:"Sassuovo", uso:"classe", url:"https://web.sassuovo.app/", tipo:"sito", costo:"gratis", acc:"nessuno", quando:"dicembre 2026", desc:"Giochi guidati dalla voce per avvicinare i bambini dai 3 agli 8 anni a lettere, parole e numeri. Gratuito e senza pubblicità. Il profilo del bambino resta nel browser. Con Chrome o Edge le frasi lette passano dal servizio di voce online: nelle impostazioni scegli una voce locale, oppure usa un soprannome."}
   ],
   tasche: [
     { id:"ia", nome:"Assistenti IA", ico:"🤖", colore:"#003087",
