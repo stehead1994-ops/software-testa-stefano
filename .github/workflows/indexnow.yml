@@ -1,0 +1,52 @@
+name: Avvisa i motori di ricerca (IndexNow)
+
+# A ogni pubblicazione comunica a Bing, e agli altri motori che usano IndexNow,
+# quali pagine del sito sono cambiate. Lanciata a mano, invia tutte le pagine della sitemap.
+# Solo le pagine presenti in sitemap.xml vengono inviate: quelle interne della scuola restano fuori.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Elenco delle pagine da segnalare e invio
+        env:
+          KEY: 8b61f5ddb45d454dd1f08a931d0c34a0
+          EVENTO: ${{ github.event_name }}
+          PRIMA: ${{ github.event.before }}
+          DOPO: ${{ github.sha }}
+        run: |
+          python3 - <<'PYEOF'
+          import os, re, json, subprocess, time, urllib.request
+          host = "maestrotesta.com"; base = "https://" + host + "/"
+          sitemap = set(re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read()))
+          if os.environ["EVENTO"] == "workflow_dispatch":
+              urls = sorted(sitemap)
+          else:
+              prima = os.environ.get("PRIMA", "")
+              if not prima or set(prima) == {"0"}:
+                  print("Nessun confronto possibile, salto."); raise SystemExit
+              out = subprocess.run(["git", "diff", "--name-only", "--diff-filter=AM", prima, os.environ["DOPO"]], capture_output=True, text=True).stdout.split()
+              urls = []
+              for f in out:
+                  if not f.endswith(".html"): continue
+                  u = base + (f[:-10] if f.endswith("index.html") else f)
+                  if u in sitemap: urls.append(u)
+          if not urls:
+              print("Nessuna pagina pubblica cambiata."); raise SystemExit
+          print(len(urls), "pagine da segnalare"); [print(" ", u) for u in urls[:30]]
+          time.sleep(60)  # attende che GitHub Pages abbia pubblicato la nuova versione
+          dati = json.dumps({"host": host, "key": os.environ["KEY"], "keyLocation": base + os.environ["KEY"] + ".txt", "urlList": urls[:10000]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=dati, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r: print("Risposta IndexNow:", r.status)
+          except urllib.error.HTTPError as e:
+              print("Risposta IndexNow:", e.code, e.read()[:300]); raise SystemExit(0 if e.code in (200, 202) else 1)
+          PYEOF
