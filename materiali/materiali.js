@@ -36,6 +36,50 @@
    ───────────────────────────────────────────────────────────── */
 window.MATERIALI = /*INIZIO-ELENCO*/[
   {
+    "titolo": "Europa fisica: fiumi, laghi, pianure, colline e montagne",
+    "descrizione": "Undici schede di studio con parole chiave evidenziate a colori e disegni chiari: i fiumi europei e il bacino idrografico, il Volga e i tre gruppi di fiumi, bacino atlantico, mediterraneo e del Mar Caspio con il confronto tra delta ed estuario, i laghi e le loro origini, pianure, colline e montagne giovani e antiche, la mappa, le domande per il ripasso e un esercizio di classificazione.",
+    "categoria": "schede",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Europa fisica",
+    "formato": "pdf",
+    "file": "europa-fisica.pdf",
+    "anteprima": "europa-fisica-anteprima.png",
+    "tag": [
+      "metodo di studio",
+      "evidenziatori",
+      "mappa",
+      "ripasso",
+      "fiumi",
+      "laghi",
+      "montagne",
+      "Europa"
+    ],
+    "data": "2026-12"
+  },
+  {
+    "titolo": "Europa fisica: esercizi",
+    "descrizione": "Quattro schede di esercizi da fare in autonomia, ognuna con il rimando alla scheda di studio: due sui fiumi (vero o falso, collegamenti, bacino idrografico da completare, cause e conseguenze, Atlantico o Mediterraneo) e due su laghi, pianure, colline e montagne (origine dei laghi, trova l'intruso, montagne giovani o antiche, domande aperte).",
+    "categoria": "schede",
+    "discipline": [
+      "geografia"
+    ],
+    "ordine": "Europa fisica",
+    "formato": "pdf",
+    "file": "europa-fisica-esercizi.pdf",
+    "anteprima": "europa-fisica-esercizi-anteprima.png",
+    "tag": [
+      "esercizi",
+      "verifica",
+      "fiumi",
+      "laghi",
+      "montagne",
+      "Europa"
+    ],
+    "data": "2026-12"
+  },
+  {
     "titolo": "L'IA a scuola, senza panico",
     "descrizione": "Guida pratica per docenti: cosa si può fare con l'intelligenza artificiale generativa, cosa è meglio evitare e come proteggere i dati di alunni e colleghi. Quadro normativo (Linee guida MIM, AI Act, GDPR), usi sensati, richieste pronte da copiare, IA e inclusione, valutazione, lavoro con gli studenti e una checklist prima di usare uno strumento.",
     "categoria": "guide",

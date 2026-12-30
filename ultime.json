@@ -1,6 +1,13 @@
 {
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-30",
  "uscite": [
+  {
+   "data": "2026-12-30",
+   "sezione": "Materiali",
+   "url": "materiali/index.html",
+   "titolo": "Europa fisica: schede di studio ed esercizi",
+   "nota": "Fiumi, laghi, pianure, colline e montagne, con mappa, ripasso e quattro schede di esercizi"
+  },
   {
    "data": "2026-12-24",
    "sezione": "Blog AI",
