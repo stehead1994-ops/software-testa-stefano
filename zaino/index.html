@@ -133,6 +133,24 @@
 
   /* ── ZAINO ── */
   .wrap { max-width:1200px; margin:0 auto; padding:0 1.5rem 3rem; }
+  .zaino-grid { display:flex; flex-direction:column; }
+  .zaino-grid .zaino-main { display:contents; }
+  .zaino-grid #tasche { order:1; } .zaino-grid .novita { order:2; } .zaino-grid #sezioni { order:3; }
+  .novita { background:#fffaf0; border:1px solid #f1dfb8; border-radius:14px; padding:16px 16px 10px; margin-bottom:1.8rem; }
+  .novita h2 { font-size:17px; margin:0 0 4px; color:#7a4b00; }
+  .novita .nov-intro { font-size:13.5px; line-height:1.5; color:#5d5240; margin:0 0 12px; }
+  .novita ul { list-style:none; margin:0; padding:0; }
+  .novita li { border-top:1px solid #f1dfb8; padding:11px 0; }
+  .novita a { color:#003087; font-weight:700; text-decoration:none; font-size:15px; }
+  .novita a:hover, .novita a:focus-visible { text-decoration:underline; }
+  .novita p { font-size:13.5px; line-height:1.5; margin:4px 0 0; color:#3a3a3a; }
+  .novita .meta { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+  .novita .quando { display:block; font-size:12px; color:#8a7a5c; margin-top:6px; }
+  @media(min-width:1000px) {
+    .zaino-grid { display:grid; grid-template-columns:minmax(0,1fr) 270px; gap:28px; align-items:start; }
+    .zaino-grid .novita { order:2; position:sticky; top:84px; margin-bottom:0; }
+    .zaino-grid .zaino-main { display:block; order:1; min-width:0; }
+  }
   .tools-bar { display:flex; gap:.75rem; flex-wrap:wrap; align-items:center; margin:0 0 1.5rem; }
   .tools-bar .search-wrap { flex:1; min-width:220px; position:relative; }
   .tools-bar input { width:100%; padding:11px 14px 11px 38px; border:1px solid #d5dbe6; border-radius:12px; font:inherit; font-size:14px; background:#fff; }
@@ -216,8 +234,17 @@
     </div>
     <div role="group" aria-label="Filtra per tipo" id="tipi"></div>
   </div>
+  <div class="zaino-grid">
+  <aside class="novita" id="novita" aria-labelledby="nov-tit" hidden>
+    <h2 id="nov-tit">Segnalazioni</h2>
+    <p class="nov-intro">Strumenti che mi sono stati segnalati di recente. Se si rivelano utili, passano in una tasca.</p>
+    <ul id="nov-lista"></ul>
+  </aside>
+  <div class="zaino-main">
   <div class="tasche" id="tasche" role="group" aria-label="Tasche"></div>
   <div id="sezioni"></div>
+  </div>
+  </div>
   <div class="nota">I link portano a siti di terzi, che hanno le loro condizioni d'uso e di privacy: prima di usarli con gli alunni verifica l'età minima richiesta e il regolamento della tua scuola. Zaino aggiornato a <span id="agg"></span>. Hai uno strumento da segnalare? Scrivimi dai contatti dell'Archivio.</div>
 </div>
 
@@ -240,6 +267,17 @@
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];}); }
   function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""); }
   document.getElementById("agg").textContent = D.aggiornata;
+  var NV = D.novita || [];
+  if (NV.length) {
+    document.getElementById("nov-lista").innerHTML = NV.map(function(v){
+      return '<li><a href="'+esc(v.url)+'" target="_blank" rel="noopener" data-nov="'+esc(norm(v.nome).replace(/[^a-z0-9]+/g,"-"))+'">'+esc(v.nome)+' <span aria-hidden="true">↗</span></a><p>'+esc(v.desc)+'</p><span class="meta">'+(v.ia?'<span class="tag ia">✨ IA integrata</span>':'')+(v.uso?'<span class="tag uso '+v.uso+'">'+(v.uso==="classe"?"🧒 anche con gli alunni":"👩‍🏫 per il docente")+'</span>':'')+(v.tipo?'<span class="tag '+v.tipo+'">'+(LAB[v.tipo]||v.tipo)+'</span>':'')+(v.costo?'<span class="tag'+(v.costo==="gratis"?" gratis":"")+'">'+esc(v.costo)+'</span>':'')+(v.acc?'<span class="tag acc '+v.acc+'">'+ACC[v.acc]+'</span>':'')+'</span><span class="quando">Segnalato a '+esc(v.quando)+'</span></li>';
+    }).join("");
+    document.getElementById("novita").hidden = false;
+    document.getElementById("nov-lista").addEventListener("click", function(e){
+      var a = e.target.closest("[data-nov]");
+      if (a && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "segnalazioni/" + a.dataset.nov, title: "Zaino, segnalazioni: " + a.textContent.replace("↗","").trim(), event: true });
+    });
+  }
   var tipi = document.getElementById("tipi");
   TIPI.forEach(function(t){
     var b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.textContent = t[1]; b.dataset.t = t[0];
