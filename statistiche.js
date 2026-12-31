@@ -4,6 +4,9 @@
   try { var me = document.currentScript && document.currentScript.src;
         if (me && !document.getElementById("pr-js")) { var pj = document.createElement("script"); pj.id = "pr-js"; pj.defer = true;
           pj.src = me.replace(/statistiche\.js(\?.*)?$/, "parere.js"); document.head.appendChild(pj); } } catch (e) {}
+  // invito al questionario Adelia (banner.js, accanto a questo file)
+  try { if (me && !document.getElementById("bn-js")) { var bj = document.createElement("script"); bj.id = "bn-js"; bj.defer = true;
+          bj.src = me.replace(/statistiche\.js(\?.*)?$/, "banner.js"); document.head.appendChild(bj); } } catch (e) {}
   // Pagine riservate alla scuola: contate a parte, in https://maestrotesta-scuola.goatcounter.com
   var PAGINE_SCUOLA = ["scuola.html", "gestionale_pdp.html", "allegato_firme_pdp.html",
                        "motivazione_non_stesura_pdp.html", "biblioteca.html"];
